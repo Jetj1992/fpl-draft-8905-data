@@ -18217,7 +18217,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-11-28T23:40:53.122119Z",
+    "generated_at": "2026-11-29T07:27:43.560117Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29409,7 +29409,7 @@
       }
     ]
   },
-  "generated_at": "2026-11-28T23:40:54.968275Z",
+  "generated_at": "2026-11-29T07:27:47.382480Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -801737,7 +801737,7 @@
           "data_checked": true,
           "gameweek": 11,
           "gameweek_finished": true,
-          "generated_at": "2026-11-28T23:40:54.968275Z",
+          "generated_at": "2026-11-29T07:27:47.382480Z",
           "league_id": 8905,
           "recap_fingerprint": "25bc4d776945de7b7f43326a0a9d8b6e11892236ed87bd859e9564cd92498d49",
           "recap_ready": true,
@@ -805808,12 +805808,12 @@
                         "value": 24
                       },
                       {
-                        "element": 34,
-                        "value": 18
+                        "element": 36,
+                        "value": 19
                       },
                       {
-                        "element": 36,
-                        "value": 17
+                        "element": 34,
+                        "value": 18
                       },
                       {
                         "element": 166,
@@ -805848,10 +805848,6 @@
                         "value": 3
                       },
                       {
-                        "element": 32,
-                        "value": 2
-                      },
-                      {
                         "element": 618,
                         "value": 2
                       }
@@ -805866,11 +805862,11 @@
                         "value": 26
                       },
                       {
-                        "element": 300,
-                        "value": 18
+                        "element": 305,
+                        "value": 22
                       },
                       {
-                        "element": 305,
+                        "element": 300,
                         "value": 18
                       },
                       {
@@ -805928,11 +805924,11 @@
                       },
                       {
                         "element": 37,
-                        "value": 12
+                        "value": 13
                       },
                       {
                         "element": 47,
-                        "value": 12
+                        "value": 13
                       },
                       {
                         "element": 36,
@@ -805956,11 +805952,7 @@
                       },
                       {
                         "element": 32,
-                        "value": 2
-                      },
-                      {
-                        "element": 630,
-                        "value": 2
+                        "value": 3
                       },
                       {
                         "element": 46,
@@ -805968,6 +805960,10 @@
                       },
                       {
                         "element": 618,
+                        "value": 1
+                      },
+                      {
+                        "element": 630,
                         "value": 1
                       },
                       {
@@ -805981,12 +805977,12 @@
                         "value": 12
                       },
                       {
-                        "element": 304,
+                        "element": 315,
                         "value": 11
                       },
                       {
-                        "element": 315,
-                        "value": 11
+                        "element": 304,
+                        "value": 10
                       },
                       {
                         "element": 305,
@@ -810726,7 +810722,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-11-28T23:40:54.968275Z",
+        "generated_at": "2026-11-29T07:27:47.382480Z",
         "latest_complete_gameweek": 11,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -812530,7 +812526,7 @@
           "source_available": true,
           "typed_records": 145
         },
-        "generated_at": "2026-11-28T23:40:53.120375Z",
+        "generated_at": "2026-11-29T07:27:43.558538Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -820233,7 +820229,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 11,
-        "generated_at": "2026-11-28T23:40:54.968198Z",
+        "generated_at": "2026-11-29T07:27:47.382421Z",
         "players": [
           {
             "availability_status": "a",
@@ -887460,7 +887456,7 @@
       "name": "Gameweek 12"
     },
     "gameweek": 12,
-    "generated_at": "2026-11-28T23:40:54.435801Z",
+    "generated_at": "2026-11-29T07:27:47.104278Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 138487,
@@ -890812,7 +890808,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1795909252
+      "time": 1795937263
     },
     "choices": {
       "choices": [],
@@ -905671,12 +905667,12 @@
                 "value": 24
               },
               {
-                "element": 34,
-                "value": 18
+                "element": 36,
+                "value": 19
               },
               {
-                "element": 36,
-                "value": 17
+                "element": 34,
+                "value": 18
               },
               {
                 "element": 166,
@@ -905711,10 +905707,6 @@
                 "value": 3
               },
               {
-                "element": 32,
-                "value": 2
-              },
-              {
                 "element": 618,
                 "value": 2
               }
@@ -905729,11 +905721,11 @@
                 "value": 26
               },
               {
-                "element": 300,
-                "value": 18
+                "element": 305,
+                "value": 22
               },
               {
-                "element": 305,
+                "element": 300,
                 "value": 18
               },
               {
@@ -905791,11 +905783,11 @@
               },
               {
                 "element": 37,
-                "value": 12
+                "value": 13
               },
               {
                 "element": 47,
-                "value": 12
+                "value": 13
               },
               {
                 "element": 36,
@@ -905819,11 +905811,7 @@
               },
               {
                 "element": 32,
-                "value": 2
-              },
-              {
-                "element": 630,
-                "value": 2
+                "value": 3
               },
               {
                 "element": 46,
@@ -905831,6 +905819,10 @@
               },
               {
                 "element": 618,
+                "value": 1
+              },
+              {
+                "element": 630,
                 "value": 1
               },
               {
@@ -905844,12 +905836,12 @@
                 "value": 12
               },
               {
-                "element": 304,
+                "element": 315,
                 "value": 11
               },
               {
-                "element": 315,
-                "value": 11
+                "element": 304,
+                "value": 10
               },
               {
                 "element": 305,
@@ -906211,7 +906203,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-11-28T23:40:53.122159Z",
+    "generated_at": "2026-11-29T07:27:43.560154Z",
     "pending_waiver_count": 56,
     "schema_version": 1,
     "source_available": true,
@@ -910545,12 +910537,12 @@
                     "value": 24
                   },
                   {
-                    "element": 34,
-                    "value": 18
+                    "element": 36,
+                    "value": 19
                   },
                   {
-                    "element": 36,
-                    "value": 17
+                    "element": 34,
+                    "value": 18
                   },
                   {
                     "element": 166,
@@ -910585,10 +910577,6 @@
                     "value": 3
                   },
                   {
-                    "element": 32,
-                    "value": 2
-                  },
-                  {
                     "element": 618,
                     "value": 2
                   }
@@ -910603,11 +910591,11 @@
                     "value": 26
                   },
                   {
-                    "element": 300,
-                    "value": 18
+                    "element": 305,
+                    "value": 22
                   },
                   {
-                    "element": 305,
+                    "element": 300,
                     "value": 18
                   },
                   {
@@ -910665,11 +910653,11 @@
                   },
                   {
                     "element": 37,
-                    "value": 12
+                    "value": 13
                   },
                   {
                     "element": 47,
-                    "value": 12
+                    "value": 13
                   },
                   {
                     "element": 36,
@@ -910693,11 +910681,7 @@
                   },
                   {
                     "element": 32,
-                    "value": 2
-                  },
-                  {
-                    "element": 630,
-                    "value": 2
+                    "value": 3
                   },
                   {
                     "element": 46,
@@ -910705,6 +910689,10 @@
                   },
                   {
                     "element": 618,
+                    "value": 1
+                  },
+                  {
+                    "element": 630,
                     "value": 1
                   },
                   {
@@ -910718,12 +910706,12 @@
                     "value": 12
                   },
                   {
-                    "element": 304,
+                    "element": 315,
                     "value": 11
                   },
                   {
-                    "element": 315,
-                    "value": 11
+                    "element": 304,
+                    "value": 10
                   },
                   {
                     "element": 305,
@@ -915464,7 +915452,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-11-28T23:40:54.968275Z",
+    "generated_at": "2026-11-29T07:27:47.382480Z",
     "latest_complete_gameweek": 11,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -915505,7 +915493,7 @@
       "source_available": true,
       "typed_records": 145
     },
-    "generated_at": "2026-11-28T23:40:53.120375Z",
+    "generated_at": "2026-11-29T07:27:43.558538Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -923208,7 +923196,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 11,
-    "generated_at": "2026-11-28T23:40:54.968198Z",
+    "generated_at": "2026-11-29T07:27:47.382421Z",
     "players": [
       {
         "availability_status": "a",
