@@ -10577,6 +10577,20 @@
       },
       {
         "availability_status": "a",
+        "club_id": 19,
+        "club_name": "Spurs",
+        "club_short_name": "TOT",
+        "element_id": 515,
+        "first_name": "James",
+        "news": "",
+        "official_draft_rank": 52,
+        "position": "MID",
+        "position_id": 3,
+        "second_name": "Maddison",
+        "web_name": "Maddison"
+      },
+      {
+        "availability_status": "a",
         "club_id": 14,
         "club_name": "Liverpool",
         "club_short_name": "LIV",
@@ -14018,20 +14032,6 @@
         "position_id": 3,
         "second_name": "Esse",
         "web_name": "Esse"
-      },
-      {
-        "availability_status": "a",
-        "club_id": 2,
-        "club_name": "Aston Villa",
-        "club_short_name": "AVL",
-        "element_id": 52,
-        "first_name": "Alysson Edward Franco",
-        "news": "",
-        "official_draft_rank": 352,
-        "position": "MID",
-        "position_id": 3,
-        "second_name": "da Rocha dos Santos",
-        "web_name": "Alysson"
       },
       {
         "availability_status": "u",
@@ -18304,7 +18304,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-04T20:50:45.422021Z",
+    "generated_at": "2026-12-05T02:54:28.671126Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -18435,6 +18435,23 @@
           },
           {
             "availability_status": "a",
+            "club_id": 2,
+            "club_name": "Aston Villa",
+            "club_short_name": "AVL",
+            "element_id": 52,
+            "entry_id": 42888,
+            "entry_name": "AGFs Førstehold",
+            "first_name": "Alysson Edward Franco",
+            "league_entry_id": 42948,
+            "news": "",
+            "official_draft_rank": 352,
+            "position": "MID",
+            "position_id": 3,
+            "second_name": "da Rocha dos Santos",
+            "web_name": "Alysson"
+          },
+          {
+            "availability_status": "a",
             "club_id": 1,
             "club_name": "Arsenal",
             "club_short_name": "ARS",
@@ -18449,23 +18466,6 @@
             "position_id": 3,
             "second_name": "Guimarães Rodriguez Moura",
             "web_name": "Bruno G."
-          },
-          {
-            "availability_status": "a",
-            "club_id": 19,
-            "club_name": "Spurs",
-            "club_short_name": "TOT",
-            "element_id": 515,
-            "entry_id": 42888,
-            "entry_name": "AGFs Førstehold",
-            "first_name": "James",
-            "league_entry_id": 42948,
-            "news": "",
-            "official_draft_rank": 52,
-            "position": "MID",
-            "position_id": 3,
-            "second_name": "Maddison",
-            "web_name": "Maddison"
           },
           {
             "availability_status": "a",
@@ -28967,8 +28967,8 @@
         "region_code_short": "DK",
         "region_name": "Denmark",
         "started_event": 1,
-        "transactions_event": 0,
-        "transactions_total": 33
+        "transactions_event": 1,
+        "transactions_total": 34
       }
     }
   },
@@ -29496,7 +29496,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-04T20:50:47.620963Z",
+  "generated_at": "2026-12-05T02:54:30.128966Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -919220,12 +919220,6 @@
             "status": "a"
           },
           {
-            "element": 52,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 225,
             "in_accepted_trade": false,
             "owner": null,
@@ -919886,6 +919880,12 @@
             "status": "a"
           },
           {
+            "element": 515,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
             "element": 200,
             "in_accepted_trade": false,
             "owner": null,
@@ -919973,12 +919973,6 @@
             "element": 198,
             "in_accepted_trade": false,
             "owner": 318564,
-            "status": "o"
-          },
-          {
-            "element": 515,
-            "in_accepted_trade": false,
-            "owner": 42888,
             "status": "o"
           },
           {
@@ -920489,6 +920483,12 @@
             "element": 138,
             "in_accepted_trade": false,
             "owner": 318564,
+            "status": "o"
+          },
+          {
+            "element": 52,
+            "in_accepted_trade": false,
+            "owner": 42888,
             "status": "o"
           },
           {
@@ -923287,12 +923287,6 @@
             "status": "a"
           },
           {
-            "element": 52,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 225,
             "in_accepted_trade": false,
             "owner": null,
@@ -923953,6 +923947,12 @@
             "status": "a"
           },
           {
+            "element": 515,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
             "element": 200,
             "in_accepted_trade": false,
             "owner": null,
@@ -924040,12 +924040,6 @@
             "element": 198,
             "in_accepted_trade": false,
             "owner": 318564,
-            "status": "o"
-          },
-          {
-            "element": 515,
-            "in_accepted_trade": false,
-            "owner": 42888,
             "status": "o"
           },
           {
@@ -924556,6 +924550,12 @@
             "element": 138,
             "in_accepted_trade": false,
             "owner": 318564,
+            "status": "o"
+          },
+          {
+            "element": 52,
+            "in_accepted_trade": false,
+            "owner": 42888,
             "status": "o"
           },
           {
@@ -968533,7 +968533,7 @@
           "data_checked": true,
           "gameweek": 13,
           "gameweek_finished": true,
-          "generated_at": "2026-12-04T20:50:47.620963Z",
+          "generated_at": "2026-12-05T02:54:30.128966Z",
           "league_id": 8905,
           "recap_fingerprint": "12b4bc9a81101d363ce0da3e2d8b3e172a76ed392194c6d61f84b50e4af80cf1",
           "recap_ready": true,
@@ -979506,7 +979506,7 @@
             "waiver_pick": 4
           }
         ],
-        "generated_at": "2026-12-04T20:50:47.620963Z",
+        "generated_at": "2026-12-05T02:54:30.128966Z",
         "latest_complete_gameweek": 13,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -981359,18 +981359,30 @@
             "kind": "w",
             "priority": 2,
             "result": "do"
+          },
+          {
+            "added": "2026-12-04T20:57:17.273189Z",
+            "element_in": 52,
+            "element_out": 515,
+            "entry": 42888,
+            "event": 14,
+            "id": 25309126,
+            "index": null,
+            "kind": "f",
+            "priority": null,
+            "result": "a"
           }
         ]
       },
       "transactions_enriched": {
         "data_quality": {
           "note": "Only records with an explicit recognized kind are labelled waiver, free_agent, trade or draft.",
-          "records_enriched": 150,
-          "records_received": 150,
+          "records_enriched": 151,
+          "records_received": 151,
           "source_available": true,
-          "typed_records": 150
+          "typed_records": 151
         },
-        "generated_at": "2026-12-04T20:50:45.420268Z",
+        "generated_at": "2026-12-05T02:54:28.669084Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -989322,6 +989334,59 @@
             "timestamp": null,
             "transaction_id": 25072844,
             "transaction_type": "waiver"
+          },
+          {
+            "element_in": {
+              "availability_status": "a",
+              "club_id": 2,
+              "club_name": "Aston Villa",
+              "club_short_name": "AVL",
+              "element_id": 52,
+              "first_name": "Alysson Edward Franco",
+              "news": "",
+              "official_draft_rank": 352,
+              "position": "MID",
+              "position_id": 3,
+              "second_name": "da Rocha dos Santos",
+              "web_name": "Alysson"
+            },
+            "element_out": {
+              "availability_status": "a",
+              "club_id": 19,
+              "club_name": "Spurs",
+              "club_short_name": "TOT",
+              "element_id": 515,
+              "first_name": "James",
+              "news": "",
+              "official_draft_rank": 52,
+              "position": "MID",
+              "position_id": 3,
+              "second_name": "Maddison",
+              "web_name": "Maddison"
+            },
+            "entry_id": 42888,
+            "entry_name": "AGFs Førstehold",
+            "event": 14,
+            "league_entry_id": 42948,
+            "priority": null,
+            "raw": {
+              "added": "2026-12-04T20:57:17.273189Z",
+              "element_in": 52,
+              "element_out": 515,
+              "entry": 42888,
+              "event": 14,
+              "id": 25309126,
+              "index": null,
+              "kind": "f",
+              "priority": null,
+              "result": "a"
+            },
+            "raw_kind": "f",
+            "raw_result": "a",
+            "result": "accepted",
+            "timestamp": null,
+            "transaction_id": 25309126,
+            "transaction_type": "free_agent"
           }
         ]
       },
@@ -989338,7 +989403,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 13,
-        "generated_at": "2026-12-04T20:50:47.620880Z",
+        "generated_at": "2026-12-05T02:54:30.128906Z",
         "players": [
           {
             "availability_status": "a",
@@ -1056374,7 +1056439,7 @@
       "name": "Gameweek 13"
     },
     "gameweek": 13,
-    "generated_at": "2026-12-04T20:50:47.108088Z",
+    "generated_at": "2026-12-05T02:54:29.929312Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 138641,
@@ -1056588,7 +1056653,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796417443
+      "time": 1796439267
     },
     "choices": {
       "choices": [],
@@ -1059348,12 +1059413,6 @@
           "status": "a"
         },
         {
-          "element": 52,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 225,
           "in_accepted_trade": false,
           "owner": null,
@@ -1060014,6 +1060073,12 @@
           "status": "a"
         },
         {
+          "element": 515,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
           "element": 200,
           "in_accepted_trade": false,
           "owner": null,
@@ -1060101,12 +1060166,6 @@
           "element": 198,
           "in_accepted_trade": false,
           "owner": 318564,
-          "status": "o"
-        },
-        {
-          "element": 515,
-          "in_accepted_trade": false,
-          "owner": 42888,
           "status": "o"
         },
         {
@@ -1060617,6 +1060676,12 @@
           "element": 138,
           "in_accepted_trade": false,
           "owner": 318564,
+          "status": "o"
+        },
+        {
+          "element": 52,
+          "in_accepted_trade": false,
+          "owner": 42888,
           "status": "o"
         },
         {
@@ -1063415,12 +1063480,6 @@
           "status": "a"
         },
         {
-          "element": 52,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 225,
           "in_accepted_trade": false,
           "owner": null,
@@ -1064081,6 +1064140,12 @@
           "status": "a"
         },
         {
+          "element": 515,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
           "element": 200,
           "in_accepted_trade": false,
           "owner": null,
@@ -1064168,12 +1064233,6 @@
           "element": 198,
           "in_accepted_trade": false,
           "owner": 318564,
-          "status": "o"
-        },
-        {
-          "element": 515,
-          "in_accepted_trade": false,
-          "owner": 42888,
           "status": "o"
         },
         {
@@ -1064684,6 +1064743,12 @@
           "element": 138,
           "in_accepted_trade": false,
           "owner": 318564,
+          "status": "o"
+        },
+        {
+          "element": 52,
+          "in_accepted_trade": false,
+          "owner": 42888,
           "status": "o"
         },
         {
@@ -1066552,6 +1066617,18 @@
           "kind": "w",
           "priority": 2,
           "result": "do"
+        },
+        {
+          "added": "2026-12-04T20:57:17.273189Z",
+          "element_in": 52,
+          "element_out": 515,
+          "entry": 42888,
+          "event": 14,
+          "id": 25309126,
+          "index": null,
+          "kind": "f",
+          "priority": null,
+          "result": "a"
         }
       ]
     }
@@ -1074212,7 +1074289,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-04T20:50:45.422069Z",
+    "generated_at": "2026-12-05T02:54:28.671172Z",
     "pending_waiver_count": 57,
     "schema_version": 1,
     "source_available": true,
@@ -1085599,7 +1085676,7 @@
         "waiver_pick": 4
       }
     ],
-    "generated_at": "2026-12-04T20:50:47.620963Z",
+    "generated_at": "2026-12-05T02:54:30.128966Z",
     "latest_complete_gameweek": 13,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1085635,12 +1085712,12 @@
   "transactions_enriched": {
     "data_quality": {
       "note": "Only records with an explicit recognized kind are labelled waiver, free_agent, trade or draft.",
-      "records_enriched": 150,
-      "records_received": 150,
+      "records_enriched": 151,
+      "records_received": 151,
       "source_available": true,
-      "typed_records": 150
+      "typed_records": 151
     },
-    "generated_at": "2026-12-04T20:50:45.420268Z",
+    "generated_at": "2026-12-05T02:54:28.669084Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1093592,6 +1093669,59 @@
         "timestamp": null,
         "transaction_id": 25072844,
         "transaction_type": "waiver"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 2,
+          "club_name": "Aston Villa",
+          "club_short_name": "AVL",
+          "element_id": 52,
+          "first_name": "Alysson Edward Franco",
+          "news": "",
+          "official_draft_rank": 352,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "da Rocha dos Santos",
+          "web_name": "Alysson"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 19,
+          "club_name": "Spurs",
+          "club_short_name": "TOT",
+          "element_id": 515,
+          "first_name": "James",
+          "news": "",
+          "official_draft_rank": 52,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Maddison",
+          "web_name": "Maddison"
+        },
+        "entry_id": 42888,
+        "entry_name": "AGFs Førstehold",
+        "event": 14,
+        "league_entry_id": 42948,
+        "priority": null,
+        "raw": {
+          "added": "2026-12-04T20:57:17.273189Z",
+          "element_in": 52,
+          "element_out": 515,
+          "entry": 42888,
+          "event": 14,
+          "id": 25309126,
+          "index": null,
+          "kind": "f",
+          "priority": null,
+          "result": "a"
+        },
+        "raw_kind": "f",
+        "raw_result": "a",
+        "result": "accepted",
+        "timestamp": null,
+        "transaction_id": 25309126,
+        "transaction_type": "free_agent"
       }
     ]
   },
@@ -1093608,7 +1093738,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 13,
-    "generated_at": "2026-12-04T20:50:47.620880Z",
+    "generated_at": "2026-12-05T02:54:30.128906Z",
     "players": [
       {
         "availability_status": "a",
