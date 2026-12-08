@@ -6298,31 +6298,31 @@
         "web_name": "Maguire"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 308,
         "element_type": 2,
         "first_name": "Lisandro",
         "id": 419,
         "minutes": 791,
-        "news": "",
+        "news": "Unspecified injury - 75% chance of playing",
         "second_name": "Martínez",
-        "status": "a",
+        "status": "d",
         "team": 16,
         "total_points": 10,
         "web_name": "Martinez"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 306,
         "element_type": 2,
         "first_name": "Leny",
         "id": 420,
         "minutes": 630,
-        "news": "Hamstring injury - 50% chance of playing",
+        "news": "Hamstring injury - Unknown return date",
         "second_name": "Yoro",
-        "status": "d",
+        "status": "i",
         "team": 16,
         "total_points": 12,
         "web_name": "Yoro"
@@ -6358,14 +6358,14 @@
         "web_name": "Mazraoui"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 451,
         "element_type": 2,
         "first_name": "Luke",
         "id": 423,
         "minutes": 605,
-        "news": "Unspecified injury - 50% chance of playing",
+        "news": "Unspecified injury - 75% chance of playing",
         "second_name": "Shaw",
         "status": "d",
         "team": 16,
@@ -6448,16 +6448,16 @@
         "web_name": "Cunha"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 0,
         "draft_rank": 31,
         "element_type": 3,
         "first_name": "Marcus",
         "id": 429,
         "minutes": 352,
-        "news": "Hip injury - Unknown return date",
+        "news": "Hip injury - 75% chance of playing",
         "second_name": "Rashford",
-        "status": "i",
+        "status": "d",
         "team": 16,
         "total_points": 11,
         "web_name": "Rashford"
@@ -10424,13 +10424,13 @@
         "web_name": "Šeško"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 429,
         "first_name": "Marcus",
-        "news": "Hip injury - Unknown return date",
+        "news": "Hip injury - 75% chance of playing",
         "official_draft_rank": 31,
         "position": "MID",
         "position_id": 3,
@@ -13448,13 +13448,13 @@
         "web_name": "Gruev"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 420,
         "first_name": "Leny",
-        "news": "Hamstring injury - 50% chance of playing",
+        "news": "Hamstring injury - Unknown return date",
         "official_draft_rank": 306,
         "position": "DEF",
         "position_id": 2,
@@ -13476,13 +13476,13 @@
         "web_name": "Morato"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 419,
         "first_name": "Lisandro",
-        "news": "",
+        "news": "Unspecified injury - 75% chance of playing",
         "official_draft_rank": 308,
         "position": "DEF",
         "position_id": 2,
@@ -15316,7 +15316,7 @@
         "club_short_name": "MUN",
         "element_id": 423,
         "first_name": "Luke",
-        "news": "Unspecified injury - 50% chance of playing",
+        "news": "Unspecified injury - 75% chance of playing",
         "official_draft_rank": 451,
         "position": "DEF",
         "position_id": 2,
@@ -18362,7 +18362,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-07T13:26:32.000182Z",
+    "generated_at": "2026-12-08T04:23:37.852829Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29554,7 +29554,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-07T13:26:33.956142Z",
+  "generated_at": "2026-12-08T04:23:40.343775Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -996002,31 +996002,31 @@
             "web_name": "Maguire"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 308,
             "element_type": 2,
             "first_name": "Lisandro",
             "id": 419,
             "minutes": 791,
-            "news": "",
+            "news": "Unspecified injury - 75% chance of playing",
             "second_name": "Martínez",
-            "status": "a",
+            "status": "d",
             "team": 16,
             "total_points": 10,
             "web_name": "Martinez"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 306,
             "element_type": 2,
             "first_name": "Leny",
             "id": 420,
             "minutes": 630,
-            "news": "Hamstring injury - 50% chance of playing",
+            "news": "Hamstring injury - Unknown return date",
             "second_name": "Yoro",
-            "status": "d",
+            "status": "i",
             "team": 16,
             "total_points": 12,
             "web_name": "Yoro"
@@ -996062,14 +996062,14 @@
             "web_name": "Mazraoui"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 451,
             "element_type": 2,
             "first_name": "Luke",
             "id": 423,
             "minutes": 605,
-            "news": "Unspecified injury - 50% chance of playing",
+            "news": "Unspecified injury - 75% chance of playing",
             "second_name": "Shaw",
             "status": "d",
             "team": 16,
@@ -996152,16 +996152,16 @@
             "web_name": "Cunha"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 0,
             "draft_rank": 31,
             "element_type": 3,
             "first_name": "Marcus",
             "id": 429,
             "minutes": 352,
-            "news": "Hip injury - Unknown return date",
+            "news": "Hip injury - 75% chance of playing",
             "second_name": "Rashford",
-            "status": "i",
+            "status": "d",
             "team": 16,
             "total_points": 11,
             "web_name": "Rashford"
@@ -1052334,7 +1052334,7 @@
           "data_checked": true,
           "gameweek": 14,
           "gameweek_finished": true,
-          "generated_at": "2026-12-07T13:26:33.956142Z",
+          "generated_at": "2026-12-08T04:23:40.343775Z",
           "league_id": 8905,
           "recap_fingerprint": "c8894907029d48f8d8d7a82c30886f50adeedee4fdc9b2a7b86b623a7c3b00b5",
           "recap_ready": true,
@@ -1063397,7 +1063397,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-07T13:26:33.956142Z",
+        "generated_at": "2026-12-08T04:23:40.343775Z",
         "latest_complete_gameweek": 14,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1065297,7 +1065297,7 @@
           "source_available": true,
           "typed_records": 153
         },
-        "generated_at": "2026-12-07T13:26:31.998838Z",
+        "generated_at": "2026-12-08T04:23:37.851175Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1070775,13 +1070775,13 @@
               "web_name": "Neto"
             },
             "element_out": {
-              "availability_status": "i",
+              "availability_status": "d",
               "club_id": 16,
               "club_name": "Man Utd",
               "club_short_name": "MUN",
               "element_id": 429,
               "first_name": "Marcus",
-              "news": "Hip injury - Unknown return date",
+              "news": "Hip injury - 75% chance of playing",
               "official_draft_rank": 31,
               "position": "MID",
               "position_id": 3,
@@ -1070828,13 +1070828,13 @@
               "web_name": "Lewis-Potter"
             },
             "element_out": {
-              "availability_status": "i",
+              "availability_status": "d",
               "club_id": 16,
               "club_name": "Man Utd",
               "club_short_name": "MUN",
               "element_id": 429,
               "first_name": "Marcus",
-              "news": "Hip injury - Unknown return date",
+              "news": "Hip injury - 75% chance of playing",
               "official_draft_rank": 31,
               "position": "MID",
               "position_id": 3,
@@ -1072318,7 +1072318,7 @@
               "club_short_name": "MUN",
               "element_id": 423,
               "first_name": "Luke",
-              "news": "Unspecified injury - 50% chance of playing",
+              "news": "Unspecified injury - 75% chance of playing",
               "official_draft_rank": 451,
               "position": "DEF",
               "position_id": 2,
@@ -1073424,7 +1073424,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 14,
-        "generated_at": "2026-12-07T13:26:33.956072Z",
+        "generated_at": "2026-12-08T04:23:40.343723Z",
         "players": [
           {
             "availability_status": "a",
@@ -1140629,7 +1140629,7 @@
       "name": "Gameweek 14"
     },
     "gameweek": 14,
-    "generated_at": "2026-12-07T13:26:33.670535Z",
+    "generated_at": "2026-12-08T04:23:39.924143Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1140843,7 +1140843,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796649990
+      "time": 1796703815
     },
     "choices": {
       "choices": [],
@@ -1158423,7 +1158423,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-07T13:26:32.000235Z",
+    "generated_at": "2026-12-08T04:23:37.852866Z",
     "pending_waiver_count": 57,
     "schema_version": 1,
     "source_available": true,
@@ -1160935,13 +1160935,13 @@
           "web_name": "Lewis-Potter"
         },
         "element_out": {
-          "availability_status": "i",
+          "availability_status": "d",
           "club_id": 16,
           "club_name": "Man Utd",
           "club_short_name": "MUN",
           "element_id": 429,
           "first_name": "Marcus",
-          "news": "Hip injury - Unknown return date",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 31,
           "position": "MID",
           "position_id": 3,
@@ -1169706,7 +1169706,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-07T13:26:33.956142Z",
+    "generated_at": "2026-12-08T04:23:40.343775Z",
     "latest_complete_gameweek": 14,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1169747,7 +1169747,7 @@
       "source_available": true,
       "typed_records": 153
     },
-    "generated_at": "2026-12-07T13:26:31.998838Z",
+    "generated_at": "2026-12-08T04:23:37.851175Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1175225,13 +1175225,13 @@
           "web_name": "Neto"
         },
         "element_out": {
-          "availability_status": "i",
+          "availability_status": "d",
           "club_id": 16,
           "club_name": "Man Utd",
           "club_short_name": "MUN",
           "element_id": 429,
           "first_name": "Marcus",
-          "news": "Hip injury - Unknown return date",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 31,
           "position": "MID",
           "position_id": 3,
@@ -1175278,13 +1175278,13 @@
           "web_name": "Lewis-Potter"
         },
         "element_out": {
-          "availability_status": "i",
+          "availability_status": "d",
           "club_id": 16,
           "club_name": "Man Utd",
           "club_short_name": "MUN",
           "element_id": 429,
           "first_name": "Marcus",
-          "news": "Hip injury - Unknown return date",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 31,
           "position": "MID",
           "position_id": 3,
@@ -1176768,7 +1176768,7 @@
           "club_short_name": "MUN",
           "element_id": 423,
           "first_name": "Luke",
-          "news": "Unspecified injury - 50% chance of playing",
+          "news": "Unspecified injury - 75% chance of playing",
           "official_draft_rank": 451,
           "position": "DEF",
           "position_id": 2,
@@ -1177874,7 +1177874,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 14,
-    "generated_at": "2026-12-07T13:26:33.956072Z",
+    "generated_at": "2026-12-08T04:23:40.343723Z",
     "players": [
       {
         "availability_status": "a",
