@@ -5518,16 +5518,16 @@
         "web_name": "Wirtz"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 50,
         "chance_of_playing_this_round": 0,
         "draft_rank": 27,
         "element_type": 3,
         "first_name": "Cody",
         "id": 367,
         "minutes": 601,
-        "news": "Calf injury - Expected back 12 Dec",
+        "news": "Calf injury - 50% chance of playing",
         "second_name": "Gakpo",
-        "status": "i",
+        "status": "d",
         "team": 14,
         "total_points": 40,
         "web_name": "Gakpo"
@@ -18362,7 +18362,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-08T04:23:37.852829Z",
+    "generated_at": "2026-12-08T18:26:33.279688Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -20104,7 +20104,7 @@
             "web_name": "Cunha"
           },
           {
-            "availability_status": "i",
+            "availability_status": "d",
             "club_id": 14,
             "club_name": "Liverpool",
             "club_short_name": "LIV",
@@ -20113,7 +20113,7 @@
             "entry_name": "La Liga es la mejor",
             "first_name": "Cody",
             "league_entry_id": 321694,
-            "news": "Calf injury - Expected back 12 Dec",
+            "news": "Calf injury - 50% chance of playing",
             "official_draft_rank": 27,
             "position": "MID",
             "position_id": 3,
@@ -29554,7 +29554,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-08T04:23:40.343775Z",
+  "generated_at": "2026-12-08T18:26:34.563607Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -995222,16 +995222,16 @@
             "web_name": "Wirtz"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 50,
             "chance_of_playing_this_round": 0,
             "draft_rank": 27,
             "element_type": 3,
             "first_name": "Cody",
             "id": 367,
             "minutes": 601,
-            "news": "Calf injury - Expected back 12 Dec",
+            "news": "Calf injury - 50% chance of playing",
             "second_name": "Gakpo",
-            "status": "i",
+            "status": "d",
             "team": 14,
             "total_points": 40,
             "web_name": "Gakpo"
@@ -1052334,7 +1052334,7 @@
           "data_checked": true,
           "gameweek": 14,
           "gameweek_finished": true,
-          "generated_at": "2026-12-08T04:23:40.343775Z",
+          "generated_at": "2026-12-08T18:26:34.563607Z",
           "league_id": 8905,
           "recap_fingerprint": "c8894907029d48f8d8d7a82c30886f50adeedee4fdc9b2a7b86b623a7c3b00b5",
           "recap_ready": true,
@@ -1063397,7 +1063397,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-08T04:23:40.343775Z",
+        "generated_at": "2026-12-08T18:26:34.563607Z",
         "latest_complete_gameweek": 14,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1065297,7 +1065297,7 @@
           "source_available": true,
           "typed_records": 153
         },
-        "generated_at": "2026-12-08T04:23:37.851175Z",
+        "generated_at": "2026-12-08T18:26:33.278374Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1073424,7 +1073424,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 14,
-        "generated_at": "2026-12-08T04:23:40.343723Z",
+        "generated_at": "2026-12-08T18:26:34.563546Z",
         "players": [
           {
             "availability_status": "a",
@@ -1140629,7 +1140629,7 @@
       "name": "Gameweek 14"
     },
     "gameweek": 14,
-    "generated_at": "2026-12-08T04:23:39.924143Z",
+    "generated_at": "2026-12-08T18:26:34.424980Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1140843,7 +1140843,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796703815
+      "time": 1796754392
     },
     "choices": {
       "choices": [],
@@ -1158423,7 +1158423,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-08T04:23:37.852866Z",
+    "generated_at": "2026-12-08T18:26:33.279726Z",
     "pending_waiver_count": 57,
     "schema_version": 1,
     "source_available": true,
@@ -1169706,7 +1169706,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-08T04:23:40.343775Z",
+    "generated_at": "2026-12-08T18:26:34.563607Z",
     "latest_complete_gameweek": 14,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1169747,7 +1169747,7 @@
       "source_available": true,
       "typed_records": 153
     },
-    "generated_at": "2026-12-08T04:23:37.851175Z",
+    "generated_at": "2026-12-08T18:26:33.278374Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1177874,7 +1177874,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 14,
-    "generated_at": "2026-12-08T04:23:40.343723Z",
+    "generated_at": "2026-12-08T18:26:34.563546Z",
     "players": [
       {
         "availability_status": "a",
