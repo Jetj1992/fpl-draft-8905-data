@@ -508,16 +508,16 @@
         "web_name": "Cash"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": null,
         "draft_rank": 479,
         "element_type": 2,
         "first_name": "Tyrone",
         "id": 33,
         "minutes": 441,
-        "news": "Hamstring injury - 75% chance of playing",
+        "news": "",
         "second_name": "Mings",
-        "status": "d",
+        "status": "a",
         "team": 2,
         "total_points": 18,
         "web_name": "Mings"
@@ -6283,16 +6283,16 @@
         "web_name": "Dalot"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 100,
         "draft_rank": 276,
         "element_type": 2,
         "first_name": "Harry",
         "id": 418,
         "minutes": 1089,
-        "news": "Unspecified injury - 50% chance of playing",
+        "news": "",
         "second_name": "Maguire",
-        "status": "d",
+        "status": "a",
         "team": 16,
         "total_points": 20,
         "web_name": "Maguire"
@@ -6358,16 +6358,16 @@
         "web_name": "Mazraoui"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 100,
         "draft_rank": 451,
         "element_type": 2,
         "first_name": "Luke",
         "id": 423,
         "minutes": 605,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "",
         "second_name": "Shaw",
-        "status": "d",
+        "status": "a",
         "team": 16,
         "total_points": 20,
         "web_name": "Shaw"
@@ -13042,13 +13042,13 @@
         "web_name": "Romero"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 418,
         "first_name": "Harry",
-        "news": "Unspecified injury - 50% chance of playing",
+        "news": "",
         "official_draft_rank": 276,
         "position": "DEF",
         "position_id": 2,
@@ -15310,13 +15310,13 @@
         "web_name": "Cash"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 423,
         "first_name": "Luke",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 451,
         "position": "DEF",
         "position_id": 2,
@@ -15590,13 +15590,13 @@
         "web_name": "Henry"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 2,
         "club_name": "Aston Villa",
         "club_short_name": "AVL",
         "element_id": 33,
         "first_name": "Tyrone",
-        "news": "Hamstring injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 479,
         "position": "DEF",
         "position_id": 2,
@@ -18362,7 +18362,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-08T18:26:33.279688Z",
+    "generated_at": "2026-12-09T05:46:06.464993Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29554,7 +29554,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-08T18:26:34.563607Z",
+  "generated_at": "2026-12-09T05:46:09.723909Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -990212,16 +990212,16 @@
             "web_name": "Cash"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": null,
             "draft_rank": 479,
             "element_type": 2,
             "first_name": "Tyrone",
             "id": 33,
             "minutes": 441,
-            "news": "Hamstring injury - 75% chance of playing",
+            "news": "",
             "second_name": "Mings",
-            "status": "d",
+            "status": "a",
             "team": 2,
             "total_points": 18,
             "web_name": "Mings"
@@ -995987,16 +995987,16 @@
             "web_name": "Dalot"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 100,
             "draft_rank": 276,
             "element_type": 2,
             "first_name": "Harry",
             "id": 418,
             "minutes": 1089,
-            "news": "Unspecified injury - 50% chance of playing",
+            "news": "",
             "second_name": "Maguire",
-            "status": "d",
+            "status": "a",
             "team": 16,
             "total_points": 20,
             "web_name": "Maguire"
@@ -996062,16 +996062,16 @@
             "web_name": "Mazraoui"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 100,
             "draft_rank": 451,
             "element_type": 2,
             "first_name": "Luke",
             "id": 423,
             "minutes": 605,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "",
             "second_name": "Shaw",
-            "status": "d",
+            "status": "a",
             "team": 16,
             "total_points": 20,
             "web_name": "Shaw"
@@ -1052334,7 +1052334,7 @@
           "data_checked": true,
           "gameweek": 14,
           "gameweek_finished": true,
-          "generated_at": "2026-12-08T18:26:34.563607Z",
+          "generated_at": "2026-12-09T05:46:09.723909Z",
           "league_id": 8905,
           "recap_fingerprint": "c8894907029d48f8d8d7a82c30886f50adeedee4fdc9b2a7b86b623a7c3b00b5",
           "recap_ready": true,
@@ -1063397,7 +1063397,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-08T18:26:34.563607Z",
+        "generated_at": "2026-12-09T05:46:09.723909Z",
         "latest_complete_gameweek": 14,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1065297,7 +1065297,7 @@
           "source_available": true,
           "typed_records": 153
         },
-        "generated_at": "2026-12-08T18:26:33.278374Z",
+        "generated_at": "2026-12-09T05:46:06.463001Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1071570,13 +1071570,13 @@
               "web_name": "Hill"
             },
             "element_out": {
-              "availability_status": "d",
+              "availability_status": "a",
               "club_id": 16,
               "club_name": "Man Utd",
               "club_short_name": "MUN",
               "element_id": 418,
               "first_name": "Harry",
-              "news": "Unspecified injury - 50% chance of playing",
+              "news": "",
               "official_draft_rank": 276,
               "position": "DEF",
               "position_id": 2,
@@ -1072312,13 +1072312,13 @@
               "web_name": "Robertson"
             },
             "element_out": {
-              "availability_status": "d",
+              "availability_status": "a",
               "club_id": 16,
               "club_name": "Man Utd",
               "club_short_name": "MUN",
               "element_id": 423,
               "first_name": "Luke",
-              "news": "Unspecified injury - 75% chance of playing",
+              "news": "",
               "official_draft_rank": 451,
               "position": "DEF",
               "position_id": 2,
@@ -1073424,7 +1073424,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 14,
-        "generated_at": "2026-12-08T18:26:34.563546Z",
+        "generated_at": "2026-12-09T05:46:09.723850Z",
         "players": [
           {
             "availability_status": "a",
@@ -1140629,7 +1140629,7 @@
       "name": "Gameweek 14"
     },
     "gameweek": 14,
-    "generated_at": "2026-12-08T18:26:34.424980Z",
+    "generated_at": "2026-12-09T05:46:08.913520Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1140843,7 +1140843,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796754392
+      "time": 1796795164
     },
     "choices": {
       "choices": [],
@@ -1158423,7 +1158423,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-08T18:26:33.279726Z",
+    "generated_at": "2026-12-09T05:46:06.465037Z",
     "pending_waiver_count": 57,
     "schema_version": 1,
     "source_available": true,
@@ -1169706,7 +1169706,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-08T18:26:34.563607Z",
+    "generated_at": "2026-12-09T05:46:09.723909Z",
     "latest_complete_gameweek": 14,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1169747,7 +1169747,7 @@
       "source_available": true,
       "typed_records": 153
     },
-    "generated_at": "2026-12-08T18:26:33.278374Z",
+    "generated_at": "2026-12-09T05:46:06.463001Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1176020,13 +1176020,13 @@
           "web_name": "Hill"
         },
         "element_out": {
-          "availability_status": "d",
+          "availability_status": "a",
           "club_id": 16,
           "club_name": "Man Utd",
           "club_short_name": "MUN",
           "element_id": 418,
           "first_name": "Harry",
-          "news": "Unspecified injury - 50% chance of playing",
+          "news": "",
           "official_draft_rank": 276,
           "position": "DEF",
           "position_id": 2,
@@ -1176762,13 +1176762,13 @@
           "web_name": "Robertson"
         },
         "element_out": {
-          "availability_status": "d",
+          "availability_status": "a",
           "club_id": 16,
           "club_name": "Man Utd",
           "club_short_name": "MUN",
           "element_id": 423,
           "first_name": "Luke",
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "",
           "official_draft_rank": 451,
           "position": "DEF",
           "position_id": 2,
@@ -1177874,7 +1177874,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 14,
-    "generated_at": "2026-12-08T18:26:34.563546Z",
+    "generated_at": "2026-12-09T05:46:09.723850Z",
     "players": [
       {
         "availability_status": "a",
