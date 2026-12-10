@@ -5353,16 +5353,16 @@
         "web_name": "Davies"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 33,
         "element_type": 2,
         "first_name": "Virgil",
         "id": 356,
         "minutes": 1260,
-        "news": "",
+        "news": "Knee injury - 75% chance of playing",
         "second_name": "van Dijk",
-        "status": "a",
+        "status": "d",
         "team": 14,
         "total_points": 56,
         "web_name": "Virgil"
@@ -18362,7 +18362,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-09T20:58:54.868093Z",
+    "generated_at": "2026-12-10T09:38:01.520008Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -19001,7 +19001,7 @@
             "web_name": "Van Hecke"
           },
           {
-            "availability_status": "a",
+            "availability_status": "d",
             "club_id": 14,
             "club_name": "Liverpool",
             "club_short_name": "LIV",
@@ -19010,7 +19010,7 @@
             "entry_name": "Grove Løjer",
             "first_name": "Virgil",
             "league_entry_id": 138520,
-            "news": "",
+            "news": "Knee injury - 75% chance of playing",
             "official_draft_rank": 33,
             "position": "DEF",
             "position_id": 2,
@@ -29554,7 +29554,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-09T20:58:58.173420Z",
+  "generated_at": "2026-12-10T09:38:02.882011Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -995057,16 +995057,16 @@
             "web_name": "Davies"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 33,
             "element_type": 2,
             "first_name": "Virgil",
             "id": 356,
             "minutes": 1260,
-            "news": "",
+            "news": "Knee injury - 75% chance of playing",
             "second_name": "van Dijk",
-            "status": "a",
+            "status": "d",
             "team": 14,
             "total_points": 56,
             "web_name": "Virgil"
@@ -1052334,7 +1052334,7 @@
           "data_checked": true,
           "gameweek": 14,
           "gameweek_finished": true,
-          "generated_at": "2026-12-09T20:58:58.173420Z",
+          "generated_at": "2026-12-10T09:38:02.882011Z",
           "league_id": 8905,
           "recap_fingerprint": "c8894907029d48f8d8d7a82c30886f50adeedee4fdc9b2a7b86b623a7c3b00b5",
           "recap_ready": true,
@@ -1063397,7 +1063397,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-09T20:58:58.173420Z",
+        "generated_at": "2026-12-10T09:38:02.882011Z",
         "latest_complete_gameweek": 14,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1065297,7 +1065297,7 @@
           "source_available": true,
           "typed_records": 153
         },
-        "generated_at": "2026-12-09T20:58:54.866075Z",
+        "generated_at": "2026-12-10T09:38:01.517972Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1073424,7 +1073424,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 14,
-        "generated_at": "2026-12-09T20:58:58.173340Z",
+        "generated_at": "2026-12-10T09:38:02.881952Z",
         "players": [
           {
             "availability_status": "a",
@@ -1140629,7 +1140629,7 @@
       "name": "Gameweek 14"
     },
     "gameweek": 14,
-    "generated_at": "2026-12-09T20:58:58.047445Z",
+    "generated_at": "2026-12-10T09:38:02.768143Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1140843,7 +1140843,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796849932
+      "time": 1796895480
     },
     "choices": {
       "choices": [],
@@ -1158423,7 +1158423,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-09T20:58:54.868145Z",
+    "generated_at": "2026-12-10T09:38:01.520058Z",
     "pending_waiver_count": 57,
     "schema_version": 1,
     "source_available": true,
@@ -1169706,7 +1169706,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-09T20:58:58.173420Z",
+    "generated_at": "2026-12-10T09:38:02.882011Z",
     "latest_complete_gameweek": 14,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1169747,7 +1169747,7 @@
       "source_available": true,
       "typed_records": 153
     },
-    "generated_at": "2026-12-09T20:58:54.866075Z",
+    "generated_at": "2026-12-10T09:38:01.517972Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1177874,7 +1177874,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 14,
-    "generated_at": "2026-12-09T20:58:58.173340Z",
+    "generated_at": "2026-12-10T09:38:02.881952Z",
     "players": [
       {
         "availability_status": "a",
