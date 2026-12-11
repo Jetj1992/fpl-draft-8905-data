@@ -3080,7 +3080,7 @@
         "first_name": "Tyrick",
         "id": 204,
         "minutes": 1098,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Knee injury - 75% chance of playing",
         "second_name": "Mitchell",
         "status": "d",
         "team": 8,
@@ -5113,16 +5113,16 @@
         "web_name": "Longstaff"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 50,
         "chance_of_playing_this_round": 0,
         "draft_rank": 392,
         "element_type": 3,
         "first_name": "Joe",
         "id": 340,
         "minutes": 128,
-        "news": "Thigh injury - Expected back 14 Dec",
+        "news": "Thigh injury - 50% chance of playing",
         "second_name": "Gelhardt",
-        "status": "i",
+        "status": "d",
         "team": 11,
         "total_points": 13,
         "web_name": "Gelhardt"
@@ -6763,16 +6763,16 @@
         "web_name": "Hall"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 301,
         "element_type": 2,
         "first_name": "Tino",
         "id": 450,
         "minutes": 183,
-        "news": "Hamstring injury - 75% chance of playing",
+        "news": "Hamstring injury - Unknown return date",
         "second_name": "Livramento",
-        "status": "d",
+        "status": "i",
         "team": 17,
         "total_points": 14,
         "web_name": "Livramento"
@@ -7723,16 +7723,16 @@
         "web_name": "Xavi"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 0,
         "draft_rank": 95,
         "element_type": 3,
         "first_name": "Mathys",
         "id": 514,
         "minutes": 477,
-        "news": "Ankle injury - Unknown return date",
+        "news": "",
         "second_name": "Tel",
-        "status": "i",
+        "status": "a",
         "team": 19,
         "total_points": 24,
         "web_name": "Tel"
@@ -8188,16 +8188,16 @@
         "web_name": "Xhaka"
       },
       {
-        "chance_of_playing_next_round": null,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": null,
         "draft_rank": 279,
         "element_type": 3,
         "first_name": "Noah",
         "id": 545,
         "minutes": 1195,
-        "news": "",
+        "news": "Unspecified injury - 75% chance of playing",
         "second_name": "Sadiki",
-        "status": "a",
+        "status": "d",
         "team": 20,
         "total_points": 38,
         "web_name": "Sadiki"
@@ -8638,16 +8638,16 @@
         "web_name": "Yirenkyi"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 50,
         "draft_rank": 574,
         "element_type": 2,
         "first_name": "Takehiro",
         "id": 575,
         "minutes": 189,
-        "news": "Calf injury - 50% chance of playing",
+        "news": "",
         "second_name": "Tomiyasu",
-        "status": "d",
+        "status": "a",
         "team": 8,
         "total_points": 3,
         "web_name": "Tomiyasu"
@@ -8668,16 +8668,16 @@
         "web_name": "Hjertø-Dahl"
       },
       {
-        "chance_of_playing_next_round": 25,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 25,
         "draft_rank": 410,
         "element_type": 3,
         "first_name": "Elliot",
         "id": 577,
         "minutes": 700,
-        "news": "Calf injury - 25% chance of playing",
+        "news": "Calf injury - Unknown return date",
         "second_name": "Stroud",
-        "status": "d",
+        "status": "i",
         "team": 11,
         "total_points": 24,
         "web_name": "Stroud"
@@ -9523,16 +9523,16 @@
         "web_name": "Ahanor"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 434,
         "element_type": 2,
         "first_name": "Ben",
         "id": 634,
         "minutes": 145,
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Chilwell",
-        "status": "a",
+        "status": "d",
         "team": 8,
         "total_points": 12,
         "web_name": "Chilwell"
@@ -11054,13 +11054,13 @@
         "web_name": "Xavi"
       },
       {
-        "availability_status": "i",
+        "availability_status": "a",
         "club_id": 19,
         "club_name": "Spurs",
         "club_short_name": "TOT",
         "element_id": 514,
         "first_name": "Mathys",
-        "news": "Ankle injury - Unknown return date",
+        "news": "",
         "official_draft_rank": 95,
         "position": "MID",
         "position_id": 3,
@@ -13084,13 +13084,13 @@
         "web_name": "I.Sangaré"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 20,
         "club_name": "Sunderland",
         "club_short_name": "SUN",
         "element_id": 545,
         "first_name": "Noah",
-        "news": "",
+        "news": "Unspecified injury - 75% chance of playing",
         "official_draft_rank": 279,
         "position": "MID",
         "position_id": 3,
@@ -13378,13 +13378,13 @@
         "web_name": "Brooks"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 17,
         "club_name": "Newcastle",
         "club_short_name": "NEW",
         "element_id": 450,
         "first_name": "Tino",
-        "news": "Hamstring injury - 75% chance of playing",
+        "news": "Hamstring injury - Unknown return date",
         "official_draft_rank": 301,
         "position": "DEF",
         "position_id": 2,
@@ -14596,13 +14596,13 @@
         "web_name": "Mehmeti"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 11,
         "club_name": "Hull City",
         "club_short_name": "HUL",
         "element_id": 340,
         "first_name": "Joe",
-        "news": "Thigh injury - Expected back 14 Dec",
+        "news": "Thigh injury - 50% chance of playing",
         "official_draft_rank": 392,
         "position": "MID",
         "position_id": 3,
@@ -14806,13 +14806,13 @@
         "web_name": "Florentino"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 11,
         "club_name": "Hull City",
         "club_short_name": "HUL",
         "element_id": 577,
         "first_name": "Elliot",
-        "news": "Calf injury - 25% chance of playing",
+        "news": "Calf injury - Unknown return date",
         "official_draft_rank": 410,
         "position": "MID",
         "position_id": 3,
@@ -15064,7 +15064,7 @@
         "club_short_name": "CRY",
         "element_id": 204,
         "first_name": "Tyrick",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Knee injury - 75% chance of playing",
         "official_draft_rank": 429,
         "position": "DEF",
         "position_id": 2,
@@ -15100,13 +15100,13 @@
         "web_name": "Cissé"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 8,
         "club_name": "Crystal Palace",
         "club_short_name": "CRY",
         "element_id": 634,
         "first_name": "Ben",
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 434,
         "position": "DEF",
         "position_id": 2,
@@ -16878,13 +16878,13 @@
         "web_name": "Dedić"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 8,
         "club_name": "Crystal Palace",
         "club_short_name": "CRY",
         "element_id": 575,
         "first_name": "Takehiro",
-        "news": "Calf injury - 50% chance of playing",
+        "news": "",
         "official_draft_rank": 574,
         "position": "DEF",
         "position_id": 2,
@@ -18362,7 +18362,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-10T09:38:01.520008Z",
+    "generated_at": "2026-12-11T05:52:47.457471Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29554,7 +29554,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-10T09:38:02.882011Z",
+  "generated_at": "2026-12-11T05:52:48.616407Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -992784,7 +992784,7 @@
             "first_name": "Tyrick",
             "id": 204,
             "minutes": 1098,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Knee injury - 75% chance of playing",
             "second_name": "Mitchell",
             "status": "d",
             "team": 8,
@@ -994817,16 +994817,16 @@
             "web_name": "Longstaff"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 50,
             "chance_of_playing_this_round": 0,
             "draft_rank": 392,
             "element_type": 3,
             "first_name": "Joe",
             "id": 340,
             "minutes": 128,
-            "news": "Thigh injury - Expected back 14 Dec",
+            "news": "Thigh injury - 50% chance of playing",
             "second_name": "Gelhardt",
-            "status": "i",
+            "status": "d",
             "team": 11,
             "total_points": 13,
             "web_name": "Gelhardt"
@@ -996467,16 +996467,16 @@
             "web_name": "Hall"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 301,
             "element_type": 2,
             "first_name": "Tino",
             "id": 450,
             "minutes": 183,
-            "news": "Hamstring injury - 75% chance of playing",
+            "news": "Hamstring injury - Unknown return date",
             "second_name": "Livramento",
-            "status": "d",
+            "status": "i",
             "team": 17,
             "total_points": 14,
             "web_name": "Livramento"
@@ -997427,16 +997427,16 @@
             "web_name": "Xavi"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 0,
             "draft_rank": 95,
             "element_type": 3,
             "first_name": "Mathys",
             "id": 514,
             "minutes": 477,
-            "news": "Ankle injury - Unknown return date",
+            "news": "",
             "second_name": "Tel",
-            "status": "i",
+            "status": "a",
             "team": 19,
             "total_points": 24,
             "web_name": "Tel"
@@ -997892,16 +997892,16 @@
             "web_name": "Xhaka"
           },
           {
-            "chance_of_playing_next_round": null,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": null,
             "draft_rank": 279,
             "element_type": 3,
             "first_name": "Noah",
             "id": 545,
             "minutes": 1195,
-            "news": "",
+            "news": "Unspecified injury - 75% chance of playing",
             "second_name": "Sadiki",
-            "status": "a",
+            "status": "d",
             "team": 20,
             "total_points": 38,
             "web_name": "Sadiki"
@@ -998342,16 +998342,16 @@
             "web_name": "Yirenkyi"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 50,
             "draft_rank": 574,
             "element_type": 2,
             "first_name": "Takehiro",
             "id": 575,
             "minutes": 189,
-            "news": "Calf injury - 50% chance of playing",
+            "news": "",
             "second_name": "Tomiyasu",
-            "status": "d",
+            "status": "a",
             "team": 8,
             "total_points": 3,
             "web_name": "Tomiyasu"
@@ -998372,16 +998372,16 @@
             "web_name": "Hjertø-Dahl"
           },
           {
-            "chance_of_playing_next_round": 25,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 25,
             "draft_rank": 410,
             "element_type": 3,
             "first_name": "Elliot",
             "id": 577,
             "minutes": 700,
-            "news": "Calf injury - 25% chance of playing",
+            "news": "Calf injury - Unknown return date",
             "second_name": "Stroud",
-            "status": "d",
+            "status": "i",
             "team": 11,
             "total_points": 24,
             "web_name": "Stroud"
@@ -999227,16 +999227,16 @@
             "web_name": "Ahanor"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 434,
             "element_type": 2,
             "first_name": "Ben",
             "id": 634,
             "minutes": 145,
-            "news": "",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Chilwell",
-            "status": "a",
+            "status": "d",
             "team": 8,
             "total_points": 12,
             "web_name": "Chilwell"
@@ -1052334,7 +1052334,7 @@
           "data_checked": true,
           "gameweek": 14,
           "gameweek_finished": true,
-          "generated_at": "2026-12-10T09:38:02.882011Z",
+          "generated_at": "2026-12-11T05:52:48.616407Z",
           "league_id": 8905,
           "recap_fingerprint": "c8894907029d48f8d8d7a82c30886f50adeedee4fdc9b2a7b86b623a7c3b00b5",
           "recap_ready": true,
@@ -1063397,7 +1063397,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-10T09:38:02.882011Z",
+        "generated_at": "2026-12-11T05:52:48.616407Z",
         "latest_complete_gameweek": 14,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1065297,7 +1065297,7 @@
           "source_available": true,
           "typed_records": 153
         },
-        "generated_at": "2026-12-10T09:38:01.517972Z",
+        "generated_at": "2026-12-11T05:52:47.455359Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1073424,7 +1073424,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 14,
-        "generated_at": "2026-12-10T09:38:02.881952Z",
+        "generated_at": "2026-12-11T05:52:48.616303Z",
         "players": [
           {
             "availability_status": "a",
@@ -1140629,7 +1140629,7 @@
       "name": "Gameweek 14"
     },
     "gameweek": 14,
-    "generated_at": "2026-12-10T09:38:02.768143Z",
+    "generated_at": "2026-12-11T05:52:48.348141Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1140843,7 +1140843,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796895480
+      "time": 1796968367
     },
     "choices": {
       "choices": [],
@@ -1149008,7 +1149008,7 @@
       "current_event_finished": true,
       "next_event": 15,
       "processing_status": "n",
-      "trades_time_for_approval": true,
+      "trades_time_for_approval": false,
       "waivers_processed": false
     },
     "trades": {
@@ -1158423,7 +1158423,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-10T09:38:01.520058Z",
+    "generated_at": "2026-12-11T05:52:47.457529Z",
     "pending_waiver_count": 57,
     "schema_version": 1,
     "source_available": true,
@@ -1169706,7 +1169706,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-10T09:38:02.882011Z",
+    "generated_at": "2026-12-11T05:52:48.616407Z",
     "latest_complete_gameweek": 14,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1169747,7 +1169747,7 @@
       "source_available": true,
       "typed_records": 153
     },
-    "generated_at": "2026-12-10T09:38:01.517972Z",
+    "generated_at": "2026-12-11T05:52:47.455359Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1177874,7 +1177874,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 14,
-    "generated_at": "2026-12-10T09:38:02.881952Z",
+    "generated_at": "2026-12-11T05:52:48.616303Z",
     "players": [
       {
         "availability_status": "a",
