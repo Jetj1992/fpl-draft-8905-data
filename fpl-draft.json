@@ -200,7 +200,7 @@
         "first_name": "Bukayo",
         "id": 12,
         "minutes": 596,
-        "news": "Thigh injury - Expected back 20 Dec",
+        "news": "Thigh injury - Expected back 27 Dec",
         "second_name": "Saka",
         "status": "i",
         "team": 1,
@@ -298,16 +298,16 @@
         "web_name": "Martinelli"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 0,
         "draft_rank": 131,
         "element_type": 3,
         "first_name": "Martín",
         "id": 19,
         "minutes": 100,
-        "news": "Hamstring injury - Expected back 13 Dec",
+        "news": "Hamstring injury - 75% chance of playing",
         "second_name": "Zubimendi Ibáñez",
-        "status": "i",
+        "status": "d",
         "team": 1,
         "total_points": 7,
         "web_name": "Zubimendi"
@@ -1280,7 +1280,7 @@
         "first_name": "Nathan",
         "id": 84,
         "minutes": 241,
-        "news": "Knee injury - Expected back 12 Dec",
+        "news": "Knee injury - Expected back 19 Dec",
         "second_name": "Collins",
         "status": "i",
         "team": 4,
@@ -1370,7 +1370,7 @@
         "first_name": "Aaron",
         "id": 90,
         "minutes": 350,
-        "news": "Hamstring injury - Expected back 12 Dec",
+        "news": "Hamstring injury - Expected back 19 Dec",
         "second_name": "Hickey",
         "status": "i",
         "team": 4,
@@ -1408,16 +1408,16 @@
         "web_name": "Ji-soo"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 532,
         "element_type": 2,
         "first_name": "Jannik",
         "id": 93,
         "minutes": 298,
-        "news": "",
+        "news": "Knock - Unknown return date",
         "second_name": "Schuster",
-        "status": "a",
+        "status": "i",
         "team": 4,
         "total_points": 22,
         "web_name": "Schuster"
@@ -1505,7 +1505,7 @@
         "first_name": "Antoni",
         "id": 99,
         "minutes": 0,
-        "news": "Lack of match fitness - Expected back 12 Dec",
+        "news": "Lack of match fitness - Expected back 19 Dec",
         "second_name": "Milambo",
         "status": "i",
         "team": 4,
@@ -1618,16 +1618,16 @@
         "web_name": "Thiago"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 25,
         "chance_of_playing_this_round": 0,
         "draft_rank": 523,
         "element_type": 4,
         "first_name": "Kaye",
         "id": 107,
         "minutes": 0,
-        "news": "Unspecified injury - Unknown return date",
+        "news": "Foot injury - 25% chance of playing",
         "second_name": "Furo",
-        "status": "i",
+        "status": "d",
         "team": 4,
         "total_points": 0,
         "web_name": "Furo"
@@ -1640,7 +1640,7 @@
         "first_name": "Callum",
         "id": 108,
         "minutes": 199,
-        "news": "Ankle injury - Expected back 12 Dec",
+        "news": "Ankle injury - Expected back 19 Dec",
         "second_name": "Wilson",
         "status": "i",
         "team": 4,
@@ -1760,7 +1760,7 @@
         "first_name": "Lewis",
         "id": 116,
         "minutes": 839,
-        "news": "Unspecified injury - Unknown return date",
+        "news": "Hip injury - Unknown return date",
         "second_name": "Dunk",
         "status": "i",
         "team": 5,
@@ -1903,16 +1903,16 @@
         "web_name": "Georginio"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 0,
         "draft_rank": 206,
         "element_type": 3,
         "first_name": "Matt",
         "id": 126,
         "minutes": 10,
-        "news": "Ankle injury - Unknown return date",
+        "news": "Ankle injury - 75% chance of playing",
         "second_name": "O'Riley",
-        "status": "i",
+        "status": "d",
         "team": 5,
         "total_points": 2,
         "web_name": "O'Riley"
@@ -2068,14 +2068,14 @@
         "web_name": "Welbeck"
       },
       {
-        "chance_of_playing_next_round": 25,
+        "chance_of_playing_next_round": 50,
         "chance_of_playing_this_round": 25,
         "draft_rank": 207,
         "element_type": 4,
         "first_name": "Stefanos",
         "id": 137,
         "minutes": 0,
-        "news": "Lack of match fitness - 25% chance of playing",
+        "news": "Lack of match fitness - 50% chance of playing",
         "second_name": "Tzimas",
         "status": "d",
         "team": 5,
@@ -2743,16 +2743,16 @@
         "web_name": "Brau"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 0,
         "draft_rank": 626,
         "element_type": 2,
         "first_name": "Aurèle",
         "id": 182,
         "minutes": 360,
-        "news": "Calf injury - Unknown return date",
+        "news": "Calf injury - 75% chance of playing",
         "second_name": "Amenda",
-        "status": "i",
+        "status": "d",
         "team": 7,
         "total_points": 4,
         "web_name": "Amenda"
@@ -3013,16 +3013,16 @@
         "web_name": "Benitez"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 0,
         "draft_rank": 64,
         "element_type": 2,
         "first_name": "Maxence",
         "id": 200,
         "minutes": 634,
-        "news": "Hamstring injury - Unknown return date",
+        "news": "",
         "second_name": "Lacroix",
-        "status": "i",
+        "status": "a",
         "team": 6,
         "total_points": 24,
         "web_name": "Lacroix"
@@ -3808,16 +3808,16 @@
         "web_name": "McNally"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 0,
         "draft_rank": 255,
         "element_type": 2,
         "first_name": "Joachim",
         "id": 253,
         "minutes": 190,
-        "news": "Unspecified injury - Unknown return date",
+        "news": "",
         "second_name": "Andersen",
-        "status": "i",
+        "status": "a",
         "team": 10,
         "total_points": 3,
         "web_name": "Andersen"
@@ -3950,7 +3950,7 @@
         "first_name": "Emile",
         "id": 262,
         "minutes": 41,
-        "news": "Hip injury - Expected back 12 Dec",
+        "news": "Hip injury - Unknown return date",
         "second_name": "Smith Rowe",
         "status": "i",
         "team": 10,
@@ -4033,31 +4033,31 @@
         "web_name": "Lukić"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 174,
         "element_type": 3,
         "first_name": "Josh",
         "id": 268,
         "minutes": 1063,
-        "news": "Ankle injury - 75% chance of playing",
+        "news": "Ankle injury - Expected back 16 Jan",
         "second_name": "King",
-        "status": "d",
+        "status": "i",
         "team": 10,
         "total_points": 50,
         "web_name": "King"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 460,
         "element_type": 2,
         "first_name": "Ryan",
         "id": 269,
         "minutes": 402,
-        "news": "Thigh injury - 75% chance of playing",
+        "news": "Thigh injury - Unknown return date",
         "second_name": "Sessegnon",
-        "status": "d",
+        "status": "i",
         "team": 10,
         "total_points": 14,
         "web_name": "Sessegnon"
@@ -4633,16 +4633,16 @@
         "web_name": "Johnson"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 50,
         "draft_rank": 651,
         "element_type": 2,
         "first_name": "Darnell",
         "id": 308,
         "minutes": 107,
-        "news": "Knee injury - 50% chance of playing",
+        "news": "Knee injury - Unknown return date",
         "second_name": "Furlong",
-        "status": "d",
+        "status": "i",
         "team": 12,
         "total_points": 2,
         "web_name": "Furlong"
@@ -5038,46 +5038,46 @@
         "web_name": "Muharemović"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 72,
         "element_type": 3,
         "first_name": "Anton",
         "id": 335,
         "minutes": 771,
-        "news": "",
+        "news": "Hip injury - 75% chance of playing",
         "second_name": "Stach",
-        "status": "a",
+        "status": "d",
         "team": 13,
         "total_points": 37,
         "web_name": "Stach"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 82,
         "element_type": 3,
         "first_name": "Noah",
         "id": 336,
         "minutes": 735,
-        "news": "Knock - 75% chance of playing",
+        "news": "Thigh injury - Expected back 1 Jan",
         "second_name": "Okafor",
-        "status": "d",
+        "status": "i",
         "team": 13,
         "total_points": 49,
         "web_name": "Okafor"
       },
       {
-        "chance_of_playing_next_round": null,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": null,
         "draft_rank": 133,
         "element_type": 3,
         "first_name": "Brenden",
         "id": 337,
         "minutes": 379,
-        "news": "",
+        "news": "Foot injury - Unknown return date",
         "second_name": "Aaronson",
-        "status": "a",
+        "status": "i",
         "team": 13,
         "total_points": 22,
         "web_name": "Aaronson"
@@ -5158,16 +5158,16 @@
         "web_name": "Harrison"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 50,
         "chance_of_playing_this_round": 0,
         "draft_rank": 329,
         "element_type": 3,
         "first_name": "Daniel",
         "id": 343,
         "minutes": 161,
-        "news": "Hamstring injury - Unknown return date",
+        "news": "Hamstring injury - 50% chance of playing",
         "second_name": "James",
-        "status": "i",
+        "status": "d",
         "team": 13,
         "total_points": 6,
         "web_name": "James"
@@ -5218,16 +5218,16 @@
         "web_name": "Calvert-Lewin"
       },
       {
-        "chance_of_playing_next_round": null,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": null,
         "draft_rank": 168,
         "element_type": 4,
         "first_name": "Lukas",
         "id": 347,
         "minutes": 244,
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Nmecha",
-        "status": "a",
+        "status": "d",
         "team": 13,
         "total_points": 19,
         "web_name": "Nmecha"
@@ -5353,14 +5353,14 @@
         "web_name": "Davies"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 50,
         "chance_of_playing_this_round": 100,
         "draft_rank": 33,
         "element_type": 2,
         "first_name": "Virgil",
         "id": 356,
         "minutes": 1260,
-        "news": "Knee injury - 75% chance of playing",
+        "news": "Knee injury - 50% chance of playing",
         "second_name": "van Dijk",
         "status": "d",
         "team": 14,
@@ -5420,7 +5420,7 @@
         "first_name": "Conor",
         "id": 360,
         "minutes": 0,
-        "news": "Knee injury - Expected back 12 Dec",
+        "news": "Knee injury - Unknown return date",
         "second_name": "Bradley",
         "status": "i",
         "team": 14,
@@ -5465,7 +5465,7 @@
         "first_name": "Giovanni",
         "id": 363,
         "minutes": 0,
-        "news": "Knee injury - Expected back 12 Dec",
+        "news": "Knee injury - Unknown return date",
         "second_name": "Leoni",
         "status": "i",
         "team": 14,
@@ -6298,14 +6298,14 @@
         "web_name": "Maguire"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 25,
         "chance_of_playing_this_round": 100,
         "draft_rank": 308,
         "element_type": 2,
         "first_name": "Lisandro",
         "id": 419,
         "minutes": 791,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Unspecified injury - 25% chance of playing",
         "second_name": "Martínez",
         "status": "d",
         "team": 16,
@@ -7378,16 +7378,16 @@
         "web_name": "Wood"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 81,
         "element_type": 4,
         "first_name": "Igor Jesus",
         "id": 491,
         "minutes": 526,
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Maciel da Cruz",
-        "status": "a",
+        "status": "d",
         "team": 18,
         "total_points": 23,
         "web_name": "Igor Jesus"
@@ -8053,16 +8053,16 @@
         "web_name": "Alderete"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 467,
         "element_type": 2,
         "first_name": "Reinildo",
         "id": 536,
         "minutes": 1152,
-        "news": "",
+        "news": "Unspecified injury - 75% chance of playing",
         "second_name": "Mandava",
-        "status": "a",
+        "status": "d",
         "team": 20,
         "total_points": 40,
         "web_name": "Reinildo"
@@ -8150,7 +8150,7 @@
         "first_name": "Enzo",
         "id": 542,
         "minutes": 1021,
-        "news": "Knee injury - Expected back 13 Dec",
+        "news": "Knee injury - Unknown return date",
         "second_name": "Le Fée",
         "status": "i",
         "team": 20,
@@ -8158,14 +8158,14 @@
         "web_name": "E.Le Fée"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 50,
         "draft_rank": 173,
         "element_type": 3,
         "first_name": "Habib",
         "id": 543,
         "minutes": 70,
-        "news": "Muscular injury - 50% chance of playing",
+        "news": "Muscular injury - 75% chance of playing",
         "second_name": "Diarra",
         "status": "d",
         "team": 20,
@@ -8195,7 +8195,7 @@
         "first_name": "Noah",
         "id": 545,
         "minutes": 1195,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Calf injury - 75% chance of playing",
         "second_name": "Sadiki",
         "status": "d",
         "team": 20,
@@ -8293,14 +8293,14 @@
         "web_name": "N.Angulo"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 50,
         "draft_rank": 88,
         "element_type": 4,
         "first_name": "Brian",
         "id": 552,
         "minutes": 619,
-        "news": "Muscular injury - 50% chance of playing",
+        "news": "Muscular injury - 75% chance of playing",
         "second_name": "Brobbey",
         "status": "d",
         "team": 20,
@@ -8953,16 +8953,16 @@
         "web_name": "Dedić"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 0,
         "draft_rank": 576,
         "element_type": 2,
         "first_name": "Matteo",
         "id": 596,
         "minutes": 158,
-        "news": "Hamstring injury - Expected back 13 Dec",
+        "news": "",
         "second_name": "Ruggeri",
-        "status": "i",
+        "status": "a",
         "team": 2,
         "total_points": 6,
         "web_name": "Ruggeri"
@@ -9140,7 +9140,7 @@
         "first_name": "Malick",
         "id": 608,
         "minutes": 322,
-        "news": "Unspecified injury - Unknown return date",
+        "news": "Knee injury - Unknown return date",
         "second_name": "Yalcouyé",
         "status": "i",
         "team": 5,
@@ -9583,16 +9583,16 @@
         "web_name": "Maitland-Niles"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 245,
         "element_type": 3,
         "first_name": "Hugo",
         "id": 638,
         "minutes": 203,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Muscular injury - Expected back 26 Dec",
         "second_name": "Larsson",
-        "status": "d",
+        "status": "i",
         "team": 10,
         "total_points": 17,
         "web_name": "Larsson"
@@ -10551,6 +10551,20 @@
       },
       {
         "availability_status": "a",
+        "club_id": 3,
+        "club_name": "Bournemouth",
+        "club_short_name": "BOU",
+        "element_id": 67,
+        "first_name": "Rayan Vitor",
+        "news": "",
+        "official_draft_rank": 48,
+        "position": "MID",
+        "position_id": 3,
+        "second_name": "Simplício Rocha",
+        "web_name": "Rayan"
+      },
+      {
+        "availability_status": "a",
         "club_id": 6,
         "club_name": "Chelsea",
         "club_short_name": "CHE",
@@ -10718,13 +10732,13 @@
         "web_name": "Garner"
       },
       {
-        "availability_status": "i",
+        "availability_status": "a",
         "club_id": 6,
         "club_name": "Chelsea",
         "club_short_name": "CHE",
         "element_id": 200,
         "first_name": "Maxence",
-        "news": "Hamstring injury - Unknown return date",
+        "news": "",
         "official_draft_rank": 64,
         "position": "DEF",
         "position_id": 2,
@@ -10766,7 +10780,7 @@
         "club_short_name": "SUN",
         "element_id": 542,
         "first_name": "Enzo",
-        "news": "Knee injury - Expected back 13 Dec",
+        "news": "Knee injury - Unknown return date",
         "official_draft_rank": 67,
         "position": "MID",
         "position_id": 3,
@@ -10788,13 +10802,13 @@
         "web_name": "Gravenberch"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 13,
         "club_name": "Leeds",
         "club_short_name": "LEE",
         "element_id": 335,
         "first_name": "Anton",
-        "news": "",
+        "news": "Hip injury - 75% chance of playing",
         "official_draft_rank": 72,
         "position": "MID",
         "position_id": 3,
@@ -10886,13 +10900,13 @@
         "web_name": "Minteh"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 18,
         "club_name": "Nott'm Forest",
         "club_short_name": "NFO",
         "element_id": 491,
         "first_name": "Igor Jesus",
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 81,
         "position": "FWD",
         "position_id": 4,
@@ -10900,13 +10914,13 @@
         "web_name": "Igor Jesus"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 13,
         "club_name": "Leeds",
         "club_short_name": "LEE",
         "element_id": 336,
         "first_name": "Noah",
-        "news": "Knock - 75% chance of playing",
+        "news": "Thigh injury - Expected back 1 Jan",
         "official_draft_rank": 82,
         "position": "MID",
         "position_id": 3,
@@ -11307,20 +11321,6 @@
       },
       {
         "availability_status": "a",
-        "club_id": 20,
-        "club_name": "Sunderland",
-        "club_short_name": "SUN",
-        "element_id": 533,
-        "first_name": "Nordi",
-        "news": "",
-        "official_draft_rank": 119,
-        "position": "DEF",
-        "position_id": 2,
-        "second_name": "Mukiele",
-        "web_name": "Mukiele"
-      },
-      {
-        "availability_status": "a",
         "club_id": 12,
         "club_name": "Ipswich Town",
         "club_short_name": "IPS",
@@ -11446,13 +11446,13 @@
         "web_name": "Ampadu"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 1,
         "club_name": "Arsenal",
         "club_short_name": "ARS",
         "element_id": 19,
         "first_name": "Martín",
-        "news": "Hamstring injury - Expected back 13 Dec",
+        "news": "Hamstring injury - 75% chance of playing",
         "official_draft_rank": 131,
         "position": "MID",
         "position_id": 3,
@@ -11466,7 +11466,7 @@
         "club_short_name": "BRE",
         "element_id": 84,
         "first_name": "Nathan",
-        "news": "Knee injury - Expected back 12 Dec",
+        "news": "Knee injury - Expected back 19 Dec",
         "official_draft_rank": 132,
         "position": "DEF",
         "position_id": 2,
@@ -11474,13 +11474,13 @@
         "web_name": "Collins"
       },
       {
-        "availability_status": "a",
+        "availability_status": "i",
         "club_id": 13,
         "club_name": "Leeds",
         "club_short_name": "LEE",
         "element_id": 337,
         "first_name": "Brenden",
-        "news": "",
+        "news": "Foot injury - Unknown return date",
         "official_draft_rank": 133,
         "position": "MID",
         "position_id": 3,
@@ -11774,26 +11774,12 @@
         "club_short_name": "FUL",
         "element_id": 262,
         "first_name": "Emile",
-        "news": "Hip injury - Expected back 12 Dec",
+        "news": "Hip injury - Unknown return date",
         "official_draft_rank": 163,
         "position": "MID",
         "position_id": 3,
         "second_name": "Smith Rowe",
         "web_name": "Smith Rowe"
-      },
-      {
-        "availability_status": "a",
-        "club_id": 8,
-        "club_name": "Crystal Palace",
-        "club_short_name": "CRY",
-        "element_id": 211,
-        "first_name": "Yéremy",
-        "news": "",
-        "official_draft_rank": 166,
-        "position": "MID",
-        "position_id": 3,
-        "second_name": "Pino Santos",
-        "web_name": "Yeremy"
       },
       {
         "availability_status": "a",
@@ -11810,13 +11796,13 @@
         "web_name": "Isidor"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 13,
         "club_name": "Leeds",
         "club_short_name": "LEE",
         "element_id": 347,
         "first_name": "Lukas",
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 168,
         "position": "FWD",
         "position_id": 4,
@@ -11886,7 +11872,7 @@
         "club_short_name": "SUN",
         "element_id": 543,
         "first_name": "Habib",
-        "news": "Muscular injury - 50% chance of playing",
+        "news": "Muscular injury - 75% chance of playing",
         "official_draft_rank": 173,
         "position": "MID",
         "position_id": 3,
@@ -11894,13 +11880,13 @@
         "web_name": "Diarra"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 10,
         "club_name": "Fulham",
         "club_short_name": "FUL",
         "element_id": 268,
         "first_name": "Josh",
-        "news": "Ankle injury - 75% chance of playing",
+        "news": "Ankle injury - Expected back 16 Jan",
         "official_draft_rank": 174,
         "position": "MID",
         "position_id": 3,
@@ -12188,6 +12174,20 @@
         "web_name": "Abraham"
       },
       {
+        "availability_status": "a",
+        "club_id": 8,
+        "club_name": "Crystal Palace",
+        "club_short_name": "CRY",
+        "element_id": 224,
+        "first_name": "Eddie",
+        "news": "",
+        "official_draft_rank": 200,
+        "position": "FWD",
+        "position_id": 4,
+        "second_name": "Nketiah",
+        "web_name": "Nketiah"
+      },
+      {
         "availability_status": "u",
         "club_id": 2,
         "club_name": "Aston Villa",
@@ -12258,13 +12258,13 @@
         "web_name": "Dowman"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 5,
         "club_name": "Brighton",
         "club_short_name": "BHA",
         "element_id": 126,
         "first_name": "Matt",
-        "news": "Ankle injury - Unknown return date",
+        "news": "Ankle injury - 75% chance of playing",
         "official_draft_rank": 206,
         "position": "MID",
         "position_id": 3,
@@ -12278,7 +12278,7 @@
         "club_short_name": "BHA",
         "element_id": 137,
         "first_name": "Stefanos",
-        "news": "Lack of match fitness - 25% chance of playing",
+        "news": "Lack of match fitness - 50% chance of playing",
         "official_draft_rank": 207,
         "position": "FWD",
         "position_id": 4,
@@ -12390,7 +12390,7 @@
         "club_short_name": "BRE",
         "element_id": 108,
         "first_name": "Callum",
-        "news": "Ankle injury - Expected back 12 Dec",
+        "news": "Ankle injury - Expected back 19 Dec",
         "official_draft_rank": 215,
         "position": "FWD",
         "position_id": 4,
@@ -12734,13 +12734,13 @@
         "web_name": "Ángel"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 10,
         "club_name": "Fulham",
         "club_short_name": "FUL",
         "element_id": 638,
         "first_name": "Hugo",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Muscular injury - Expected back 26 Dec",
         "official_draft_rank": 245,
         "position": "MID",
         "position_id": 3,
@@ -12760,6 +12760,20 @@
         "position_id": 3,
         "second_name": "Timber",
         "web_name": "Timber"
+      },
+      {
+        "availability_status": "a",
+        "club_id": 8,
+        "club_name": "Crystal Palace",
+        "club_short_name": "CRY",
+        "element_id": 198,
+        "first_name": "Dean",
+        "news": "",
+        "official_draft_rank": 249,
+        "position": "GKP",
+        "position_id": 1,
+        "second_name": "Henderson",
+        "web_name": "Henderson"
       },
       {
         "availability_status": "a",
@@ -12804,13 +12818,13 @@
         "web_name": "Alderete"
       },
       {
-        "availability_status": "i",
+        "availability_status": "a",
         "club_id": 10,
         "club_name": "Fulham",
         "club_short_name": "FUL",
         "element_id": 253,
         "first_name": "Joachim",
-        "news": "Unspecified injury - Unknown return date",
+        "news": "",
         "official_draft_rank": 255,
         "position": "DEF",
         "position_id": 2,
@@ -13090,7 +13104,7 @@
         "club_short_name": "SUN",
         "element_id": 545,
         "first_name": "Noah",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Calf injury - 75% chance of playing",
         "official_draft_rank": 279,
         "position": "MID",
         "position_id": 3,
@@ -13482,7 +13496,7 @@
         "club_short_name": "MUN",
         "element_id": 419,
         "first_name": "Lisandro",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Unspecified injury - 25% chance of playing",
         "official_draft_rank": 308,
         "position": "DEF",
         "position_id": 2,
@@ -13580,7 +13594,7 @@
         "club_short_name": "LIV",
         "element_id": 360,
         "first_name": "Conor",
-        "news": "Knee injury - Expected back 12 Dec",
+        "news": "Knee injury - Unknown return date",
         "official_draft_rank": 315,
         "position": "DEF",
         "position_id": 2,
@@ -13770,13 +13784,13 @@
         "web_name": "Alcaraz"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 13,
         "club_name": "Leeds",
         "club_short_name": "LEE",
         "element_id": 343,
         "first_name": "Daniel",
-        "news": "Hamstring injury - Unknown return date",
+        "news": "Hamstring injury - 50% chance of playing",
         "official_draft_rank": 329,
         "position": "MID",
         "position_id": 3,
@@ -14154,7 +14168,7 @@
         "club_short_name": "BRE",
         "element_id": 99,
         "first_name": "Antoni",
-        "news": "Lack of match fitness - Expected back 12 Dec",
+        "news": "Lack of match fitness - Expected back 19 Dec",
         "official_draft_rank": 358,
         "position": "MID",
         "position_id": 3,
@@ -14244,20 +14258,6 @@
         "position_id": 4,
         "second_name": "Ferguson",
         "web_name": "Ferguson"
-      },
-      {
-        "availability_status": "a",
-        "club_id": 6,
-        "club_name": "Chelsea",
-        "club_short_name": "CHE",
-        "element_id": 170,
-        "first_name": "Emmanuel",
-        "news": "",
-        "official_draft_rank": 365,
-        "position": "FWD",
-        "position_id": 4,
-        "second_name": "Emegha",
-        "web_name": "Emegha"
       },
       {
         "availability_status": "a",
@@ -15380,13 +15380,13 @@
         "web_name": "Digne"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 10,
         "club_name": "Fulham",
         "club_short_name": "FUL",
         "element_id": 269,
         "first_name": "Ryan",
-        "news": "Thigh injury - 75% chance of playing",
+        "news": "Thigh injury - Unknown return date",
         "official_draft_rank": 460,
         "position": "DEF",
         "position_id": 2,
@@ -15436,13 +15436,13 @@
         "web_name": "Spence"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 20,
         "club_name": "Sunderland",
         "club_short_name": "SUN",
         "element_id": 536,
         "first_name": "Reinildo",
-        "news": "",
+        "news": "Unspecified injury - 75% chance of playing",
         "official_draft_rank": 467,
         "position": "DEF",
         "position_id": 2,
@@ -15647,6 +15647,20 @@
       },
       {
         "availability_status": "a",
+        "club_id": 5,
+        "club_name": "Brighton",
+        "club_short_name": "BHA",
+        "element_id": 114,
+        "first_name": "Olivier",
+        "news": "",
+        "official_draft_rank": 483,
+        "position": "DEF",
+        "position_id": 2,
+        "second_name": "Boscagli",
+        "web_name": "Boscagli"
+      },
+      {
+        "availability_status": "a",
         "club_id": 6,
         "club_name": "Chelsea",
         "club_short_name": "CHE",
@@ -15694,7 +15708,7 @@
         "club_short_name": "BRE",
         "element_id": 90,
         "first_name": "Aaron",
-        "news": "Hamstring injury - Expected back 12 Dec",
+        "news": "Hamstring injury - Expected back 19 Dec",
         "official_draft_rank": 487,
         "position": "DEF",
         "position_id": 2,
@@ -16178,13 +16192,13 @@
         "web_name": "Valdimarsson"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 4,
         "club_name": "Brentford",
         "club_short_name": "BRE",
         "element_id": 107,
         "first_name": "Kaye",
-        "news": "Unspecified injury - Unknown return date",
+        "news": "Foot injury - 25% chance of playing",
         "official_draft_rank": 523,
         "position": "FWD",
         "position_id": 4,
@@ -16304,13 +16318,13 @@
         "web_name": "Ji-soo"
       },
       {
-        "availability_status": "a",
+        "availability_status": "i",
         "club_id": 4,
         "club_name": "Brentford",
         "club_short_name": "BRE",
         "element_id": 93,
         "first_name": "Jannik",
-        "news": "",
+        "news": "Knock - Unknown return date",
         "official_draft_rank": 532,
         "position": "DEF",
         "position_id": 2,
@@ -16837,20 +16851,6 @@
       },
       {
         "availability_status": "a",
-        "club_id": 11,
-        "club_name": "Hull City",
-        "club_short_name": "HUL",
-        "element_id": 571,
-        "first_name": "Konstantinos",
-        "news": "",
-        "official_draft_rank": 570,
-        "position": "GKP",
-        "position_id": 1,
-        "second_name": "Tzolakis",
-        "web_name": "Tzolakis"
-      },
-      {
-        "availability_status": "a",
         "club_id": 18,
         "club_name": "Nott'm Forest",
         "club_short_name": "NFO",
@@ -16906,13 +16906,13 @@
         "web_name": "Sanchez"
       },
       {
-        "availability_status": "i",
+        "availability_status": "a",
         "club_id": 2,
         "club_name": "Aston Villa",
         "club_short_name": "AVL",
         "element_id": 596,
         "first_name": "Matteo",
-        "news": "Hamstring injury - Expected back 13 Dec",
+        "news": "",
         "official_draft_rank": 576,
         "position": "DEF",
         "position_id": 2,
@@ -16954,7 +16954,7 @@
         "club_short_name": "BHA",
         "element_id": 608,
         "first_name": "Malick",
-        "news": "Unspecified injury - Unknown return date",
+        "news": "Knee injury - Unknown return date",
         "official_draft_rank": 579,
         "position": "MID",
         "position_id": 3,
@@ -17606,13 +17606,13 @@
         "web_name": "Brau"
       },
       {
-        "availability_status": "i",
+        "availability_status": "d",
         "club_id": 7,
         "club_name": "Coventry City",
         "club_short_name": "COV",
         "element_id": 182,
         "first_name": "Aurèle",
-        "news": "Calf injury - Unknown return date",
+        "news": "Calf injury - 75% chance of playing",
         "official_draft_rank": 626,
         "position": "DEF",
         "position_id": 2,
@@ -17956,13 +17956,13 @@
         "web_name": "Johnson"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 12,
         "club_name": "Ipswich Town",
         "club_short_name": "IPS",
         "element_id": 308,
         "first_name": "Darnell",
-        "news": "Knee injury - 50% chance of playing",
+        "news": "Knee injury - Unknown return date",
         "official_draft_rank": 651,
         "position": "DEF",
         "position_id": 2,
@@ -18032,7 +18032,7 @@
         "club_short_name": "LIV",
         "element_id": 363,
         "first_name": "Giovanni",
-        "news": "Knee injury - Expected back 12 Dec",
+        "news": "Knee injury - Unknown return date",
         "official_draft_rank": 656,
         "position": "DEF",
         "position_id": 2,
@@ -18362,7 +18362,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-11T05:52:47.457471Z",
+    "generated_at": "2026-12-11T23:30:33.729222Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -18561,20 +18561,20 @@
           },
           {
             "availability_status": "a",
-            "club_id": 3,
-            "club_name": "Bournemouth",
-            "club_short_name": "BOU",
-            "element_id": 67,
+            "club_id": 8,
+            "club_name": "Crystal Palace",
+            "club_short_name": "CRY",
+            "element_id": 211,
             "entry_id": 42888,
             "entry_name": "AGFs Førstehold",
-            "first_name": "Rayan Vitor",
+            "first_name": "Yéremy",
             "league_entry_id": 42948,
             "news": "",
-            "official_draft_rank": 48,
+            "official_draft_rank": 166,
             "position": "MID",
             "position_id": 3,
-            "second_name": "Simplício Rocha",
-            "web_name": "Rayan"
+            "second_name": "Pino Santos",
+            "web_name": "Yeremy"
           },
           {
             "availability_status": "a",
@@ -18951,23 +18951,6 @@
           },
           {
             "availability_status": "a",
-            "club_id": 5,
-            "club_name": "Brighton",
-            "club_short_name": "BHA",
-            "element_id": 114,
-            "entry_id": 137912,
-            "entry_name": "Grove Løjer",
-            "first_name": "Olivier",
-            "league_entry_id": 138520,
-            "news": "",
-            "official_draft_rank": 483,
-            "position": "DEF",
-            "position_id": 2,
-            "second_name": "Boscagli",
-            "web_name": "Boscagli"
-          },
-          {
-            "availability_status": "a",
             "club_id": 4,
             "club_name": "Brentford",
             "club_short_name": "BRE",
@@ -18982,6 +18965,23 @@
             "position_id": 2,
             "second_name": "Kayode",
             "web_name": "Kayode"
+          },
+          {
+            "availability_status": "a",
+            "club_id": 20,
+            "club_name": "Sunderland",
+            "club_short_name": "SUN",
+            "element_id": 533,
+            "entry_id": 137912,
+            "entry_name": "Grove Løjer",
+            "first_name": "Nordi",
+            "league_entry_id": 138520,
+            "news": "",
+            "official_draft_rank": 119,
+            "position": "DEF",
+            "position_id": 2,
+            "second_name": "Mukiele",
+            "web_name": "Mukiele"
           },
           {
             "availability_status": "a",
@@ -19010,7 +19010,7 @@
             "entry_name": "Grove Løjer",
             "first_name": "Virgil",
             "league_entry_id": 138520,
-            "news": "Knee injury - 75% chance of playing",
+            "news": "Knee injury - 50% chance of playing",
             "official_draft_rank": 33,
             "position": "DEF",
             "position_id": 2,
@@ -19367,6 +19367,23 @@
           },
           {
             "availability_status": "a",
+            "club_id": 6,
+            "club_name": "Chelsea",
+            "club_short_name": "CHE",
+            "element_id": 170,
+            "entry_id": 138032,
+            "entry_name": "Hyggemix",
+            "first_name": "Emmanuel",
+            "league_entry_id": 138641,
+            "news": "",
+            "official_draft_rank": 365,
+            "position": "FWD",
+            "position_id": 4,
+            "second_name": "Emegha",
+            "web_name": "Emegha"
+          },
+          {
+            "availability_status": "a",
             "club_id": 10,
             "club_name": "Fulham",
             "club_short_name": "FUL",
@@ -19398,23 +19415,6 @@
             "position_id": 4,
             "second_name": "Havertz",
             "web_name": "Havertz"
-          },
-          {
-            "availability_status": "a",
-            "club_id": 8,
-            "club_name": "Crystal Palace",
-            "club_short_name": "CRY",
-            "element_id": 224,
-            "entry_id": 138032,
-            "entry_name": "Hyggemix",
-            "first_name": "Eddie",
-            "league_entry_id": 138641,
-            "news": "",
-            "official_draft_rank": 200,
-            "position": "FWD",
-            "position_id": 4,
-            "second_name": "Nketiah",
-            "web_name": "Nketiah"
           }
         ]
       },
@@ -19884,7 +19884,7 @@
             "entry_name": "Senile Supersubs",
             "first_name": "Bukayo",
             "league_entry_id": 252790,
-            "news": "Thigh injury - Expected back 20 Dec",
+            "news": "Thigh injury - Expected back 27 Dec",
             "official_draft_rank": 3,
             "position": "MID",
             "position_id": 3,
@@ -19952,20 +19952,20 @@
         "players": [
           {
             "availability_status": "a",
-            "club_id": 8,
-            "club_name": "Crystal Palace",
-            "club_short_name": "CRY",
-            "element_id": 198,
+            "club_id": 11,
+            "club_name": "Hull City",
+            "club_short_name": "HUL",
+            "element_id": 571,
             "entry_id": 318564,
             "entry_name": "La Liga es la mejor",
-            "first_name": "Dean",
+            "first_name": "Konstantinos",
             "league_entry_id": 321694,
             "news": "",
-            "official_draft_rank": 249,
+            "official_draft_rank": 570,
             "position": "GKP",
             "position_id": 1,
-            "second_name": "Henderson",
-            "web_name": "Henderson"
+            "second_name": "Tzolakis",
+            "web_name": "Tzolakis"
           },
           {
             "availability_status": "a",
@@ -20028,7 +20028,7 @@
             "entry_name": "La Liga es la mejor",
             "first_name": "Lewis",
             "league_entry_id": 321694,
-            "news": "Unspecified injury - Unknown return date",
+            "news": "Hip injury - Unknown return date",
             "official_draft_rank": 456,
             "position": "DEF",
             "position_id": 2,
@@ -20164,7 +20164,7 @@
             "entry_name": "La Liga es la mejor",
             "first_name": "Brian",
             "league_entry_id": 321694,
-            "news": "Muscular injury - 50% chance of playing",
+            "news": "Muscular injury - 75% chance of playing",
             "official_draft_rank": 88,
             "position": "FWD",
             "position_id": 4,
@@ -28935,8 +28935,8 @@
         "region_code_short": "DK",
         "region_name": "Denmark",
         "started_event": 1,
-        "transactions_event": 0,
-        "transactions_total": 21
+        "transactions_event": 1,
+        "transactions_total": 22
       }
     },
     "138032": {
@@ -28953,8 +28953,8 @@
         "region_code_short": "DK",
         "region_name": "Denmark",
         "started_event": 1,
-        "transactions_event": 0,
-        "transactions_total": 4
+        "transactions_event": 1,
+        "transactions_total": 5
       }
     },
     "138139": {
@@ -29007,8 +29007,8 @@
         "region_code_short": "DK",
         "region_name": "Denmark",
         "started_event": 1,
-        "transactions_event": 0,
-        "transactions_total": 6
+        "transactions_event": 1,
+        "transactions_total": 7
       }
     },
     "42888": {
@@ -29025,8 +29025,8 @@
         "region_code_short": "DK",
         "region_name": "Denmark",
         "started_event": 1,
-        "transactions_event": 0,
-        "transactions_total": 34
+        "transactions_event": 1,
+        "transactions_total": 35
       }
     }
   },
@@ -29554,7 +29554,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-11T05:52:48.616407Z",
+  "generated_at": "2026-12-11T23:30:35.709677Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -989904,7 +989904,7 @@
             "first_name": "Bukayo",
             "id": 12,
             "minutes": 596,
-            "news": "Thigh injury - Expected back 20 Dec",
+            "news": "Thigh injury - Expected back 27 Dec",
             "second_name": "Saka",
             "status": "i",
             "team": 1,
@@ -990002,16 +990002,16 @@
             "web_name": "Martinelli"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 0,
             "draft_rank": 131,
             "element_type": 3,
             "first_name": "Martín",
             "id": 19,
             "minutes": 100,
-            "news": "Hamstring injury - Expected back 13 Dec",
+            "news": "Hamstring injury - 75% chance of playing",
             "second_name": "Zubimendi Ibáñez",
-            "status": "i",
+            "status": "d",
             "team": 1,
             "total_points": 7,
             "web_name": "Zubimendi"
@@ -990984,7 +990984,7 @@
             "first_name": "Nathan",
             "id": 84,
             "minutes": 241,
-            "news": "Knee injury - Expected back 12 Dec",
+            "news": "Knee injury - Expected back 19 Dec",
             "second_name": "Collins",
             "status": "i",
             "team": 4,
@@ -991074,7 +991074,7 @@
             "first_name": "Aaron",
             "id": 90,
             "minutes": 350,
-            "news": "Hamstring injury - Expected back 12 Dec",
+            "news": "Hamstring injury - Expected back 19 Dec",
             "second_name": "Hickey",
             "status": "i",
             "team": 4,
@@ -991112,16 +991112,16 @@
             "web_name": "Ji-soo"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 532,
             "element_type": 2,
             "first_name": "Jannik",
             "id": 93,
             "minutes": 298,
-            "news": "",
+            "news": "Knock - Unknown return date",
             "second_name": "Schuster",
-            "status": "a",
+            "status": "i",
             "team": 4,
             "total_points": 22,
             "web_name": "Schuster"
@@ -991209,7 +991209,7 @@
             "first_name": "Antoni",
             "id": 99,
             "minutes": 0,
-            "news": "Lack of match fitness - Expected back 12 Dec",
+            "news": "Lack of match fitness - Expected back 19 Dec",
             "second_name": "Milambo",
             "status": "i",
             "team": 4,
@@ -991322,16 +991322,16 @@
             "web_name": "Thiago"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 25,
             "chance_of_playing_this_round": 0,
             "draft_rank": 523,
             "element_type": 4,
             "first_name": "Kaye",
             "id": 107,
             "minutes": 0,
-            "news": "Unspecified injury - Unknown return date",
+            "news": "Foot injury - 25% chance of playing",
             "second_name": "Furo",
-            "status": "i",
+            "status": "d",
             "team": 4,
             "total_points": 0,
             "web_name": "Furo"
@@ -991344,7 +991344,7 @@
             "first_name": "Callum",
             "id": 108,
             "minutes": 199,
-            "news": "Ankle injury - Expected back 12 Dec",
+            "news": "Ankle injury - Expected back 19 Dec",
             "second_name": "Wilson",
             "status": "i",
             "team": 4,
@@ -991464,7 +991464,7 @@
             "first_name": "Lewis",
             "id": 116,
             "minutes": 839,
-            "news": "Unspecified injury - Unknown return date",
+            "news": "Hip injury - Unknown return date",
             "second_name": "Dunk",
             "status": "i",
             "team": 5,
@@ -991607,16 +991607,16 @@
             "web_name": "Georginio"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 0,
             "draft_rank": 206,
             "element_type": 3,
             "first_name": "Matt",
             "id": 126,
             "minutes": 10,
-            "news": "Ankle injury - Unknown return date",
+            "news": "Ankle injury - 75% chance of playing",
             "second_name": "O'Riley",
-            "status": "i",
+            "status": "d",
             "team": 5,
             "total_points": 2,
             "web_name": "O'Riley"
@@ -991772,14 +991772,14 @@
             "web_name": "Welbeck"
           },
           {
-            "chance_of_playing_next_round": 25,
+            "chance_of_playing_next_round": 50,
             "chance_of_playing_this_round": 25,
             "draft_rank": 207,
             "element_type": 4,
             "first_name": "Stefanos",
             "id": 137,
             "minutes": 0,
-            "news": "Lack of match fitness - 25% chance of playing",
+            "news": "Lack of match fitness - 50% chance of playing",
             "second_name": "Tzimas",
             "status": "d",
             "team": 5,
@@ -992447,16 +992447,16 @@
             "web_name": "Brau"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 0,
             "draft_rank": 626,
             "element_type": 2,
             "first_name": "Aurèle",
             "id": 182,
             "minutes": 360,
-            "news": "Calf injury - Unknown return date",
+            "news": "Calf injury - 75% chance of playing",
             "second_name": "Amenda",
-            "status": "i",
+            "status": "d",
             "team": 7,
             "total_points": 4,
             "web_name": "Amenda"
@@ -992717,16 +992717,16 @@
             "web_name": "Benitez"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 0,
             "draft_rank": 64,
             "element_type": 2,
             "first_name": "Maxence",
             "id": 200,
             "minutes": 634,
-            "news": "Hamstring injury - Unknown return date",
+            "news": "",
             "second_name": "Lacroix",
-            "status": "i",
+            "status": "a",
             "team": 6,
             "total_points": 24,
             "web_name": "Lacroix"
@@ -993512,16 +993512,16 @@
             "web_name": "McNally"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 0,
             "draft_rank": 255,
             "element_type": 2,
             "first_name": "Joachim",
             "id": 253,
             "minutes": 190,
-            "news": "Unspecified injury - Unknown return date",
+            "news": "",
             "second_name": "Andersen",
-            "status": "i",
+            "status": "a",
             "team": 10,
             "total_points": 3,
             "web_name": "Andersen"
@@ -993654,7 +993654,7 @@
             "first_name": "Emile",
             "id": 262,
             "minutes": 41,
-            "news": "Hip injury - Expected back 12 Dec",
+            "news": "Hip injury - Unknown return date",
             "second_name": "Smith Rowe",
             "status": "i",
             "team": 10,
@@ -993737,31 +993737,31 @@
             "web_name": "Lukić"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 174,
             "element_type": 3,
             "first_name": "Josh",
             "id": 268,
             "minutes": 1063,
-            "news": "Ankle injury - 75% chance of playing",
+            "news": "Ankle injury - Expected back 16 Jan",
             "second_name": "King",
-            "status": "d",
+            "status": "i",
             "team": 10,
             "total_points": 50,
             "web_name": "King"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 460,
             "element_type": 2,
             "first_name": "Ryan",
             "id": 269,
             "minutes": 402,
-            "news": "Thigh injury - 75% chance of playing",
+            "news": "Thigh injury - Unknown return date",
             "second_name": "Sessegnon",
-            "status": "d",
+            "status": "i",
             "team": 10,
             "total_points": 14,
             "web_name": "Sessegnon"
@@ -994337,16 +994337,16 @@
             "web_name": "Johnson"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 50,
             "draft_rank": 651,
             "element_type": 2,
             "first_name": "Darnell",
             "id": 308,
             "minutes": 107,
-            "news": "Knee injury - 50% chance of playing",
+            "news": "Knee injury - Unknown return date",
             "second_name": "Furlong",
-            "status": "d",
+            "status": "i",
             "team": 12,
             "total_points": 2,
             "web_name": "Furlong"
@@ -994742,46 +994742,46 @@
             "web_name": "Muharemović"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 72,
             "element_type": 3,
             "first_name": "Anton",
             "id": 335,
             "minutes": 771,
-            "news": "",
+            "news": "Hip injury - 75% chance of playing",
             "second_name": "Stach",
-            "status": "a",
+            "status": "d",
             "team": 13,
             "total_points": 37,
             "web_name": "Stach"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 82,
             "element_type": 3,
             "first_name": "Noah",
             "id": 336,
             "minutes": 735,
-            "news": "Knock - 75% chance of playing",
+            "news": "Thigh injury - Expected back 1 Jan",
             "second_name": "Okafor",
-            "status": "d",
+            "status": "i",
             "team": 13,
             "total_points": 49,
             "web_name": "Okafor"
           },
           {
-            "chance_of_playing_next_round": null,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": null,
             "draft_rank": 133,
             "element_type": 3,
             "first_name": "Brenden",
             "id": 337,
             "minutes": 379,
-            "news": "",
+            "news": "Foot injury - Unknown return date",
             "second_name": "Aaronson",
-            "status": "a",
+            "status": "i",
             "team": 13,
             "total_points": 22,
             "web_name": "Aaronson"
@@ -994862,16 +994862,16 @@
             "web_name": "Harrison"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 50,
             "chance_of_playing_this_round": 0,
             "draft_rank": 329,
             "element_type": 3,
             "first_name": "Daniel",
             "id": 343,
             "minutes": 161,
-            "news": "Hamstring injury - Unknown return date",
+            "news": "Hamstring injury - 50% chance of playing",
             "second_name": "James",
-            "status": "i",
+            "status": "d",
             "team": 13,
             "total_points": 6,
             "web_name": "James"
@@ -994922,16 +994922,16 @@
             "web_name": "Calvert-Lewin"
           },
           {
-            "chance_of_playing_next_round": null,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": null,
             "draft_rank": 168,
             "element_type": 4,
             "first_name": "Lukas",
             "id": 347,
             "minutes": 244,
-            "news": "",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Nmecha",
-            "status": "a",
+            "status": "d",
             "team": 13,
             "total_points": 19,
             "web_name": "Nmecha"
@@ -995057,14 +995057,14 @@
             "web_name": "Davies"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 50,
             "chance_of_playing_this_round": 100,
             "draft_rank": 33,
             "element_type": 2,
             "first_name": "Virgil",
             "id": 356,
             "minutes": 1260,
-            "news": "Knee injury - 75% chance of playing",
+            "news": "Knee injury - 50% chance of playing",
             "second_name": "van Dijk",
             "status": "d",
             "team": 14,
@@ -995124,7 +995124,7 @@
             "first_name": "Conor",
             "id": 360,
             "minutes": 0,
-            "news": "Knee injury - Expected back 12 Dec",
+            "news": "Knee injury - Unknown return date",
             "second_name": "Bradley",
             "status": "i",
             "team": 14,
@@ -995169,7 +995169,7 @@
             "first_name": "Giovanni",
             "id": 363,
             "minutes": 0,
-            "news": "Knee injury - Expected back 12 Dec",
+            "news": "Knee injury - Unknown return date",
             "second_name": "Leoni",
             "status": "i",
             "team": 14,
@@ -996002,14 +996002,14 @@
             "web_name": "Maguire"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 25,
             "chance_of_playing_this_round": 100,
             "draft_rank": 308,
             "element_type": 2,
             "first_name": "Lisandro",
             "id": 419,
             "minutes": 791,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Unspecified injury - 25% chance of playing",
             "second_name": "Martínez",
             "status": "d",
             "team": 16,
@@ -997082,16 +997082,16 @@
             "web_name": "Wood"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 81,
             "element_type": 4,
             "first_name": "Igor Jesus",
             "id": 491,
             "minutes": 526,
-            "news": "",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Maciel da Cruz",
-            "status": "a",
+            "status": "d",
             "team": 18,
             "total_points": 23,
             "web_name": "Igor Jesus"
@@ -997757,16 +997757,16 @@
             "web_name": "Alderete"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 467,
             "element_type": 2,
             "first_name": "Reinildo",
             "id": 536,
             "minutes": 1152,
-            "news": "",
+            "news": "Unspecified injury - 75% chance of playing",
             "second_name": "Mandava",
-            "status": "a",
+            "status": "d",
             "team": 20,
             "total_points": 40,
             "web_name": "Reinildo"
@@ -997854,7 +997854,7 @@
             "first_name": "Enzo",
             "id": 542,
             "minutes": 1021,
-            "news": "Knee injury - Expected back 13 Dec",
+            "news": "Knee injury - Unknown return date",
             "second_name": "Le Fée",
             "status": "i",
             "team": 20,
@@ -997862,14 +997862,14 @@
             "web_name": "E.Le Fée"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 50,
             "draft_rank": 173,
             "element_type": 3,
             "first_name": "Habib",
             "id": 543,
             "minutes": 70,
-            "news": "Muscular injury - 50% chance of playing",
+            "news": "Muscular injury - 75% chance of playing",
             "second_name": "Diarra",
             "status": "d",
             "team": 20,
@@ -997899,7 +997899,7 @@
             "first_name": "Noah",
             "id": 545,
             "minutes": 1195,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Calf injury - 75% chance of playing",
             "second_name": "Sadiki",
             "status": "d",
             "team": 20,
@@ -997997,14 +997997,14 @@
             "web_name": "N.Angulo"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 50,
             "draft_rank": 88,
             "element_type": 4,
             "first_name": "Brian",
             "id": 552,
             "minutes": 619,
-            "news": "Muscular injury - 50% chance of playing",
+            "news": "Muscular injury - 75% chance of playing",
             "second_name": "Brobbey",
             "status": "d",
             "team": 20,
@@ -998657,16 +998657,16 @@
             "web_name": "Dedić"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 0,
             "draft_rank": 576,
             "element_type": 2,
             "first_name": "Matteo",
             "id": 596,
             "minutes": 158,
-            "news": "Hamstring injury - Expected back 13 Dec",
+            "news": "",
             "second_name": "Ruggeri",
-            "status": "i",
+            "status": "a",
             "team": 2,
             "total_points": 6,
             "web_name": "Ruggeri"
@@ -998844,7 +998844,7 @@
             "first_name": "Malick",
             "id": 608,
             "minutes": 322,
-            "news": "Unspecified injury - Unknown return date",
+            "news": "Knee injury - Unknown return date",
             "second_name": "Yalcouyé",
             "status": "i",
             "team": 5,
@@ -999287,16 +999287,16 @@
             "web_name": "Maitland-Niles"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 245,
             "element_type": 3,
             "first_name": "Hugo",
             "id": 638,
             "minutes": 203,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Muscular injury - Expected back 26 Dec",
             "second_name": "Larsson",
-            "status": "d",
+            "status": "i",
             "team": 10,
             "total_points": 17,
             "web_name": "Larsson"
@@ -1000667,12 +1000667,6 @@
             "status": "a"
           },
           {
-            "element": 533,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 326,
             "in_accepted_trade": false,
             "owner": null,
@@ -1001873,12 +1001867,6 @@
             "status": "a"
           },
           {
-            "element": 211,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 365,
             "in_accepted_trade": false,
             "owner": null,
@@ -1002084,12 +1002072,6 @@
           },
           {
             "element": 243,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
-            "element": 170,
             "in_accepted_trade": false,
             "owner": null,
             "status": "a"
@@ -1002845,12 +1002827,6 @@
             "status": "a"
           },
           {
-            "element": 571,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 572,
             "in_accepted_trade": false,
             "owner": null,
@@ -1003469,6 +1003445,30 @@
             "status": "a"
           },
           {
+            "element": 198,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
+            "element": 114,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
+            "element": 224,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
+            "element": 67,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
             "element": 124,
             "in_accepted_trade": false,
             "owner": 318564,
@@ -1003535,12 +1003535,6 @@
             "status": "o"
           },
           {
-            "element": 198,
-            "in_accepted_trade": false,
-            "owner": 318564,
-            "status": "o"
-          },
-          {
             "element": 346,
             "in_accepted_trade": false,
             "owner": 138139,
@@ -1003577,6 +1003571,12 @@
             "status": "o"
           },
           {
+            "element": 533,
+            "in_accepted_trade": false,
+            "owner": 137912,
+            "status": "o"
+          },
+          {
             "element": 68,
             "in_accepted_trade": false,
             "owner": 138139,
@@ -1003589,12 +1003589,6 @@
             "status": "o"
           },
           {
-            "element": 114,
-            "in_accepted_trade": false,
-            "owner": 137912,
-            "status": "o"
-          },
-          {
             "element": 13,
             "in_accepted_trade": false,
             "owner": 250589,
@@ -1003602,12 +1003596,6 @@
           },
           {
             "element": 384,
-            "in_accepted_trade": false,
-            "owner": 138032,
-            "status": "o"
-          },
-          {
-            "element": 224,
             "in_accepted_trade": false,
             "owner": 138032,
             "status": "o"
@@ -1003913,6 +1003901,12 @@
             "status": "o"
           },
           {
+            "element": 211,
+            "in_accepted_trade": false,
+            "owner": 42888,
+            "status": "o"
+          },
+          {
             "element": 109,
             "in_accepted_trade": false,
             "owner": 318564,
@@ -1003943,15 +1003937,15 @@
             "status": "o"
           },
           {
-            "element": 67,
+            "element": 106,
             "in_accepted_trade": false,
             "owner": 42888,
             "status": "o"
           },
           {
-            "element": 106,
+            "element": 170,
             "in_accepted_trade": false,
-            "owner": 42888,
+            "owner": 138032,
             "status": "o"
           },
           {
@@ -1004066,6 +1004060,12 @@
             "element": 569,
             "in_accepted_trade": false,
             "owner": 138032,
+            "status": "o"
+          },
+          {
+            "element": 571,
+            "in_accepted_trade": false,
+            "owner": 318564,
             "status": "o"
           },
           {
@@ -1004746,12 +1004746,6 @@
             "status": "a"
           },
           {
-            "element": 533,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 326,
             "in_accepted_trade": false,
             "owner": null,
@@ -1005952,12 +1005946,6 @@
             "status": "a"
           },
           {
-            "element": 211,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 365,
             "in_accepted_trade": false,
             "owner": null,
@@ -1006163,12 +1006151,6 @@
           },
           {
             "element": 243,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
-            "element": 170,
             "in_accepted_trade": false,
             "owner": null,
             "status": "a"
@@ -1006924,12 +1006906,6 @@
             "status": "a"
           },
           {
-            "element": 571,
-            "in_accepted_trade": false,
-            "owner": null,
-            "status": "a"
-          },
-          {
             "element": 572,
             "in_accepted_trade": false,
             "owner": null,
@@ -1007548,6 +1007524,30 @@
             "status": "a"
           },
           {
+            "element": 198,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
+            "element": 114,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
+            "element": 224,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
+            "element": 67,
+            "in_accepted_trade": false,
+            "owner": null,
+            "status": "l"
+          },
+          {
             "element": 124,
             "in_accepted_trade": false,
             "owner": 318564,
@@ -1007614,12 +1007614,6 @@
             "status": "o"
           },
           {
-            "element": 198,
-            "in_accepted_trade": false,
-            "owner": 318564,
-            "status": "o"
-          },
-          {
             "element": 346,
             "in_accepted_trade": false,
             "owner": 138139,
@@ -1007656,6 +1007650,12 @@
             "status": "o"
           },
           {
+            "element": 533,
+            "in_accepted_trade": false,
+            "owner": 137912,
+            "status": "o"
+          },
+          {
             "element": 68,
             "in_accepted_trade": false,
             "owner": 138139,
@@ -1007668,12 +1007668,6 @@
             "status": "o"
           },
           {
-            "element": 114,
-            "in_accepted_trade": false,
-            "owner": 137912,
-            "status": "o"
-          },
-          {
             "element": 13,
             "in_accepted_trade": false,
             "owner": 250589,
@@ -1007681,12 +1007675,6 @@
           },
           {
             "element": 384,
-            "in_accepted_trade": false,
-            "owner": 138032,
-            "status": "o"
-          },
-          {
-            "element": 224,
             "in_accepted_trade": false,
             "owner": 138032,
             "status": "o"
@@ -1007992,6 +1007980,12 @@
             "status": "o"
           },
           {
+            "element": 211,
+            "in_accepted_trade": false,
+            "owner": 42888,
+            "status": "o"
+          },
+          {
             "element": 109,
             "in_accepted_trade": false,
             "owner": 318564,
@@ -1008022,15 +1008016,15 @@
             "status": "o"
           },
           {
-            "element": 67,
+            "element": 106,
             "in_accepted_trade": false,
             "owner": 42888,
             "status": "o"
           },
           {
-            "element": 106,
+            "element": 170,
             "in_accepted_trade": false,
-            "owner": 42888,
+            "owner": 138032,
             "status": "o"
           },
           {
@@ -1008145,6 +1008139,12 @@
             "element": 569,
             "in_accepted_trade": false,
             "owner": 138032,
+            "status": "o"
+          },
+          {
+            "element": 571,
+            "in_accepted_trade": false,
+            "owner": 318564,
             "status": "o"
           },
           {
@@ -1044807,7 +1044807,7 @@
           "start_event": 1,
           "stop_event": 38,
           "trades": "y",
-          "transaction_mode": "waivers",
+          "transaction_mode": "free-agency",
           "variety": "x"
         },
         "league_entries": [
@@ -1052334,7 +1052334,7 @@
           "data_checked": true,
           "gameweek": 14,
           "gameweek_finished": true,
-          "generated_at": "2026-12-11T05:52:48.616407Z",
+          "generated_at": "2026-12-11T23:30:35.709677Z",
           "league_id": 8905,
           "recap_fingerprint": "c8894907029d48f8d8d7a82c30886f50adeedee4fdc9b2a7b86b623a7c3b00b5",
           "recap_ready": true,
@@ -1063397,7 +1063397,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-11T05:52:48.616407Z",
+        "generated_at": "2026-12-11T23:30:35.709677Z",
         "latest_complete_gameweek": 14,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1063417,7 +1063417,7 @@
         "number_of_entries": 7,
         "previous_gameweek": 13,
         "proposed_waivers": {
-          "count": 57,
+          "count": 58,
           "source_available": true
         },
         "schema_version": 6,
@@ -1065286,18 +1065286,78 @@
             "kind": "f",
             "priority": null,
             "result": "a"
+          },
+          {
+            "added": "2026-12-05T18:49:40.491062Z",
+            "element_in": 170,
+            "element_out": 224,
+            "entry": 138032,
+            "event": 15,
+            "id": 25389744,
+            "index": 1,
+            "kind": "w",
+            "priority": 1,
+            "result": "a"
+          },
+          {
+            "added": "2026-12-10T20:35:23.533790Z",
+            "element_in": 533,
+            "element_out": 114,
+            "entry": 137912,
+            "event": 15,
+            "id": 26054860,
+            "index": 4,
+            "kind": "w",
+            "priority": 1,
+            "result": "a"
+          },
+          {
+            "added": "2026-12-11T09:14:29.865658Z",
+            "element_in": 571,
+            "element_out": 198,
+            "entry": 318564,
+            "event": 15,
+            "id": 26200245,
+            "index": 3,
+            "kind": "w",
+            "priority": 1,
+            "result": "a"
+          },
+          {
+            "added": "2026-12-11T11:14:02.559984Z",
+            "element_in": 211,
+            "element_out": 67,
+            "entry": 42888,
+            "event": 15,
+            "id": 26251205,
+            "index": 2,
+            "kind": "w",
+            "priority": 1,
+            "result": "a"
+          },
+          {
+            "added": "2026-12-11T11:14:02.560001Z",
+            "element_in": 512,
+            "element_out": 67,
+            "entry": 42888,
+            "event": 15,
+            "id": 26251206,
+            "index": 5,
+            "kind": "w",
+            "priority": 2,
+            "result": "do"
           }
         ]
       },
       "transactions_enriched": {
         "data_quality": {
           "note": "Only records with an explicit recognized kind are labelled waiver, free_agent, trade or draft.",
-          "records_enriched": 153,
-          "records_received": 153,
+          "records_enriched": 158,
+          "records_received": 158,
           "source_available": true,
-          "typed_records": 153
+          "typed_records": 158
         },
-        "generated_at": "2026-12-11T05:52:47.455359Z",
+        "generated_at": "2026-12-11T23:30:33.727572Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1066217,13 +1066277,13 @@
               "web_name": "Delap"
             },
             "element_out": {
-              "availability_status": "a",
+              "availability_status": "d",
               "club_id": 18,
               "club_name": "Nott'm Forest",
               "club_short_name": "NFO",
               "element_id": 491,
               "first_name": "Igor Jesus",
-              "news": "",
+              "news": "Illness - 75% chance of playing",
               "official_draft_rank": 81,
               "position": "FWD",
               "position_id": 4,
@@ -1066541,7 +1066601,7 @@
               "club_short_name": "BRE",
               "element_id": 84,
               "first_name": "Nathan",
-              "news": "Knee injury - Expected back 12 Dec",
+              "news": "Knee injury - Expected back 19 Dec",
               "official_draft_rank": 132,
               "position": "DEF",
               "position_id": 2,
@@ -1067210,13 +1067270,13 @@
           },
           {
             "element_in": {
-              "availability_status": "a",
+              "availability_status": "d",
               "club_id": 13,
               "club_name": "Leeds",
               "club_short_name": "LEE",
               "element_id": 335,
               "first_name": "Anton",
-              "news": "",
+              "news": "Hip injury - 75% chance of playing",
               "official_draft_rank": 72,
               "position": "MID",
               "position_id": 3,
@@ -1069026,13 +1069086,13 @@
               "web_name": "Bogle"
             },
             "element_out": {
-              "availability_status": "i",
+              "availability_status": "a",
               "club_id": 10,
               "club_name": "Fulham",
               "club_short_name": "FUL",
               "element_id": 253,
               "first_name": "Joachim",
-              "news": "Unspecified injury - Unknown return date",
+              "news": "",
               "official_draft_rank": 255,
               "position": "DEF",
               "position_id": 2,
@@ -1069436,13 +1069496,13 @@
           },
           {
             "element_in": {
-              "availability_status": "d",
+              "availability_status": "i",
               "club_id": 10,
               "club_name": "Fulham",
               "club_short_name": "FUL",
               "element_id": 268,
               "first_name": "Josh",
-              "news": "Ankle injury - 75% chance of playing",
+              "news": "Ankle injury - Expected back 16 Jan",
               "official_draft_rank": 174,
               "position": "MID",
               "position_id": 3,
@@ -1070139,13 +1070199,13 @@
               "web_name": "Manzambi"
             },
             "element_out": {
-              "availability_status": "d",
+              "availability_status": "i",
               "club_id": 10,
               "club_name": "Fulham",
               "club_short_name": "FUL",
               "element_id": 268,
               "first_name": "Josh",
-              "news": "Ankle injury - 75% chance of playing",
+              "news": "Ankle injury - Expected back 16 Jan",
               "official_draft_rank": 174,
               "position": "MID",
               "position_id": 3,
@@ -1070231,13 +1070291,13 @@
           },
           {
             "element_in": {
-              "availability_status": "a",
+              "availability_status": "d",
               "club_id": 13,
               "club_name": "Leeds",
               "club_short_name": "LEE",
               "element_id": 335,
               "first_name": "Anton",
-              "news": "",
+              "news": "Hip injury - 75% chance of playing",
               "official_draft_rank": 72,
               "position": "MID",
               "position_id": 3,
@@ -1070351,13 +1070411,13 @@
               "web_name": "Bobb"
             },
             "element_out": {
-              "availability_status": "d",
+              "availability_status": "i",
               "club_id": 10,
               "club_name": "Fulham",
               "club_short_name": "FUL",
               "element_id": 268,
               "first_name": "Josh",
-              "news": "Ankle injury - 75% chance of playing",
+              "news": "Ankle injury - Expected back 16 Jan",
               "official_draft_rank": 174,
               "position": "MID",
               "position_id": 3,
@@ -1070502,7 +1070562,7 @@
               "club_short_name": "BHA",
               "element_id": 116,
               "first_name": "Lewis",
-              "news": "Unspecified injury - Unknown return date",
+              "news": "Hip injury - Unknown return date",
               "official_draft_rank": 456,
               "position": "DEF",
               "position_id": 2,
@@ -1070728,7 +1070788,7 @@
               "club_short_name": "BHA",
               "element_id": 116,
               "first_name": "Lewis",
-              "news": "Unspecified injury - Unknown return date",
+              "news": "Hip injury - Unknown return date",
               "official_draft_rank": 456,
               "position": "DEF",
               "position_id": 2,
@@ -1071026,13 +1071086,13 @@
           },
           {
             "element_in": {
-              "availability_status": "a",
+              "availability_status": "d",
               "club_id": 13,
               "club_name": "Leeds",
               "club_short_name": "LEE",
               "element_id": 335,
               "first_name": "Anton",
-              "news": "",
+              "news": "Hip injury - 75% chance of playing",
               "official_draft_rank": 72,
               "position": "MID",
               "position_id": 3,
@@ -1071358,13 +1071418,13 @@
               "web_name": "Ndoye"
             },
             "element_out": {
-              "availability_status": "a",
+              "availability_status": "d",
               "club_id": 13,
               "club_name": "Leeds",
               "club_short_name": "LEE",
               "element_id": 335,
               "first_name": "Anton",
-              "news": "",
+              "news": "Hip injury - 75% chance of playing",
               "official_draft_rank": 72,
               "position": "MID",
               "position_id": 3,
@@ -1072145,7 +1072205,7 @@
               "club_short_name": "BHA",
               "element_id": 116,
               "first_name": "Lewis",
-              "news": "Unspecified injury - Unknown return date",
+              "news": "Hip injury - Unknown return date",
               "official_draft_rank": 456,
               "position": "DEF",
               "position_id": 2,
@@ -1073107,13 +1073167,13 @@
               "web_name": "Hall"
             },
             "element_out": {
-              "availability_status": "i",
+              "availability_status": "a",
               "club_id": 6,
               "club_name": "Chelsea",
               "club_short_name": "CHE",
               "element_id": 200,
               "first_name": "Maxence",
-              "news": "Hamstring injury - Unknown return date",
+              "news": "",
               "official_draft_rank": 64,
               "position": "DEF",
               "position_id": 2,
@@ -1073408,6 +1073468,271 @@
             "timestamp": null,
             "transaction_id": 25340052,
             "transaction_type": "free_agent"
+          },
+          {
+            "element_in": {
+              "availability_status": "a",
+              "club_id": 6,
+              "club_name": "Chelsea",
+              "club_short_name": "CHE",
+              "element_id": 170,
+              "first_name": "Emmanuel",
+              "news": "",
+              "official_draft_rank": 365,
+              "position": "FWD",
+              "position_id": 4,
+              "second_name": "Emegha",
+              "web_name": "Emegha"
+            },
+            "element_out": {
+              "availability_status": "a",
+              "club_id": 8,
+              "club_name": "Crystal Palace",
+              "club_short_name": "CRY",
+              "element_id": 224,
+              "first_name": "Eddie",
+              "news": "",
+              "official_draft_rank": 200,
+              "position": "FWD",
+              "position_id": 4,
+              "second_name": "Nketiah",
+              "web_name": "Nketiah"
+            },
+            "entry_id": 138032,
+            "entry_name": "Hyggemix",
+            "event": 15,
+            "league_entry_id": 138641,
+            "priority": 1,
+            "raw": {
+              "added": "2026-12-05T18:49:40.491062Z",
+              "element_in": 170,
+              "element_out": 224,
+              "entry": 138032,
+              "event": 15,
+              "id": 25389744,
+              "index": 1,
+              "kind": "w",
+              "priority": 1,
+              "result": "a"
+            },
+            "raw_kind": "w",
+            "raw_result": "a",
+            "result": "accepted",
+            "timestamp": null,
+            "transaction_id": 25389744,
+            "transaction_type": "waiver"
+          },
+          {
+            "element_in": {
+              "availability_status": "a",
+              "club_id": 20,
+              "club_name": "Sunderland",
+              "club_short_name": "SUN",
+              "element_id": 533,
+              "first_name": "Nordi",
+              "news": "",
+              "official_draft_rank": 119,
+              "position": "DEF",
+              "position_id": 2,
+              "second_name": "Mukiele",
+              "web_name": "Mukiele"
+            },
+            "element_out": {
+              "availability_status": "a",
+              "club_id": 5,
+              "club_name": "Brighton",
+              "club_short_name": "BHA",
+              "element_id": 114,
+              "first_name": "Olivier",
+              "news": "",
+              "official_draft_rank": 483,
+              "position": "DEF",
+              "position_id": 2,
+              "second_name": "Boscagli",
+              "web_name": "Boscagli"
+            },
+            "entry_id": 137912,
+            "entry_name": "Grove Løjer",
+            "event": 15,
+            "league_entry_id": 138520,
+            "priority": 4,
+            "raw": {
+              "added": "2026-12-10T20:35:23.533790Z",
+              "element_in": 533,
+              "element_out": 114,
+              "entry": 137912,
+              "event": 15,
+              "id": 26054860,
+              "index": 4,
+              "kind": "w",
+              "priority": 1,
+              "result": "a"
+            },
+            "raw_kind": "w",
+            "raw_result": "a",
+            "result": "accepted",
+            "timestamp": null,
+            "transaction_id": 26054860,
+            "transaction_type": "waiver"
+          },
+          {
+            "element_in": {
+              "availability_status": "a",
+              "club_id": 11,
+              "club_name": "Hull City",
+              "club_short_name": "HUL",
+              "element_id": 571,
+              "first_name": "Konstantinos",
+              "news": "",
+              "official_draft_rank": 570,
+              "position": "GKP",
+              "position_id": 1,
+              "second_name": "Tzolakis",
+              "web_name": "Tzolakis"
+            },
+            "element_out": {
+              "availability_status": "a",
+              "club_id": 8,
+              "club_name": "Crystal Palace",
+              "club_short_name": "CRY",
+              "element_id": 198,
+              "first_name": "Dean",
+              "news": "",
+              "official_draft_rank": 249,
+              "position": "GKP",
+              "position_id": 1,
+              "second_name": "Henderson",
+              "web_name": "Henderson"
+            },
+            "entry_id": 318564,
+            "entry_name": "La Liga es la mejor",
+            "event": 15,
+            "league_entry_id": 321694,
+            "priority": 3,
+            "raw": {
+              "added": "2026-12-11T09:14:29.865658Z",
+              "element_in": 571,
+              "element_out": 198,
+              "entry": 318564,
+              "event": 15,
+              "id": 26200245,
+              "index": 3,
+              "kind": "w",
+              "priority": 1,
+              "result": "a"
+            },
+            "raw_kind": "w",
+            "raw_result": "a",
+            "result": "accepted",
+            "timestamp": null,
+            "transaction_id": 26200245,
+            "transaction_type": "waiver"
+          },
+          {
+            "element_in": {
+              "availability_status": "a",
+              "club_id": 8,
+              "club_name": "Crystal Palace",
+              "club_short_name": "CRY",
+              "element_id": 211,
+              "first_name": "Yéremy",
+              "news": "",
+              "official_draft_rank": 166,
+              "position": "MID",
+              "position_id": 3,
+              "second_name": "Pino Santos",
+              "web_name": "Yeremy"
+            },
+            "element_out": {
+              "availability_status": "a",
+              "club_id": 3,
+              "club_name": "Bournemouth",
+              "club_short_name": "BOU",
+              "element_id": 67,
+              "first_name": "Rayan Vitor",
+              "news": "",
+              "official_draft_rank": 48,
+              "position": "MID",
+              "position_id": 3,
+              "second_name": "Simplício Rocha",
+              "web_name": "Rayan"
+            },
+            "entry_id": 42888,
+            "entry_name": "AGFs Førstehold",
+            "event": 15,
+            "league_entry_id": 42948,
+            "priority": 2,
+            "raw": {
+              "added": "2026-12-11T11:14:02.559984Z",
+              "element_in": 211,
+              "element_out": 67,
+              "entry": 42888,
+              "event": 15,
+              "id": 26251205,
+              "index": 2,
+              "kind": "w",
+              "priority": 1,
+              "result": "a"
+            },
+            "raw_kind": "w",
+            "raw_result": "a",
+            "result": "accepted",
+            "timestamp": null,
+            "transaction_id": 26251205,
+            "transaction_type": "waiver"
+          },
+          {
+            "element_in": {
+              "availability_status": "a",
+              "club_id": 19,
+              "club_name": "Spurs",
+              "club_short_name": "TOT",
+              "element_id": 512,
+              "first_name": "Mohammed",
+              "news": "",
+              "official_draft_rank": 44,
+              "position": "MID",
+              "position_id": 3,
+              "second_name": "Kudus",
+              "web_name": "Kudus"
+            },
+            "element_out": {
+              "availability_status": "a",
+              "club_id": 3,
+              "club_name": "Bournemouth",
+              "club_short_name": "BOU",
+              "element_id": 67,
+              "first_name": "Rayan Vitor",
+              "news": "",
+              "official_draft_rank": 48,
+              "position": "MID",
+              "position_id": 3,
+              "second_name": "Simplício Rocha",
+              "web_name": "Rayan"
+            },
+            "entry_id": 42888,
+            "entry_name": "AGFs Førstehold",
+            "event": 15,
+            "league_entry_id": 42948,
+            "priority": 5,
+            "raw": {
+              "added": "2026-12-11T11:14:02.560001Z",
+              "element_in": 512,
+              "element_out": 67,
+              "entry": 42888,
+              "event": 15,
+              "id": 26251206,
+              "index": 5,
+              "kind": "w",
+              "priority": 2,
+              "result": "do"
+            },
+            "raw_kind": "w",
+            "raw_result": "do",
+            "result": null,
+            "timestamp": null,
+            "transaction_id": 26251206,
+            "transaction_type": "waiver"
           }
         ]
       },
@@ -1073424,7 +1073749,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 14,
-        "generated_at": "2026-12-11T05:52:48.616303Z",
+        "generated_at": "2026-12-11T23:30:35.709602Z",
         "players": [
           {
             "availability_status": "a",
@@ -1138762,7 +1139087,7 @@
       "start_event": 1,
       "stop_event": 38,
       "trades": "y",
-      "transaction_mode": "waivers",
+      "transaction_mode": "free-agency",
       "variety": "x"
     },
     "league_entries": [
@@ -1140629,7 +1140954,7 @@
       "name": "Gameweek 14"
     },
     "gameweek": 14,
-    "generated_at": "2026-12-11T05:52:48.348141Z",
+    "generated_at": "2026-12-11T23:30:35.349376Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1140843,7 +1141168,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1796968367
+      "time": 1797031832
     },
     "choices": {
       "choices": [],
@@ -1141486,12 +1141811,6 @@
         },
         {
           "element": 73,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
-          "element": 533,
           "in_accepted_trade": false,
           "owner": null,
           "status": "a"
@@ -1142697,12 +1143016,6 @@
           "status": "a"
         },
         {
-          "element": 211,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 365,
           "in_accepted_trade": false,
           "owner": null,
@@ -1142908,12 +1143221,6 @@
         },
         {
           "element": 243,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
-          "element": 170,
           "in_accepted_trade": false,
           "owner": null,
           "status": "a"
@@ -1143669,12 +1143976,6 @@
           "status": "a"
         },
         {
-          "element": 571,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 572,
           "in_accepted_trade": false,
           "owner": null,
@@ -1144293,6 +1144594,30 @@
           "status": "a"
         },
         {
+          "element": 198,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
+          "element": 114,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
+          "element": 224,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
+          "element": 67,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
           "element": 124,
           "in_accepted_trade": false,
           "owner": 318564,
@@ -1144359,12 +1144684,6 @@
           "status": "o"
         },
         {
-          "element": 198,
-          "in_accepted_trade": false,
-          "owner": 318564,
-          "status": "o"
-        },
-        {
           "element": 346,
           "in_accepted_trade": false,
           "owner": 138139,
@@ -1144401,6 +1144720,12 @@
           "status": "o"
         },
         {
+          "element": 533,
+          "in_accepted_trade": false,
+          "owner": 137912,
+          "status": "o"
+        },
+        {
           "element": 68,
           "in_accepted_trade": false,
           "owner": 138139,
@@ -1144413,12 +1144738,6 @@
           "status": "o"
         },
         {
-          "element": 114,
-          "in_accepted_trade": false,
-          "owner": 137912,
-          "status": "o"
-        },
-        {
           "element": 13,
           "in_accepted_trade": false,
           "owner": 250589,
@@ -1144426,12 +1144745,6 @@
         },
         {
           "element": 384,
-          "in_accepted_trade": false,
-          "owner": 138032,
-          "status": "o"
-        },
-        {
-          "element": 224,
           "in_accepted_trade": false,
           "owner": 138032,
           "status": "o"
@@ -1144737,6 +1145050,12 @@
           "status": "o"
         },
         {
+          "element": 211,
+          "in_accepted_trade": false,
+          "owner": 42888,
+          "status": "o"
+        },
+        {
           "element": 109,
           "in_accepted_trade": false,
           "owner": 318564,
@@ -1144767,15 +1145086,15 @@
           "status": "o"
         },
         {
-          "element": 67,
+          "element": 106,
           "in_accepted_trade": false,
           "owner": 42888,
           "status": "o"
         },
         {
-          "element": 106,
+          "element": 170,
           "in_accepted_trade": false,
-          "owner": 42888,
+          "owner": 138032,
           "status": "o"
         },
         {
@@ -1144890,6 +1145209,12 @@
           "element": 569,
           "in_accepted_trade": false,
           "owner": 138032,
+          "status": "o"
+        },
+        {
+          "element": 571,
+          "in_accepted_trade": false,
+          "owner": 318564,
           "status": "o"
         },
         {
@@ -1145570,12 +1145895,6 @@
           "status": "a"
         },
         {
-          "element": 533,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 326,
           "in_accepted_trade": false,
           "owner": null,
@@ -1146776,12 +1147095,6 @@
           "status": "a"
         },
         {
-          "element": 211,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 365,
           "in_accepted_trade": false,
           "owner": null,
@@ -1146987,12 +1147300,6 @@
         },
         {
           "element": 243,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
-          "element": 170,
           "in_accepted_trade": false,
           "owner": null,
           "status": "a"
@@ -1147748,12 +1148055,6 @@
           "status": "a"
         },
         {
-          "element": 571,
-          "in_accepted_trade": false,
-          "owner": null,
-          "status": "a"
-        },
-        {
           "element": 572,
           "in_accepted_trade": false,
           "owner": null,
@@ -1148372,6 +1148673,30 @@
           "status": "a"
         },
         {
+          "element": 198,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
+          "element": 114,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
+          "element": 224,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
+          "element": 67,
+          "in_accepted_trade": false,
+          "owner": null,
+          "status": "l"
+        },
+        {
           "element": 124,
           "in_accepted_trade": false,
           "owner": 318564,
@@ -1148438,12 +1148763,6 @@
           "status": "o"
         },
         {
-          "element": 198,
-          "in_accepted_trade": false,
-          "owner": 318564,
-          "status": "o"
-        },
-        {
           "element": 346,
           "in_accepted_trade": false,
           "owner": 138139,
@@ -1148480,6 +1148799,12 @@
           "status": "o"
         },
         {
+          "element": 533,
+          "in_accepted_trade": false,
+          "owner": 137912,
+          "status": "o"
+        },
+        {
           "element": 68,
           "in_accepted_trade": false,
           "owner": 138139,
@@ -1148492,12 +1148817,6 @@
           "status": "o"
         },
         {
-          "element": 114,
-          "in_accepted_trade": false,
-          "owner": 137912,
-          "status": "o"
-        },
-        {
           "element": 13,
           "in_accepted_trade": false,
           "owner": 250589,
@@ -1148505,12 +1148824,6 @@
         },
         {
           "element": 384,
-          "in_accepted_trade": false,
-          "owner": 138032,
-          "status": "o"
-        },
-        {
-          "element": 224,
           "in_accepted_trade": false,
           "owner": 138032,
           "status": "o"
@@ -1148816,6 +1149129,12 @@
           "status": "o"
         },
         {
+          "element": 211,
+          "in_accepted_trade": false,
+          "owner": 42888,
+          "status": "o"
+        },
+        {
           "element": 109,
           "in_accepted_trade": false,
           "owner": 318564,
@@ -1148846,15 +1149165,15 @@
           "status": "o"
         },
         {
-          "element": 67,
+          "element": 106,
           "in_accepted_trade": false,
           "owner": 42888,
           "status": "o"
         },
         {
-          "element": 106,
+          "element": 170,
           "in_accepted_trade": false,
-          "owner": 42888,
+          "owner": 138032,
           "status": "o"
         },
         {
@@ -1148972,6 +1149291,12 @@
           "status": "o"
         },
         {
+          "element": 571,
+          "in_accepted_trade": false,
+          "owner": 318564,
+          "status": "o"
+        },
+        {
           "element": 580,
           "in_accepted_trade": false,
           "owner": 137912,
@@ -1149009,7 +1149334,7 @@
       "next_event": 15,
       "processing_status": "n",
       "trades_time_for_approval": false,
-      "waivers_processed": false
+      "waivers_processed": true
     },
     "trades": {
       "trades": [
@@ -1150867,6 +1151192,66 @@
           "kind": "f",
           "priority": null,
           "result": "a"
+        },
+        {
+          "added": "2026-12-05T18:49:40.491062Z",
+          "element_in": 170,
+          "element_out": 224,
+          "entry": 138032,
+          "event": 15,
+          "id": 25389744,
+          "index": 1,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        {
+          "added": "2026-12-10T20:35:23.533790Z",
+          "element_in": 533,
+          "element_out": 114,
+          "entry": 137912,
+          "event": 15,
+          "id": 26054860,
+          "index": 4,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        {
+          "added": "2026-12-11T09:14:29.865658Z",
+          "element_in": 571,
+          "element_out": 198,
+          "entry": 318564,
+          "event": 15,
+          "id": 26200245,
+          "index": 3,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        {
+          "added": "2026-12-11T11:14:02.559984Z",
+          "element_in": 211,
+          "element_out": 67,
+          "entry": 42888,
+          "event": 15,
+          "id": 26251205,
+          "index": 2,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        {
+          "added": "2026-12-11T11:14:02.560001Z",
+          "element_in": 512,
+          "element_out": 67,
+          "entry": 42888,
+          "event": 15,
+          "id": 26251206,
+          "index": 5,
+          "kind": "w",
+          "priority": 2,
+          "result": "do"
         }
       ]
     }
@@ -1158423,8 +1158808,8 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-11T05:52:47.457529Z",
-    "pending_waiver_count": 57,
+    "generated_at": "2026-12-11T23:30:33.729258Z",
+    "pending_waiver_count": 58,
     "schema_version": 1,
     "source_available": true,
     "waivers": [
@@ -1159437,13 +1159822,13 @@
       },
       {
         "element_in": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 13,
           "club_name": "Leeds",
           "club_short_name": "LEE",
           "element_id": 335,
           "first_name": "Anton",
-          "news": "",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 72,
           "position": "MID",
           "position_id": 3,
@@ -1160656,13 +1161041,13 @@
       },
       {
         "element_in": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 13,
           "club_name": "Leeds",
           "club_short_name": "LEE",
           "element_id": 335,
           "first_name": "Anton",
-          "news": "",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 72,
           "position": "MID",
           "position_id": 3,
@@ -1160776,13 +1161161,13 @@
           "web_name": "Bobb"
         },
         "element_out": {
-          "availability_status": "d",
+          "availability_status": "i",
           "club_id": 10,
           "club_name": "Fulham",
           "club_short_name": "FUL",
           "element_id": 268,
           "first_name": "Josh",
-          "news": "Ankle injury - 75% chance of playing",
+          "news": "Ankle injury - Expected back 16 Jan",
           "official_draft_rank": 174,
           "position": "MID",
           "position_id": 3,
@@ -1161447,6 +1161832,59 @@
         "result": null,
         "timestamp": null,
         "transaction_id": 25072844,
+        "transaction_type": "waiver"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 19,
+          "club_name": "Spurs",
+          "club_short_name": "TOT",
+          "element_id": 512,
+          "first_name": "Mohammed",
+          "news": "",
+          "official_draft_rank": 44,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Kudus",
+          "web_name": "Kudus"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 3,
+          "club_name": "Bournemouth",
+          "club_short_name": "BOU",
+          "element_id": 67,
+          "first_name": "Rayan Vitor",
+          "news": "",
+          "official_draft_rank": 48,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Simplício Rocha",
+          "web_name": "Rayan"
+        },
+        "entry_id": 42888,
+        "entry_name": "AGFs Førstehold",
+        "event": 15,
+        "league_entry_id": 42948,
+        "priority": 5,
+        "raw": {
+          "added": "2026-12-11T11:14:02.560001Z",
+          "element_in": 512,
+          "element_out": 67,
+          "entry": 42888,
+          "event": 15,
+          "id": 26251206,
+          "index": 5,
+          "kind": "w",
+          "priority": 2,
+          "result": "do"
+        },
+        "raw_kind": "w",
+        "raw_result": "do",
+        "result": null,
+        "timestamp": null,
+        "transaction_id": 26251206,
         "transaction_type": "waiver"
       }
     ]
@@ -1169706,7 +1170144,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-11T05:52:48.616407Z",
+    "generated_at": "2026-12-11T23:30:35.709677Z",
     "latest_complete_gameweek": 14,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1169726,7 +1170164,7 @@
     "number_of_entries": 7,
     "previous_gameweek": 13,
     "proposed_waivers": {
-      "count": 57,
+      "count": 58,
       "source_available": true
     },
     "schema_version": 6,
@@ -1169742,12 +1170180,12 @@
   "transactions_enriched": {
     "data_quality": {
       "note": "Only records with an explicit recognized kind are labelled waiver, free_agent, trade or draft.",
-      "records_enriched": 153,
-      "records_received": 153,
+      "records_enriched": 158,
+      "records_received": 158,
       "source_available": true,
-      "typed_records": 153
+      "typed_records": 158
     },
-    "generated_at": "2026-12-11T05:52:47.455359Z",
+    "generated_at": "2026-12-11T23:30:33.727572Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1170667,13 +1171105,13 @@
           "web_name": "Delap"
         },
         "element_out": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 18,
           "club_name": "Nott'm Forest",
           "club_short_name": "NFO",
           "element_id": 491,
           "first_name": "Igor Jesus",
-          "news": "",
+          "news": "Illness - 75% chance of playing",
           "official_draft_rank": 81,
           "position": "FWD",
           "position_id": 4,
@@ -1170991,7 +1171429,7 @@
           "club_short_name": "BRE",
           "element_id": 84,
           "first_name": "Nathan",
-          "news": "Knee injury - Expected back 12 Dec",
+          "news": "Knee injury - Expected back 19 Dec",
           "official_draft_rank": 132,
           "position": "DEF",
           "position_id": 2,
@@ -1171660,13 +1172098,13 @@
       },
       {
         "element_in": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 13,
           "club_name": "Leeds",
           "club_short_name": "LEE",
           "element_id": 335,
           "first_name": "Anton",
-          "news": "",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 72,
           "position": "MID",
           "position_id": 3,
@@ -1173476,13 +1173914,13 @@
           "web_name": "Bogle"
         },
         "element_out": {
-          "availability_status": "i",
+          "availability_status": "a",
           "club_id": 10,
           "club_name": "Fulham",
           "club_short_name": "FUL",
           "element_id": 253,
           "first_name": "Joachim",
-          "news": "Unspecified injury - Unknown return date",
+          "news": "",
           "official_draft_rank": 255,
           "position": "DEF",
           "position_id": 2,
@@ -1173886,13 +1174324,13 @@
       },
       {
         "element_in": {
-          "availability_status": "d",
+          "availability_status": "i",
           "club_id": 10,
           "club_name": "Fulham",
           "club_short_name": "FUL",
           "element_id": 268,
           "first_name": "Josh",
-          "news": "Ankle injury - 75% chance of playing",
+          "news": "Ankle injury - Expected back 16 Jan",
           "official_draft_rank": 174,
           "position": "MID",
           "position_id": 3,
@@ -1174589,13 +1175027,13 @@
           "web_name": "Manzambi"
         },
         "element_out": {
-          "availability_status": "d",
+          "availability_status": "i",
           "club_id": 10,
           "club_name": "Fulham",
           "club_short_name": "FUL",
           "element_id": 268,
           "first_name": "Josh",
-          "news": "Ankle injury - 75% chance of playing",
+          "news": "Ankle injury - Expected back 16 Jan",
           "official_draft_rank": 174,
           "position": "MID",
           "position_id": 3,
@@ -1174681,13 +1175119,13 @@
       },
       {
         "element_in": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 13,
           "club_name": "Leeds",
           "club_short_name": "LEE",
           "element_id": 335,
           "first_name": "Anton",
-          "news": "",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 72,
           "position": "MID",
           "position_id": 3,
@@ -1174801,13 +1175239,13 @@
           "web_name": "Bobb"
         },
         "element_out": {
-          "availability_status": "d",
+          "availability_status": "i",
           "club_id": 10,
           "club_name": "Fulham",
           "club_short_name": "FUL",
           "element_id": 268,
           "first_name": "Josh",
-          "news": "Ankle injury - 75% chance of playing",
+          "news": "Ankle injury - Expected back 16 Jan",
           "official_draft_rank": 174,
           "position": "MID",
           "position_id": 3,
@@ -1174952,7 +1175390,7 @@
           "club_short_name": "BHA",
           "element_id": 116,
           "first_name": "Lewis",
-          "news": "Unspecified injury - Unknown return date",
+          "news": "Hip injury - Unknown return date",
           "official_draft_rank": 456,
           "position": "DEF",
           "position_id": 2,
@@ -1175178,7 +1175616,7 @@
           "club_short_name": "BHA",
           "element_id": 116,
           "first_name": "Lewis",
-          "news": "Unspecified injury - Unknown return date",
+          "news": "Hip injury - Unknown return date",
           "official_draft_rank": 456,
           "position": "DEF",
           "position_id": 2,
@@ -1175476,13 +1175914,13 @@
       },
       {
         "element_in": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 13,
           "club_name": "Leeds",
           "club_short_name": "LEE",
           "element_id": 335,
           "first_name": "Anton",
-          "news": "",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 72,
           "position": "MID",
           "position_id": 3,
@@ -1175808,13 +1176246,13 @@
           "web_name": "Ndoye"
         },
         "element_out": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 13,
           "club_name": "Leeds",
           "club_short_name": "LEE",
           "element_id": 335,
           "first_name": "Anton",
-          "news": "",
+          "news": "Hip injury - 75% chance of playing",
           "official_draft_rank": 72,
           "position": "MID",
           "position_id": 3,
@@ -1176595,7 +1177033,7 @@
           "club_short_name": "BHA",
           "element_id": 116,
           "first_name": "Lewis",
-          "news": "Unspecified injury - Unknown return date",
+          "news": "Hip injury - Unknown return date",
           "official_draft_rank": 456,
           "position": "DEF",
           "position_id": 2,
@@ -1177557,13 +1177995,13 @@
           "web_name": "Hall"
         },
         "element_out": {
-          "availability_status": "i",
+          "availability_status": "a",
           "club_id": 6,
           "club_name": "Chelsea",
           "club_short_name": "CHE",
           "element_id": 200,
           "first_name": "Maxence",
-          "news": "Hamstring injury - Unknown return date",
+          "news": "",
           "official_draft_rank": 64,
           "position": "DEF",
           "position_id": 2,
@@ -1177858,6 +1178296,271 @@
         "timestamp": null,
         "transaction_id": 25340052,
         "transaction_type": "free_agent"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 6,
+          "club_name": "Chelsea",
+          "club_short_name": "CHE",
+          "element_id": 170,
+          "first_name": "Emmanuel",
+          "news": "",
+          "official_draft_rank": 365,
+          "position": "FWD",
+          "position_id": 4,
+          "second_name": "Emegha",
+          "web_name": "Emegha"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 8,
+          "club_name": "Crystal Palace",
+          "club_short_name": "CRY",
+          "element_id": 224,
+          "first_name": "Eddie",
+          "news": "",
+          "official_draft_rank": 200,
+          "position": "FWD",
+          "position_id": 4,
+          "second_name": "Nketiah",
+          "web_name": "Nketiah"
+        },
+        "entry_id": 138032,
+        "entry_name": "Hyggemix",
+        "event": 15,
+        "league_entry_id": 138641,
+        "priority": 1,
+        "raw": {
+          "added": "2026-12-05T18:49:40.491062Z",
+          "element_in": 170,
+          "element_out": 224,
+          "entry": 138032,
+          "event": 15,
+          "id": 25389744,
+          "index": 1,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        "raw_kind": "w",
+        "raw_result": "a",
+        "result": "accepted",
+        "timestamp": null,
+        "transaction_id": 25389744,
+        "transaction_type": "waiver"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 20,
+          "club_name": "Sunderland",
+          "club_short_name": "SUN",
+          "element_id": 533,
+          "first_name": "Nordi",
+          "news": "",
+          "official_draft_rank": 119,
+          "position": "DEF",
+          "position_id": 2,
+          "second_name": "Mukiele",
+          "web_name": "Mukiele"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 5,
+          "club_name": "Brighton",
+          "club_short_name": "BHA",
+          "element_id": 114,
+          "first_name": "Olivier",
+          "news": "",
+          "official_draft_rank": 483,
+          "position": "DEF",
+          "position_id": 2,
+          "second_name": "Boscagli",
+          "web_name": "Boscagli"
+        },
+        "entry_id": 137912,
+        "entry_name": "Grove Løjer",
+        "event": 15,
+        "league_entry_id": 138520,
+        "priority": 4,
+        "raw": {
+          "added": "2026-12-10T20:35:23.533790Z",
+          "element_in": 533,
+          "element_out": 114,
+          "entry": 137912,
+          "event": 15,
+          "id": 26054860,
+          "index": 4,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        "raw_kind": "w",
+        "raw_result": "a",
+        "result": "accepted",
+        "timestamp": null,
+        "transaction_id": 26054860,
+        "transaction_type": "waiver"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 11,
+          "club_name": "Hull City",
+          "club_short_name": "HUL",
+          "element_id": 571,
+          "first_name": "Konstantinos",
+          "news": "",
+          "official_draft_rank": 570,
+          "position": "GKP",
+          "position_id": 1,
+          "second_name": "Tzolakis",
+          "web_name": "Tzolakis"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 8,
+          "club_name": "Crystal Palace",
+          "club_short_name": "CRY",
+          "element_id": 198,
+          "first_name": "Dean",
+          "news": "",
+          "official_draft_rank": 249,
+          "position": "GKP",
+          "position_id": 1,
+          "second_name": "Henderson",
+          "web_name": "Henderson"
+        },
+        "entry_id": 318564,
+        "entry_name": "La Liga es la mejor",
+        "event": 15,
+        "league_entry_id": 321694,
+        "priority": 3,
+        "raw": {
+          "added": "2026-12-11T09:14:29.865658Z",
+          "element_in": 571,
+          "element_out": 198,
+          "entry": 318564,
+          "event": 15,
+          "id": 26200245,
+          "index": 3,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        "raw_kind": "w",
+        "raw_result": "a",
+        "result": "accepted",
+        "timestamp": null,
+        "transaction_id": 26200245,
+        "transaction_type": "waiver"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 8,
+          "club_name": "Crystal Palace",
+          "club_short_name": "CRY",
+          "element_id": 211,
+          "first_name": "Yéremy",
+          "news": "",
+          "official_draft_rank": 166,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Pino Santos",
+          "web_name": "Yeremy"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 3,
+          "club_name": "Bournemouth",
+          "club_short_name": "BOU",
+          "element_id": 67,
+          "first_name": "Rayan Vitor",
+          "news": "",
+          "official_draft_rank": 48,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Simplício Rocha",
+          "web_name": "Rayan"
+        },
+        "entry_id": 42888,
+        "entry_name": "AGFs Førstehold",
+        "event": 15,
+        "league_entry_id": 42948,
+        "priority": 2,
+        "raw": {
+          "added": "2026-12-11T11:14:02.559984Z",
+          "element_in": 211,
+          "element_out": 67,
+          "entry": 42888,
+          "event": 15,
+          "id": 26251205,
+          "index": 2,
+          "kind": "w",
+          "priority": 1,
+          "result": "a"
+        },
+        "raw_kind": "w",
+        "raw_result": "a",
+        "result": "accepted",
+        "timestamp": null,
+        "transaction_id": 26251205,
+        "transaction_type": "waiver"
+      },
+      {
+        "element_in": {
+          "availability_status": "a",
+          "club_id": 19,
+          "club_name": "Spurs",
+          "club_short_name": "TOT",
+          "element_id": 512,
+          "first_name": "Mohammed",
+          "news": "",
+          "official_draft_rank": 44,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Kudus",
+          "web_name": "Kudus"
+        },
+        "element_out": {
+          "availability_status": "a",
+          "club_id": 3,
+          "club_name": "Bournemouth",
+          "club_short_name": "BOU",
+          "element_id": 67,
+          "first_name": "Rayan Vitor",
+          "news": "",
+          "official_draft_rank": 48,
+          "position": "MID",
+          "position_id": 3,
+          "second_name": "Simplício Rocha",
+          "web_name": "Rayan"
+        },
+        "entry_id": 42888,
+        "entry_name": "AGFs Førstehold",
+        "event": 15,
+        "league_entry_id": 42948,
+        "priority": 5,
+        "raw": {
+          "added": "2026-12-11T11:14:02.560001Z",
+          "element_in": 512,
+          "element_out": 67,
+          "entry": 42888,
+          "event": 15,
+          "id": 26251206,
+          "index": 5,
+          "kind": "w",
+          "priority": 2,
+          "result": "do"
+        },
+        "raw_kind": "w",
+        "raw_result": "do",
+        "result": null,
+        "timestamp": null,
+        "transaction_id": 26251206,
+        "transaction_type": "waiver"
       }
     ]
   },
@@ -1177874,7 +1178577,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 14,
-    "generated_at": "2026-12-11T05:52:48.616303Z",
+    "generated_at": "2026-12-11T23:30:35.709602Z",
     "players": [
       {
         "availability_status": "a",
