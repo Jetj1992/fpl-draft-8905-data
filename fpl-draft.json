@@ -2225,7 +2225,7 @@
         "first_name": "Tosin",
         "id": 147,
         "minutes": 120,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Calf injury - 75% chance of playing",
         "second_name": "Adarabioyo",
         "status": "d",
         "team": 19,
@@ -5465,7 +5465,7 @@
         "first_name": "Giovanni",
         "id": 363,
         "minutes": 0,
-        "news": "Knee injury - Unknown return date",
+        "news": "Knee injury - Expected back 30 Dec",
         "second_name": "Leoni",
         "status": "i",
         "team": 14,
@@ -5623,16 +5623,16 @@
         "web_name": "C.Jones"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 100,
         "draft_rank": 342,
         "element_type": 3,
         "first_name": "Endo",
         "id": 374,
         "minutes": 0,
-        "news": "",
+        "news": "Muscular injury - Expected back 30 Jan",
         "second_name": "Wataru",
-        "status": "a",
+        "status": "i",
         "team": 14,
         "total_points": 0,
         "web_name": "Endo"
@@ -8000,7 +8000,7 @@
         "first_name": "Daniel",
         "id": 532,
         "minutes": 450,
-        "news": "Hamstring injury - Unknown return date",
+        "news": "Hamstring injury - Expected back 2 Jan",
         "second_name": "Ballard",
         "status": "i",
         "team": 20,
@@ -8225,7 +8225,7 @@
         "first_name": "Romaine",
         "id": 547,
         "minutes": 1,
-        "news": "Knee injury - Unknown return date",
+        "news": "Knee injury - Expected back 2 Jan",
         "second_name": "Mundle",
         "status": "i",
         "team": 20,
@@ -10123,16 +10123,16 @@
         "web_name": "Kaiser"
       },
       {
-        "chance_of_playing_next_round": null,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": null,
         "draft_rank": 430,
         "element_type": 3,
         "first_name": "Alan",
         "id": 674,
         "minutes": 0,
-        "news": "",
+        "news": "Ankle injury - Unknown return date",
         "second_name": "Browne",
-        "status": "a",
+        "status": "i",
         "team": 20,
         "total_points": 0,
         "web_name": "Browne"
@@ -12912,7 +12912,7 @@
         "club_short_name": "SUN",
         "element_id": 532,
         "first_name": "Daniel",
-        "news": "Hamstring injury - Unknown return date",
+        "news": "Hamstring injury - Expected back 2 Jan",
         "official_draft_rank": 259,
         "position": "DEF",
         "position_id": 2,
@@ -13920,7 +13920,7 @@
         "club_short_name": "SUN",
         "element_id": 547,
         "first_name": "Romaine",
-        "news": "Knee injury - Unknown return date",
+        "news": "Knee injury - Expected back 2 Jan",
         "official_draft_rank": 334,
         "position": "MID",
         "position_id": 3,
@@ -14012,13 +14012,13 @@
         "web_name": "Harrison"
       },
       {
-        "availability_status": "a",
+        "availability_status": "i",
         "club_id": 14,
         "club_name": "Liverpool",
         "club_short_name": "LIV",
         "element_id": 374,
         "first_name": "Endo",
-        "news": "",
+        "news": "Muscular injury - Expected back 30 Jan",
         "official_draft_rank": 342,
         "position": "MID",
         "position_id": 3,
@@ -15132,13 +15132,13 @@
         "web_name": "Jebbison"
       },
       {
-        "availability_status": "a",
+        "availability_status": "i",
         "club_id": 20,
         "club_name": "Sunderland",
         "club_short_name": "SUN",
         "element_id": 674,
         "first_name": "Alan",
-        "news": "",
+        "news": "Ankle injury - Unknown return date",
         "official_draft_rank": 430,
         "position": "MID",
         "position_id": 3,
@@ -15810,7 +15810,7 @@
         "club_short_name": "TOT",
         "element_id": 147,
         "first_name": "Tosin",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Calf injury - 75% chance of playing",
         "official_draft_rank": 490,
         "position": "DEF",
         "position_id": 2,
@@ -18148,7 +18148,7 @@
         "club_short_name": "LIV",
         "element_id": 363,
         "first_name": "Giovanni",
-        "news": "Knee injury - Unknown return date",
+        "news": "Knee injury - Expected back 30 Dec",
         "official_draft_rank": 660,
         "position": "DEF",
         "position_id": 2,
@@ -18478,7 +18478,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-15T12:00:17.458087Z",
+    "generated_at": "2026-12-16T05:57:03.983178Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29303,10 +29303,10 @@
         "name": "Gameweek 14"
       },
       {
-        "data_checked": false,
+        "data_checked": true,
         "deadline_time": "2026-12-12T13:30:00Z",
         "deadline_time_epoch": 1797082200,
-        "finished": false,
+        "finished": true,
         "id": 15,
         "is_current": true,
         "is_next": false,
@@ -29670,7 +29670,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-15T12:00:20.712537Z",
+  "generated_at": "2026-12-16T05:57:05.088944Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1075979,7 +1075979,7 @@
             "first_name": "Tosin",
             "id": 147,
             "minutes": 120,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Calf injury - 75% chance of playing",
             "second_name": "Adarabioyo",
             "status": "d",
             "team": 19,
@@ -1079219,7 +1079219,7 @@
             "first_name": "Giovanni",
             "id": 363,
             "minutes": 0,
-            "news": "Knee injury - Unknown return date",
+            "news": "Knee injury - Expected back 30 Dec",
             "second_name": "Leoni",
             "status": "i",
             "team": 14,
@@ -1079377,16 +1079377,16 @@
             "web_name": "C.Jones"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 100,
             "draft_rank": 342,
             "element_type": 3,
             "first_name": "Endo",
             "id": 374,
             "minutes": 0,
-            "news": "",
+            "news": "Muscular injury - Expected back 30 Jan",
             "second_name": "Wataru",
-            "status": "a",
+            "status": "i",
             "team": 14,
             "total_points": 0,
             "web_name": "Endo"
@@ -1081754,7 +1081754,7 @@
             "first_name": "Daniel",
             "id": 532,
             "minutes": 450,
-            "news": "Hamstring injury - Unknown return date",
+            "news": "Hamstring injury - Expected back 2 Jan",
             "second_name": "Ballard",
             "status": "i",
             "team": 20,
@@ -1081979,7 +1081979,7 @@
             "first_name": "Romaine",
             "id": 547,
             "minutes": 1,
-            "news": "Knee injury - Unknown return date",
+            "news": "Knee injury - Expected back 2 Jan",
             "second_name": "Mundle",
             "status": "i",
             "team": 20,
@@ -1083877,16 +1083877,16 @@
             "web_name": "Kaiser"
           },
           {
-            "chance_of_playing_next_round": null,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": null,
             "draft_rank": 430,
             "element_type": 3,
             "first_name": "Alan",
             "id": 674,
             "minutes": 0,
-            "news": "",
+            "news": "Ankle injury - Unknown return date",
             "second_name": "Browne",
-            "status": "a",
+            "status": "i",
             "team": 20,
             "total_points": 0,
             "web_name": "Browne"
@@ -1136862,7 +1136862,7 @@
           "data_checked": true,
           "gameweek": 15,
           "gameweek_finished": true,
-          "generated_at": "2026-12-15T12:00:20.712537Z",
+          "generated_at": "2026-12-16T05:57:05.088944Z",
           "league_id": 8905,
           "recap_fingerprint": "98347281407a179dee6574cfb9de968befad98ae1730afef80a225c0054e975c",
           "recap_ready": true,
@@ -1139690,10 +1139690,10 @@
               }
             ],
             "event": {
-              "data_checked": false,
+              "data_checked": true,
               "deadline_time": "2026-12-12T13:30:00Z",
               "deadline_time_epoch": 1797082200,
-              "finished": false,
+              "finished": true,
               "id": 15,
               "is_current": true,
               "is_next": false,
@@ -1147873,7 +1147873,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-15T12:00:20.712537Z",
+        "generated_at": "2026-12-16T05:57:05.088944Z",
         "latest_complete_gameweek": 15,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1147881,7 +1147881,7 @@
           "available": true,
           "gameweek": 15,
           "key_matchups": 2,
-          "status": "in_progress"
+          "status": "finished"
         },
         "next_deadline": {
           "deadline_time_copenhagen": "2026-12-19T12:00:00+01:00",
@@ -1149833,7 +1149833,7 @@
           "source_available": true,
           "typed_records": 158
         },
-        "generated_at": "2026-12-15T12:00:17.456500Z",
+        "generated_at": "2026-12-16T05:57:03.981810Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1158225,7 +1158225,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 15,
-        "generated_at": "2026-12-15T12:00:20.712483Z",
+        "generated_at": "2026-12-16T05:57:05.088856Z",
         "players": [
           {
             "availability_status": "a",
@@ -1225795,12 +1225795,12 @@
     },
     "event": {
       "deadline_time": "2026-12-12T13:30:00Z",
-      "finished": false,
+      "finished": true,
       "is_current": true,
       "name": "Gameweek 15"
     },
     "gameweek": 15,
-    "generated_at": "2026-12-15T12:00:20.096116Z",
+    "generated_at": "2026-12-16T05:57:04.994220Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1226002,7 +1226002,7 @@
       }
     ],
     "schema_version": 1,
-    "status": "in_progress"
+    "status": "finished"
   },
   "optional_endpoints": {
     "bootstrap_dynamic": {
@@ -1226014,7 +1226014,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1797336014
+      "time": 1797400623
     },
     "choices": {
       "choices": [],
@@ -1243700,7 +1243700,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-15T12:00:17.458124Z",
+    "generated_at": "2026-12-16T05:57:03.983219Z",
     "pending_waiver_count": 58,
     "schema_version": 1,
     "source_available": true,
@@ -1246850,10 +1246850,10 @@
           }
         ],
         "event": {
-          "data_checked": false,
+          "data_checked": true,
           "deadline_time": "2026-12-12T13:30:00Z",
           "deadline_time_epoch": 1797082200,
-          "finished": false,
+          "finished": true,
           "id": 15,
           "is_current": true,
           "is_next": false,
@@ -1255034,7 +1255034,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-15T12:00:20.712537Z",
+    "generated_at": "2026-12-16T05:57:05.088944Z",
     "latest_complete_gameweek": 15,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1255042,7 +1255042,7 @@
       "available": true,
       "gameweek": 15,
       "key_matchups": 2,
-      "status": "in_progress"
+      "status": "finished"
     },
     "next_deadline": {
       "deadline_time_copenhagen": "2026-12-19T12:00:00+01:00",
@@ -1255075,7 +1255075,7 @@
       "source_available": true,
       "typed_records": 158
     },
-    "generated_at": "2026-12-15T12:00:17.456500Z",
+    "generated_at": "2026-12-16T05:57:03.981810Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1263467,7 +1263467,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 15,
-    "generated_at": "2026-12-15T12:00:20.712483Z",
+    "generated_at": "2026-12-16T05:57:05.088856Z",
     "players": [
       {
         "availability_status": "a",
