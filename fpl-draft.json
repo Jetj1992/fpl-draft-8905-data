@@ -18478,7 +18478,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-18T21:59:25.389896Z",
+    "generated_at": "2026-12-19T05:12:41.631944Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29670,7 +29670,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T21:59:26.748448Z",
+  "generated_at": "2026-12-19T05:12:42.619473Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1136862,7 +1136862,7 @@
           "data_checked": true,
           "gameweek": 15,
           "gameweek_finished": true,
-          "generated_at": "2026-12-18T21:59:26.748448Z",
+          "generated_at": "2026-12-19T05:12:42.619473Z",
           "league_id": 8905,
           "recap_fingerprint": "98347281407a179dee6574cfb9de968befad98ae1730afef80a225c0054e975c",
           "recap_ready": true,
@@ -1147873,7 +1147873,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-18T21:59:26.748448Z",
+        "generated_at": "2026-12-19T05:12:42.619473Z",
         "latest_complete_gameweek": 15,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1149965,7 +1149965,7 @@
           "source_available": true,
           "typed_records": 169
         },
-        "generated_at": "2026-12-18T21:59:25.388448Z",
+        "generated_at": "2026-12-19T05:12:41.630551Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1158940,7 +1158940,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 15,
-        "generated_at": "2026-12-18T21:59:26.748373Z",
+        "generated_at": "2026-12-19T05:12:42.619403Z",
         "players": [
           {
             "availability_status": "a",
@@ -1226515,7 +1226515,7 @@
       "name": "Gameweek 15"
     },
     "gameweek": 15,
-    "generated_at": "2026-12-18T21:59:26.438217Z",
+    "generated_at": "2026-12-19T05:12:42.416033Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1226729,7 +1226729,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1797631165
+      "time": 1797657160
     },
     "choices": {
       "choices": [],
@@ -1244547,7 +1244547,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-18T21:59:25.389931Z",
+    "generated_at": "2026-12-19T05:12:41.631985Z",
     "pending_waiver_count": 61,
     "schema_version": 1,
     "source_available": true,
@@ -1256040,7 +1256040,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-18T21:59:26.748448Z",
+    "generated_at": "2026-12-19T05:12:42.619473Z",
     "latest_complete_gameweek": 15,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1256081,7 +1256081,7 @@
       "source_available": true,
       "typed_records": 169
     },
-    "generated_at": "2026-12-18T21:59:25.388448Z",
+    "generated_at": "2026-12-19T05:12:41.630551Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1265056,7 +1265056,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 15,
-    "generated_at": "2026-12-18T21:59:26.748373Z",
+    "generated_at": "2026-12-19T05:12:42.619403Z",
     "players": [
       {
         "availability_status": "a",
