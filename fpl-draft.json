@@ -6849,7 +6849,7 @@
         "second_name": "Tonali",
         "status": "a",
         "team": 19,
-        "total_points": 45,
+        "total_points": 44,
         "web_name": "Tonali"
       },
       {
@@ -18478,7 +18478,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-20T05:00:19.608986Z",
+    "generated_at": "2026-12-20T12:16:32.934473Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29670,7 +29670,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-20T05:00:23.347634Z",
+  "generated_at": "2026-12-20T12:16:36.724840Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1080603,7 +1080603,7 @@
             "second_name": "Tonali",
             "status": "a",
             "team": 19,
-            "total_points": 45,
+            "total_points": 44,
             "web_name": "Tonali"
           },
           {
@@ -1136862,7 +1136862,7 @@
           "data_checked": true,
           "gameweek": 15,
           "gameweek_finished": true,
-          "generated_at": "2026-12-20T05:00:23.347634Z",
+          "generated_at": "2026-12-20T12:16:36.724840Z",
           "league_id": 8905,
           "recap_fingerprint": "98347281407a179dee6574cfb9de968befad98ae1730afef80a225c0054e975c",
           "recap_ready": true,
@@ -1141357,10 +1141357,6 @@
                       {
                         "element": 515,
                         "value": 2
-                      },
-                      {
-                        "element": 455,
-                        "value": 1
                       }
                     ],
                     "h": [
@@ -1141387,7 +1141383,7 @@
                       },
                       {
                         "element": 496,
-                        "value": 21
+                        "value": 22
                       },
                       {
                         "element": 512,
@@ -1141445,7 +1141441,7 @@
                       },
                       {
                         "element": 366,
-                        "value": 25
+                        "value": 28
                       },
                       {
                         "element": 627,
@@ -1141472,12 +1141468,12 @@
                         "value": 11
                       },
                       {
-                        "element": 379,
-                        "value": 9
-                      },
-                      {
                         "element": 358,
                         "value": 7
+                      },
+                      {
+                        "element": 379,
+                        "value": 6
                       },
                       {
                         "element": 377,
@@ -1146236,7 +1146232,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-20T05:00:23.347634Z",
+        "generated_at": "2026-12-20T12:16:36.724840Z",
         "latest_complete_gameweek": 15,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1148328,7 +1148324,7 @@
           "source_available": true,
           "typed_records": 169
         },
-        "generated_at": "2026-12-20T05:00:19.606890Z",
+        "generated_at": "2026-12-20T12:16:32.932404Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1157303,7 +1157299,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 15,
-        "generated_at": "2026-12-20T05:00:23.347560Z",
+        "generated_at": "2026-12-20T12:16:36.724782Z",
         "players": [
           {
             "availability_status": "a",
@@ -1224878,7 +1224874,7 @@
       "name": "Gameweek 16"
     },
     "gameweek": 16,
-    "generated_at": "2026-12-20T05:00:22.043100Z",
+    "generated_at": "2026-12-20T12:16:36.228105Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1227126,7 +1227122,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1797742817
+      "time": 1797768992
     },
     "choices": {
       "choices": [],
@@ -1242709,10 +1242705,6 @@
               {
                 "element": 515,
                 "value": 2
-              },
-              {
-                "element": 455,
-                "value": 1
               }
             ],
             "h": [
@@ -1242739,7 +1242731,7 @@
               },
               {
                 "element": 496,
-                "value": 21
+                "value": 22
               },
               {
                 "element": 512,
@@ -1242797,7 +1242789,7 @@
               },
               {
                 "element": 366,
-                "value": 25
+                "value": 28
               },
               {
                 "element": 627,
@@ -1242824,12 +1242816,12 @@
                 "value": 11
               },
               {
-                "element": 379,
-                "value": 9
-              },
-              {
                 "element": 358,
                 "value": 7
+              },
+              {
+                "element": 379,
+                "value": 6
               },
               {
                 "element": 377,
@@ -1243259,7 +1243251,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-20T05:00:19.609041Z",
+    "generated_at": "2026-12-20T12:16:32.934517Z",
     "pending_waiver_count": 61,
     "schema_version": 1,
     "source_available": true,
@@ -1248235,10 +1248227,6 @@
                   {
                     "element": 515,
                     "value": 2
-                  },
-                  {
-                    "element": 455,
-                    "value": 1
                   }
                 ],
                 "h": [
@@ -1248265,7 +1248253,7 @@
                   },
                   {
                     "element": 496,
-                    "value": 21
+                    "value": 22
                   },
                   {
                     "element": 512,
@@ -1248323,7 +1248311,7 @@
                   },
                   {
                     "element": 366,
-                    "value": 25
+                    "value": 28
                   },
                   {
                     "element": 627,
@@ -1248350,12 +1248338,12 @@
                     "value": 11
                   },
                   {
-                    "element": 379,
-                    "value": 9
-                  },
-                  {
                     "element": 358,
                     "value": 7
+                  },
+                  {
+                    "element": 379,
+                    "value": 6
                   },
                   {
                     "element": 377,
@@ -1253115,7 +1253103,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-20T05:00:23.347634Z",
+    "generated_at": "2026-12-20T12:16:36.724840Z",
     "latest_complete_gameweek": 15,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1253156,7 +1253144,7 @@
       "source_available": true,
       "typed_records": 169
     },
-    "generated_at": "2026-12-20T05:00:19.606890Z",
+    "generated_at": "2026-12-20T12:16:32.932404Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1262131,7 +1262119,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 15,
-    "generated_at": "2026-12-20T05:00:23.347560Z",
+    "generated_at": "2026-12-20T12:16:36.724782Z",
     "players": [
       {
         "availability_status": "a",
