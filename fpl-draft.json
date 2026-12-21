@@ -4595,7 +4595,7 @@
         "first_name": "Leif",
         "id": 305,
         "minutes": 1361,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Davis",
         "status": "d",
         "team": 12,
@@ -4783,16 +4783,16 @@
         "web_name": "Hirst"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 230,
         "element_type": 3,
         "first_name": "Jaden",
         "id": 318,
         "minutes": 368,
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Philogene",
-        "status": "a",
+        "status": "d",
         "team": 12,
         "total_points": 11,
         "web_name": "Philogene"
@@ -12699,13 +12699,13 @@
         "web_name": "Palacios"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 12,
         "club_name": "Ipswich Town",
         "club_short_name": "IPS",
         "element_id": 318,
         "first_name": "Jaden",
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 230,
         "position": "MID",
         "position_id": 3,
@@ -18123,7 +18123,7 @@
         "club_short_name": "IPS",
         "element_id": 305,
         "first_name": "Leif",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 655,
         "position": "DEF",
         "position_id": 2,
@@ -18565,7 +18565,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-21T05:40:41.574095Z",
+    "generated_at": "2026-12-21T15:21:26.922031Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29757,7 +29757,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-21T05:40:46.003761Z",
+  "generated_at": "2026-12-21T15:21:32.213919Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1078436,7 +1078436,7 @@
             "first_name": "Leif",
             "id": 305,
             "minutes": 1361,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Davis",
             "status": "d",
             "team": 12,
@@ -1078624,16 +1078624,16 @@
             "web_name": "Hirst"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 230,
             "element_type": 3,
             "first_name": "Jaden",
             "id": 318,
             "minutes": 368,
-            "news": "",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Philogene",
-            "status": "a",
+            "status": "d",
             "team": 12,
             "total_points": 11,
             "web_name": "Philogene"
@@ -1137030,7 +1137030,7 @@
           "data_checked": true,
           "gameweek": 15,
           "gameweek_finished": true,
-          "generated_at": "2026-12-21T05:40:46.003761Z",
+          "generated_at": "2026-12-21T15:21:32.213919Z",
           "league_id": 8905,
           "recap_fingerprint": "98347281407a179dee6574cfb9de968befad98ae1730afef80a225c0054e975c",
           "recap_ready": true,
@@ -1140127,6 +1140127,10 @@
                       {
                         "element": 620,
                         "value": 3
+                      },
+                      {
+                        "element": 83,
+                        "value": 2
                       },
                       {
                         "element": 88,
@@ -1147825,7 +1147829,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-21T05:40:46.003761Z",
+        "generated_at": "2026-12-21T15:21:32.213919Z",
         "latest_complete_gameweek": 15,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1149917,7 +1149921,7 @@
           "source_available": true,
           "typed_records": 169
         },
-        "generated_at": "2026-12-21T05:40:41.572748Z",
+        "generated_at": "2026-12-21T15:21:26.919945Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1158892,7 +1158896,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 15,
-        "generated_at": "2026-12-21T05:40:46.003712Z",
+        "generated_at": "2026-12-21T15:21:32.213864Z",
         "players": [
           {
             "availability_status": "a",
@@ -1226467,7 +1226471,7 @@
       "name": "Gameweek 16"
     },
     "gameweek": 16,
-    "generated_at": "2026-12-21T05:40:44.595444Z",
+    "generated_at": "2026-12-21T15:21:31.820363Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1227033,7 +1227037,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1797831639
+      "time": 1797866486
     },
     "choices": {
       "choices": [],
@@ -1241256,6 +1241260,10 @@
                 "value": 3
               },
               {
+                "element": 83,
+                "value": 2
+              },
+              {
                 "element": 88,
                 "value": 1
               },
@@ -1244623,7 +1244631,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-21T05:40:41.574124Z",
+    "generated_at": "2026-12-21T15:21:26.922075Z",
     "pending_waiver_count": 61,
     "schema_version": 1,
     "source_available": true,
@@ -1248201,6 +1248209,10 @@
                   {
                     "element": 620,
                     "value": 3
+                  },
+                  {
+                    "element": 83,
+                    "value": 2
                   },
                   {
                     "element": 88,
@@ -1255900,7 +1255912,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-21T05:40:46.003761Z",
+    "generated_at": "2026-12-21T15:21:32.213919Z",
     "latest_complete_gameweek": 15,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1255941,7 +1255953,7 @@
       "source_available": true,
       "typed_records": 169
     },
-    "generated_at": "2026-12-21T05:40:41.572748Z",
+    "generated_at": "2026-12-21T15:21:26.919945Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1264916,7 +1264928,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 15,
-    "generated_at": "2026-12-21T05:40:46.003712Z",
+    "generated_at": "2026-12-21T15:21:32.213864Z",
     "players": [
       {
         "availability_status": "a",
