@@ -18565,7 +18565,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-22T10:13:51.259638Z",
+    "generated_at": "2026-12-22T19:19:49.407906Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29401,10 +29401,10 @@
         "name": "Gameweek 15"
       },
       {
-        "data_checked": false,
+        "data_checked": true,
         "deadline_time": "2026-12-19T11:00:00Z",
         "deadline_time_epoch": 1797678000,
-        "finished": false,
+        "finished": true,
         "id": 16,
         "is_current": true,
         "is_next": false,
@@ -29490,8 +29490,8 @@
       },
       {
         "data_checked": false,
-        "deadline_time": "2027-02-06T13:30:00Z",
-        "deadline_time_epoch": 1801920600,
+        "deadline_time": "2027-02-05T18:30:00Z",
+        "deadline_time_epoch": 1801852200,
         "finished": false,
         "id": 24,
         "is_current": false,
@@ -29501,8 +29501,8 @@
       },
       {
         "data_checked": false,
-        "deadline_time": "2027-02-10T18:30:00Z",
-        "deadline_time_epoch": 1802284200,
+        "deadline_time": "2027-02-09T18:00:00Z",
+        "deadline_time_epoch": 1802196000,
         "finished": false,
         "id": 25,
         "is_current": false,
@@ -29512,8 +29512,8 @@
       },
       {
         "data_checked": false,
-        "deadline_time": "2027-02-20T13:30:00Z",
-        "deadline_time_epoch": 1803130200,
+        "deadline_time": "2027-02-20T11:00:00Z",
+        "deadline_time_epoch": 1803121200,
         "finished": false,
         "id": 26,
         "is_current": false,
@@ -29523,8 +29523,8 @@
       },
       {
         "data_checked": false,
-        "deadline_time": "2027-02-27T13:30:00Z",
-        "deadline_time_epoch": 1803735000,
+        "deadline_time": "2027-02-26T18:30:00Z",
+        "deadline_time_epoch": 1803666600,
         "finished": false,
         "id": 27,
         "is_current": false,
@@ -29757,7 +29757,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-22T10:13:53.346907Z",
+  "generated_at": "2026-12-22T19:19:50.953757Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1222789,7 +1222789,7 @@
           "data_checked": true,
           "gameweek": 16,
           "gameweek_finished": true,
-          "generated_at": "2026-12-22T10:13:53.346907Z",
+          "generated_at": "2026-12-22T19:19:50.953757Z",
           "league_id": 8905,
           "recap_fingerprint": "42c77bbbd4f309295753febf33f7c089c86dadf9370808857089ba49793d6f5f",
           "recap_ready": true,
@@ -1225853,10 +1225853,10 @@
               }
             ],
             "event": {
-              "data_checked": false,
+              "data_checked": true,
               "deadline_time": "2026-12-19T11:00:00Z",
               "deadline_time_epoch": 1797678000,
-              "finished": false,
+              "finished": true,
               "id": 16,
               "is_current": true,
               "is_next": false,
@@ -1234120,7 +1234120,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-22T10:13:53.346907Z",
+        "generated_at": "2026-12-22T19:19:50.953757Z",
         "latest_complete_gameweek": 16,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1234128,7 +1234128,7 @@
           "available": true,
           "gameweek": 16,
           "key_matchups": 1,
-          "status": "in_progress"
+          "status": "finished"
         },
         "next_deadline": {
           "deadline_time_copenhagen": "2026-12-26T12:00:00+01:00",
@@ -1236212,7 +1236212,7 @@
           "source_available": true,
           "typed_records": 169
         },
-        "generated_at": "2026-12-22T10:13:51.258298Z",
+        "generated_at": "2026-12-22T19:19:49.405814Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1245187,7 +1245187,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 16,
-        "generated_at": "2026-12-22T10:13:53.346851Z",
+        "generated_at": "2026-12-22T19:19:50.953702Z",
         "players": [
           {
             "availability_status": "a",
@@ -1312945,12 +1312945,12 @@
     },
     "event": {
       "deadline_time": "2026-12-19T11:00:00Z",
-      "finished": false,
+      "finished": true,
       "is_current": true,
       "name": "Gameweek 16"
     },
     "gameweek": 16,
-    "generated_at": "2026-12-22T10:13:53.039028Z",
+    "generated_at": "2026-12-22T19:19:50.735915Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1313133,7 +1313133,7 @@
       }
     ],
     "schema_version": 1,
-    "status": "in_progress"
+    "status": "finished"
   },
   "optional_endpoints": {
     "bootstrap_dynamic": {
@@ -1313145,7 +1313145,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1797934429
+      "time": 1797967188
     },
     "choices": {
       "choices": [],
@@ -1331083,7 +1331083,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-22T10:13:51.259670Z",
+    "generated_at": "2026-12-22T19:19:49.407951Z",
     "pending_waiver_count": 61,
     "schema_version": 1,
     "source_available": true,
@@ -1334392,10 +1334392,10 @@
           }
         ],
         "event": {
-          "data_checked": false,
+          "data_checked": true,
           "deadline_time": "2026-12-19T11:00:00Z",
           "deadline_time_epoch": 1797678000,
-          "finished": false,
+          "finished": true,
           "id": 16,
           "is_current": true,
           "is_next": false,
@@ -1342660,7 +1342660,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-22T10:13:53.346907Z",
+    "generated_at": "2026-12-22T19:19:50.953757Z",
     "latest_complete_gameweek": 16,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1342668,7 +1342668,7 @@
       "available": true,
       "gameweek": 16,
       "key_matchups": 1,
-      "status": "in_progress"
+      "status": "finished"
     },
     "next_deadline": {
       "deadline_time_copenhagen": "2026-12-26T12:00:00+01:00",
@@ -1342701,7 +1342701,7 @@
       "source_available": true,
       "typed_records": 169
     },
-    "generated_at": "2026-12-22T10:13:51.258298Z",
+    "generated_at": "2026-12-22T19:19:49.405814Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1351676,7 +1351676,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 16,
-    "generated_at": "2026-12-22T10:13:53.346851Z",
+    "generated_at": "2026-12-22T19:19:50.953702Z",
     "players": [
       {
         "availability_status": "a",
