@@ -3943,16 +3943,16 @@
         "web_name": "Iwobi"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 75,
         "draft_rank": 163,
         "element_type": 3,
         "first_name": "Emile",
         "id": 262,
         "minutes": 41,
-        "news": "Hip injury - 75% chance of playing",
+        "news": "",
         "second_name": "Smith Rowe",
-        "status": "d",
+        "status": "a",
         "team": 10,
         "total_points": 3,
         "web_name": "Smith Rowe"
@@ -4588,16 +4588,16 @@
         "web_name": "O'Shea"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 100,
         "draft_rank": 655,
         "element_type": 2,
         "first_name": "Leif",
         "id": 305,
         "minutes": 1361,
-        "news": "Illness - 75% chance of playing",
+        "news": "",
         "second_name": "Davis",
-        "status": "d",
+        "status": "a",
         "team": 12,
         "total_points": 42,
         "web_name": "Davis"
@@ -4783,16 +4783,16 @@
         "web_name": "Hirst"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 100,
         "draft_rank": 230,
         "element_type": 3,
         "first_name": "Jaden",
         "id": 318,
         "minutes": 368,
-        "news": "Illness - 75% chance of playing",
+        "news": "",
         "second_name": "Philogene",
-        "status": "d",
+        "status": "a",
         "team": 12,
         "total_points": 11,
         "web_name": "Philogene"
@@ -9583,16 +9583,16 @@
         "web_name": "Maitland-Niles"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 75,
         "draft_rank": 245,
         "element_type": 3,
         "first_name": "Hugo",
         "id": 638,
         "minutes": 203,
-        "news": "Muscular injury - 75% chance of playing",
+        "news": "",
         "second_name": "Larsson",
-        "status": "d",
+        "status": "a",
         "team": 10,
         "total_points": 17,
         "web_name": "Larsson"
@@ -11901,13 +11901,13 @@
         "web_name": "Tonali"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 10,
         "club_name": "Fulham",
         "club_short_name": "FUL",
         "element_id": 262,
         "first_name": "Emile",
-        "news": "Hip injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 163,
         "position": "MID",
         "position_id": 3,
@@ -12699,13 +12699,13 @@
         "web_name": "Palacios"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 12,
         "club_name": "Ipswich Town",
         "club_short_name": "IPS",
         "element_id": 318,
         "first_name": "Jaden",
-        "news": "Illness - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 230,
         "position": "MID",
         "position_id": 3,
@@ -12867,13 +12867,13 @@
         "web_name": "Ángel"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 10,
         "club_name": "Fulham",
         "club_short_name": "FUL",
         "element_id": 638,
         "first_name": "Hugo",
-        "news": "Muscular injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 245,
         "position": "MID",
         "position_id": 3,
@@ -18117,13 +18117,13 @@
         "web_name": "O'Shea"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 12,
         "club_name": "Ipswich Town",
         "club_short_name": "IPS",
         "element_id": 305,
         "first_name": "Leif",
-        "news": "Illness - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 655,
         "position": "DEF",
         "position_id": 2,
@@ -18565,7 +18565,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-24T10:23:48.523200Z",
+    "generated_at": "2026-12-24T18:44:46.478701Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29757,7 +29757,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-24T10:23:51.752803Z",
+  "generated_at": "2026-12-24T18:44:48.498210Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1163292,16 +1163292,16 @@
             "web_name": "Iwobi"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 75,
             "draft_rank": 163,
             "element_type": 3,
             "first_name": "Emile",
             "id": 262,
             "minutes": 41,
-            "news": "Hip injury - 75% chance of playing",
+            "news": "",
             "second_name": "Smith Rowe",
-            "status": "d",
+            "status": "a",
             "team": 10,
             "total_points": 3,
             "web_name": "Smith Rowe"
@@ -1163937,16 +1163937,16 @@
             "web_name": "O'Shea"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 100,
             "draft_rank": 655,
             "element_type": 2,
             "first_name": "Leif",
             "id": 305,
             "minutes": 1361,
-            "news": "Illness - 75% chance of playing",
+            "news": "",
             "second_name": "Davis",
-            "status": "d",
+            "status": "a",
             "team": 12,
             "total_points": 42,
             "web_name": "Davis"
@@ -1164132,16 +1164132,16 @@
             "web_name": "Hirst"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 100,
             "draft_rank": 230,
             "element_type": 3,
             "first_name": "Jaden",
             "id": 318,
             "minutes": 368,
-            "news": "Illness - 75% chance of playing",
+            "news": "",
             "second_name": "Philogene",
-            "status": "d",
+            "status": "a",
             "team": 12,
             "total_points": 11,
             "web_name": "Philogene"
@@ -1168932,16 +1168932,16 @@
             "web_name": "Maitland-Niles"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 75,
             "draft_rank": 245,
             "element_type": 3,
             "first_name": "Hugo",
             "id": 638,
             "minutes": 203,
-            "news": "Muscular injury - 75% chance of playing",
+            "news": "",
             "second_name": "Larsson",
-            "status": "d",
+            "status": "a",
             "team": 10,
             "total_points": 17,
             "web_name": "Larsson"
@@ -1222789,7 +1222789,7 @@
           "data_checked": true,
           "gameweek": 16,
           "gameweek_finished": true,
-          "generated_at": "2026-12-24T10:23:51.752803Z",
+          "generated_at": "2026-12-24T18:44:48.498210Z",
           "league_id": 8905,
           "recap_fingerprint": "42c77bbbd4f309295753febf33f7c089c86dadf9370808857089ba49793d6f5f",
           "recap_ready": true,
@@ -1234120,7 +1234120,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-24T10:23:51.752803Z",
+        "generated_at": "2026-12-24T18:44:48.498210Z",
         "latest_complete_gameweek": 16,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1236212,7 +1236212,7 @@
           "source_available": true,
           "typed_records": 169
         },
-        "generated_at": "2026-12-24T10:23:48.521882Z",
+        "generated_at": "2026-12-24T18:44:46.477262Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1245187,7 +1245187,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 16,
-        "generated_at": "2026-12-24T10:23:51.752756Z",
+        "generated_at": "2026-12-24T18:44:48.498140Z",
         "players": [
           {
             "availability_status": "a",
@@ -1312950,7 +1312950,7 @@
       "name": "Gameweek 16"
     },
     "gameweek": 16,
-    "generated_at": "2026-12-24T10:23:51.078076Z",
+    "generated_at": "2026-12-24T18:44:48.193816Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1313145,7 +1313145,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1798107826
+      "time": 1798137884
     },
     "choices": {
       "choices": [],
@@ -1321394,7 +1321394,7 @@
       "current_event_finished": true,
       "next_event": 17,
       "processing_status": "n",
-      "trades_time_for_approval": true,
+      "trades_time_for_approval": false,
       "waivers_processed": false
     },
     "trades": {
@@ -1331083,7 +1331083,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-24T10:23:48.523227Z",
+    "generated_at": "2026-12-24T18:44:46.478738Z",
     "pending_waiver_count": 61,
     "schema_version": 1,
     "source_available": true,
@@ -1342660,7 +1342660,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-24T10:23:51.752803Z",
+    "generated_at": "2026-12-24T18:44:48.498210Z",
     "latest_complete_gameweek": 16,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1342701,7 +1342701,7 @@
       "source_available": true,
       "typed_records": 169
     },
-    "generated_at": "2026-12-24T10:23:48.521882Z",
+    "generated_at": "2026-12-24T18:44:46.477262Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1351676,7 +1351676,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 16,
-    "generated_at": "2026-12-24T10:23:51.752756Z",
+    "generated_at": "2026-12-24T18:44:48.498140Z",
     "players": [
       {
         "availability_status": "a",
