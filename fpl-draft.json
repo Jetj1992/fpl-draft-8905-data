@@ -6718,16 +6718,16 @@
         "web_name": "Schär"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": null,
         "draft_rank": 277,
         "element_type": 2,
         "first_name": "Sven",
         "id": 447,
         "minutes": 664,
-        "news": "Back injury - 75% chance of playing",
+        "news": "",
         "second_name": "Botman",
-        "status": "d",
+        "status": "a",
         "team": 17,
         "total_points": 29,
         "web_name": "Botman"
@@ -13203,13 +13203,13 @@
         "web_name": "Maguire"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 17,
         "club_name": "Newcastle",
         "club_short_name": "NEW",
         "element_id": 447,
         "first_name": "Sven",
-        "news": "Back injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 277,
         "position": "DEF",
         "position_id": 2,
@@ -18565,7 +18565,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-23T18:59:46.024414Z",
+    "generated_at": "2026-12-24T01:29:02.859219Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -29757,7 +29757,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-23T18:59:47.323469Z",
+  "generated_at": "2026-12-24T01:29:04.032822Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1166067,16 +1166067,16 @@
             "web_name": "Schär"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": null,
             "draft_rank": 277,
             "element_type": 2,
             "first_name": "Sven",
             "id": 447,
             "minutes": 664,
-            "news": "Back injury - 75% chance of playing",
+            "news": "",
             "second_name": "Botman",
-            "status": "d",
+            "status": "a",
             "team": 17,
             "total_points": 29,
             "web_name": "Botman"
@@ -1222789,7 +1222789,7 @@
           "data_checked": true,
           "gameweek": 16,
           "gameweek_finished": true,
-          "generated_at": "2026-12-23T18:59:47.323469Z",
+          "generated_at": "2026-12-24T01:29:04.032822Z",
           "league_id": 8905,
           "recap_fingerprint": "42c77bbbd4f309295753febf33f7c089c86dadf9370808857089ba49793d6f5f",
           "recap_ready": true,
@@ -1234120,7 +1234120,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-23T18:59:47.323469Z",
+        "generated_at": "2026-12-24T01:29:04.032822Z",
         "latest_complete_gameweek": 16,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1236212,7 +1236212,7 @@
           "source_available": true,
           "typed_records": 169
         },
-        "generated_at": "2026-12-23T18:59:46.022743Z",
+        "generated_at": "2026-12-24T01:29:02.857105Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1245187,7 +1245187,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 16,
-        "generated_at": "2026-12-23T18:59:47.323420Z",
+        "generated_at": "2026-12-24T01:29:04.032708Z",
         "players": [
           {
             "availability_status": "a",
@@ -1312950,7 +1312950,7 @@
       "name": "Gameweek 16"
     },
     "gameweek": 16,
-    "generated_at": "2026-12-23T18:59:47.012340Z",
+    "generated_at": "2026-12-24T01:29:03.762658Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1313145,7 +1313145,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1798052385
+      "time": 1798075742
     },
     "choices": {
       "choices": [],
@@ -1331083,7 +1331083,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-23T18:59:46.024448Z",
+    "generated_at": "2026-12-24T01:29:02.859266Z",
     "pending_waiver_count": 61,
     "schema_version": 1,
     "source_available": true,
@@ -1342660,7 +1342660,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-23T18:59:47.323469Z",
+    "generated_at": "2026-12-24T01:29:04.032822Z",
     "latest_complete_gameweek": 16,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1342701,7 +1342701,7 @@
       "source_available": true,
       "typed_records": 169
     },
-    "generated_at": "2026-12-23T18:59:46.022743Z",
+    "generated_at": "2026-12-24T01:29:02.857105Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1351676,7 +1351676,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 16,
-    "generated_at": "2026-12-23T18:59:47.323420Z",
+    "generated_at": "2026-12-24T01:29:04.032708Z",
     "players": [
       {
         "availability_status": "a",
