@@ -2383,16 +2383,16 @@
         "web_name": "Estêvão"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 75,
         "draft_rank": 109,
         "element_type": 3,
         "first_name": "Jamie",
         "id": 158,
         "minutes": 0,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "",
         "second_name": "Bynoe-Gittens",
-        "status": "d",
+        "status": "a",
         "team": 6,
         "total_points": 0,
         "web_name": "Gittens"
@@ -2758,16 +2758,16 @@
         "web_name": "Amenda"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 75,
         "draft_rank": 366,
         "element_type": 3,
         "first_name": "Jack",
         "id": 183,
         "minutes": 1215,
-        "news": "Shoulder injury - 75% chance of playing",
+        "news": "",
         "second_name": "Rudoni",
-        "status": "d",
+        "status": "a",
         "team": 7,
         "total_points": 73,
         "web_name": "Rudoni"
@@ -6253,14 +6253,14 @@
         "web_name": "Dorgu"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 25,
         "chance_of_playing_this_round": 75,
         "draft_rank": 314,
         "element_type": 2,
         "first_name": "Matthijs",
         "id": 416,
         "minutes": 256,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Unspecified injury - 25% chance of playing",
         "second_name": "de Ligt",
         "status": "d",
         "team": 16,
@@ -6688,16 +6688,16 @@
         "web_name": "Jaouen"
       },
       {
-        "chance_of_playing_next_round": null,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": null,
         "draft_rank": 253,
         "element_type": 2,
         "first_name": "Malick",
         "id": 445,
         "minutes": 1326,
-        "news": "",
+        "news": "Head injury - 75% chance of playing",
         "second_name": "Thiaw",
-        "status": "a",
+        "status": "d",
         "team": 17,
         "total_points": 51,
         "web_name": "Thiaw"
@@ -11372,13 +11372,13 @@
         "web_name": "Solanke"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 6,
         "club_name": "Chelsea",
         "club_short_name": "CHE",
         "element_id": 158,
         "first_name": "Jamie",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 109,
         "position": "MID",
         "position_id": 3,
@@ -13758,7 +13758,7 @@
         "club_short_name": "MUN",
         "element_id": 416,
         "first_name": "Matthijs",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "Unspecified injury - 25% chance of playing",
         "official_draft_rank": 314,
         "position": "DEF",
         "position_id": 2,
@@ -14438,13 +14438,13 @@
         "web_name": "Ferguson"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 7,
         "club_name": "Coventry City",
         "club_short_name": "COV",
         "element_id": 183,
         "first_name": "Jack",
-        "news": "Shoulder injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 366,
         "position": "MID",
         "position_id": 3,
@@ -18652,7 +18652,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-27T05:45:33.642926Z",
+    "generated_at": "2026-12-27T13:17:12.673550Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -19537,7 +19537,7 @@
             "web_name": "Robertson"
           },
           {
-            "availability_status": "a",
+            "availability_status": "d",
             "club_id": 17,
             "club_name": "Newcastle",
             "club_short_name": "NEW",
@@ -19546,7 +19546,7 @@
             "entry_name": "Hyggemix",
             "first_name": "Malick",
             "league_entry_id": 138641,
-            "news": "",
+            "news": "Head injury - 75% chance of playing",
             "official_draft_rank": 253,
             "position": "DEF",
             "position_id": 2,
@@ -29844,7 +29844,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-27T05:45:39.476593Z",
+  "generated_at": "2026-12-27T13:17:13.566555Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1161819,16 +1161819,16 @@
             "web_name": "Estêvão"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 75,
             "draft_rank": 109,
             "element_type": 3,
             "first_name": "Jamie",
             "id": 158,
             "minutes": 0,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "",
             "second_name": "Bynoe-Gittens",
-            "status": "d",
+            "status": "a",
             "team": 6,
             "total_points": 0,
             "web_name": "Gittens"
@@ -1162194,16 +1162194,16 @@
             "web_name": "Amenda"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 75,
             "draft_rank": 366,
             "element_type": 3,
             "first_name": "Jack",
             "id": 183,
             "minutes": 1215,
-            "news": "Shoulder injury - 75% chance of playing",
+            "news": "",
             "second_name": "Rudoni",
-            "status": "d",
+            "status": "a",
             "team": 7,
             "total_points": 73,
             "web_name": "Rudoni"
@@ -1165689,14 +1165689,14 @@
             "web_name": "Dorgu"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 25,
             "chance_of_playing_this_round": 75,
             "draft_rank": 314,
             "element_type": 2,
             "first_name": "Matthijs",
             "id": 416,
             "minutes": 256,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "Unspecified injury - 25% chance of playing",
             "second_name": "de Ligt",
             "status": "d",
             "team": 16,
@@ -1166124,16 +1166124,16 @@
             "web_name": "Jaouen"
           },
           {
-            "chance_of_playing_next_round": null,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": null,
             "draft_rank": 253,
             "element_type": 2,
             "first_name": "Malick",
             "id": 445,
             "minutes": 1326,
-            "news": "",
+            "news": "Head injury - 75% chance of playing",
             "second_name": "Thiaw",
-            "status": "a",
+            "status": "d",
             "team": 17,
             "total_points": 51,
             "web_name": "Thiaw"
@@ -1222957,7 +1222957,7 @@
           "data_checked": true,
           "gameweek": 16,
           "gameweek_finished": true,
-          "generated_at": "2026-12-27T05:45:39.476593Z",
+          "generated_at": "2026-12-27T13:17:13.566555Z",
           "league_id": 8905,
           "recap_fingerprint": "42c77bbbd4f309295753febf33f7c089c86dadf9370808857089ba49793d6f5f",
           "recap_ready": true,
@@ -1233257,7 +1233257,7 @@
             "waiver_pick": 5
           }
         ],
-        "generated_at": "2026-12-27T05:45:39.476593Z",
+        "generated_at": "2026-12-27T13:17:13.566555Z",
         "latest_complete_gameweek": 16,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1235421,7 +1235421,7 @@
           "source_available": true,
           "typed_records": 175
         },
-        "generated_at": "2026-12-27T05:45:33.641466Z",
+        "generated_at": "2026-12-27T13:17:12.671552Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1244714,7 +1244714,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 16,
-        "generated_at": "2026-12-27T05:45:39.476522Z",
+        "generated_at": "2026-12-27T13:17:13.566505Z",
         "players": [
           {
             "availability_status": "a",
@@ -1312477,7 +1312477,7 @@
       "name": "Gameweek 17"
     },
     "gameweek": 17,
-    "generated_at": "2026-12-27T05:45:38.257954Z",
+    "generated_at": "2026-12-27T13:17:13.422347Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 321694,
@@ -1313897,7 +1313897,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1798350331
+      "time": 1798377432
     },
     "choices": {
       "choices": [],
@@ -1330864,7 +1330864,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-27T05:45:33.642964Z",
+    "generated_at": "2026-12-27T13:17:12.673594Z",
     "pending_waiver_count": 63,
     "schema_version": 1,
     "source_available": true,
@@ -1341516,7 +1341516,7 @@
         "waiver_pick": 5
       }
     ],
-    "generated_at": "2026-12-27T05:45:39.476593Z",
+    "generated_at": "2026-12-27T13:17:13.566555Z",
     "latest_complete_gameweek": 16,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1341557,7 +1341557,7 @@
       "source_available": true,
       "typed_records": 175
     },
-    "generated_at": "2026-12-27T05:45:33.641466Z",
+    "generated_at": "2026-12-27T13:17:12.671552Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1350850,7 +1350850,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 16,
-    "generated_at": "2026-12-27T05:45:39.476522Z",
+    "generated_at": "2026-12-27T13:17:13.566505Z",
     "players": [
       {
         "availability_status": "a",
