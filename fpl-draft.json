@@ -1723,16 +1723,16 @@
         "web_name": "F.Kadıoğlu"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 100,
         "draft_rank": 489,
         "element_type": 2,
         "first_name": "Olivier",
         "id": 114,
         "minutes": 1125,
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "",
         "second_name": "Boscagli",
-        "status": "d",
+        "status": "a",
         "team": 5,
         "total_points": 71,
         "web_name": "Boscagli"
@@ -18739,7 +18739,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2026-12-30T06:27:13.404905Z",
+    "generated_at": "2026-12-30T17:00:08.533387Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -20099,7 +20099,7 @@
             "web_name": "Trafford"
           },
           {
-            "availability_status": "d",
+            "availability_status": "a",
             "club_id": 5,
             "club_name": "Brighton",
             "club_short_name": "BHA",
@@ -20108,7 +20108,7 @@
             "entry_name": "Senile Supersubs",
             "first_name": "Olivier",
             "league_entry_id": 252790,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "",
             "official_draft_rank": 489,
             "position": "DEF",
             "position_id": 2,
@@ -29931,7 +29931,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-30T06:27:15.686383Z",
+  "generated_at": "2026-12-30T17:00:11.881614Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1247738,16 +1247738,16 @@
             "web_name": "F.Kadıoğlu"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 100,
             "draft_rank": 489,
             "element_type": 2,
             "first_name": "Olivier",
             "id": 114,
             "minutes": 1125,
-            "news": "Unspecified injury - 75% chance of playing",
+            "news": "",
             "second_name": "Boscagli",
-            "status": "d",
+            "status": "a",
             "team": 5,
             "total_points": 71,
             "web_name": "Boscagli"
@@ -1309421,7 +1309421,7 @@
           "data_checked": true,
           "gameweek": 17,
           "gameweek_finished": true,
-          "generated_at": "2026-12-30T06:27:15.686383Z",
+          "generated_at": "2026-12-30T17:00:11.881614Z",
           "league_id": 8905,
           "recap_fingerprint": "dc6ca69006f77aa41d70635cf197a02f4b0794bb6bc5c642354b29a94c5ed284",
           "recap_ready": true,
@@ -1318000,7 +1318000,7 @@
             "waiver_pick": 4
           }
         ],
-        "generated_at": "2026-12-30T06:27:15.686383Z",
+        "generated_at": "2026-12-30T17:00:11.881614Z",
         "latest_complete_gameweek": 17,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1320212,7 +1320212,7 @@
           "source_available": true,
           "typed_records": 179
         },
-        "generated_at": "2026-12-30T06:27:13.403093Z",
+        "generated_at": "2026-12-30T17:00:08.532140Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1324510,13 +1324510,13 @@
           },
           {
             "element_in": {
-              "availability_status": "d",
+              "availability_status": "a",
               "club_id": 5,
               "club_name": "Brighton",
               "club_short_name": "BHA",
               "element_id": 114,
               "first_name": "Olivier",
-              "news": "Unspecified injury - 75% chance of playing",
+              "news": "",
               "official_draft_rank": 489,
               "position": "DEF",
               "position_id": 2,
@@ -1328393,13 +1328393,13 @@
               "web_name": "Mukiele"
             },
             "element_out": {
-              "availability_status": "d",
+              "availability_status": "a",
               "club_id": 5,
               "club_name": "Brighton",
               "club_short_name": "BHA",
               "element_id": 114,
               "first_name": "Olivier",
-              "news": "Unspecified injury - 75% chance of playing",
+              "news": "",
               "official_draft_rank": 489,
               "position": "DEF",
               "position_id": 2,
@@ -1329227,13 +1329227,13 @@
           },
           {
             "element_in": {
-              "availability_status": "d",
+              "availability_status": "a",
               "club_id": 5,
               "club_name": "Brighton",
               "club_short_name": "BHA",
               "element_id": 114,
               "first_name": "Olivier",
-              "news": "Unspecified injury - 75% chance of playing",
+              "news": "",
               "official_draft_rank": 489,
               "position": "DEF",
               "position_id": 2,
@@ -1329717,7 +1329717,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 17,
-        "generated_at": "2026-12-30T06:27:15.686327Z",
+        "generated_at": "2026-12-30T17:00:11.881569Z",
         "players": [
           {
             "availability_status": "a",
@@ -1397425,7 +1397425,7 @@
       "name": "Gameweek 18"
     },
     "gameweek": 18,
-    "generated_at": "2026-12-30T06:27:14.855927Z",
+    "generated_at": "2026-12-30T17:00:10.564672Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 42948,
@@ -1400547,7 +1400547,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1798612032
+      "time": 1798650006
     },
     "choices": {
       "choices": [],
@@ -1416078,7 +1416078,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2026-12-30T06:27:13.404944Z",
+    "generated_at": "2026-12-30T17:00:08.533415Z",
     "pending_waiver_count": 63,
     "schema_version": 1,
     "source_available": true,
@@ -1425210,7 +1425210,7 @@
         "waiver_pick": 4
       }
     ],
-    "generated_at": "2026-12-30T06:27:15.686383Z",
+    "generated_at": "2026-12-30T17:00:11.881614Z",
     "latest_complete_gameweek": 17,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1425251,7 +1425251,7 @@
       "source_available": true,
       "typed_records": 179
     },
-    "generated_at": "2026-12-30T06:27:13.403093Z",
+    "generated_at": "2026-12-30T17:00:08.532140Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1429549,13 +1429549,13 @@
       },
       {
         "element_in": {
-          "availability_status": "d",
+          "availability_status": "a",
           "club_id": 5,
           "club_name": "Brighton",
           "club_short_name": "BHA",
           "element_id": 114,
           "first_name": "Olivier",
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "",
           "official_draft_rank": 489,
           "position": "DEF",
           "position_id": 2,
@@ -1433432,13 +1433432,13 @@
           "web_name": "Mukiele"
         },
         "element_out": {
-          "availability_status": "d",
+          "availability_status": "a",
           "club_id": 5,
           "club_name": "Brighton",
           "club_short_name": "BHA",
           "element_id": 114,
           "first_name": "Olivier",
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "",
           "official_draft_rank": 489,
           "position": "DEF",
           "position_id": 2,
@@ -1434266,13 +1434266,13 @@
       },
       {
         "element_in": {
-          "availability_status": "d",
+          "availability_status": "a",
           "club_id": 5,
           "club_name": "Brighton",
           "club_short_name": "BHA",
           "element_id": 114,
           "first_name": "Olivier",
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "",
           "official_draft_rank": 489,
           "position": "DEF",
           "position_id": 2,
@@ -1434756,7 +1434756,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 17,
-    "generated_at": "2026-12-30T06:27:15.686327Z",
+    "generated_at": "2026-12-30T17:00:11.881569Z",
     "players": [
       {
         "availability_status": "a",
