@@ -664,12 +664,12 @@
         "element_type": 3,
         "first_name": "Youri",
         "id": 43,
-        "minutes": 1221,
+        "minutes": 1277,
         "news": "",
         "second_name": "Tielemans",
         "status": "a",
         "team": 16,
-        "total_points": 59,
+        "total_points": 60,
         "web_name": "Tielemans"
       },
       {
@@ -1654,12 +1654,12 @@
         "element_type": 1,
         "first_name": "Bart",
         "id": 109,
-        "minutes": 1620,
+        "minutes": 1676,
         "news": "",
         "second_name": "Verbruggen",
         "status": "a",
         "team": 5,
-        "total_points": 99,
+        "total_points": 100,
         "web_name": "Verbruggen"
       },
       {
@@ -1714,12 +1714,12 @@
         "element_type": 2,
         "first_name": "Ferdi",
         "id": 113,
-        "minutes": 1081,
+        "minutes": 1137,
         "news": "",
         "second_name": "Kadıoğlu",
         "status": "a",
         "team": 5,
-        "total_points": 64,
+        "total_points": 66,
         "web_name": "F.Kadıoğlu"
       },
       {
@@ -1729,7 +1729,7 @@
         "element_type": 2,
         "first_name": "Olivier",
         "id": 114,
-        "minutes": 1125,
+        "minutes": 1181,
         "news": "",
         "second_name": "Boscagli",
         "status": "a",
@@ -1744,12 +1744,12 @@
         "element_type": 2,
         "first_name": "Maxim",
         "id": 115,
-        "minutes": 1461,
+        "minutes": 1517,
         "news": "",
         "second_name": "De Cuyper",
         "status": "a",
         "team": 5,
-        "total_points": 117,
+        "total_points": 123,
         "web_name": "De Cuyper"
       },
       {
@@ -1864,12 +1864,12 @@
         "element_type": 3,
         "first_name": "Jack",
         "id": 123,
-        "minutes": 571,
+        "minutes": 627,
         "news": "",
         "second_name": "Hinshelwood",
         "status": "a",
         "team": 5,
-        "total_points": 52,
+        "total_points": 59,
         "web_name": "Hinshelwood"
       },
       {
@@ -1879,12 +1879,12 @@
         "element_type": 3,
         "first_name": "Pascal",
         "id": 124,
-        "minutes": 1600,
+        "minutes": 1656,
         "news": "",
         "second_name": "Groß",
         "status": "a",
         "team": 5,
-        "total_points": 108,
+        "total_points": 109,
         "web_name": "Groß"
       },
       {
@@ -1924,12 +1924,12 @@
         "element_type": 3,
         "first_name": "Diego",
         "id": 127,
-        "minutes": 1490,
+        "minutes": 1546,
         "news": "",
         "second_name": "Gómez Amarilla",
         "status": "a",
         "team": 5,
-        "total_points": 94,
+        "total_points": 95,
         "web_name": "Gomez"
       },
       {
@@ -2089,12 +2089,12 @@
         "element_type": 4,
         "first_name": "Charalampos",
         "id": 138,
-        "minutes": 1145,
+        "minutes": 1201,
         "news": "",
         "second_name": "Kostoulas",
         "status": "a",
         "team": 5,
-        "total_points": 80,
+        "total_points": 81,
         "web_name": "Kostoulas"
       },
       {
@@ -4939,12 +4939,12 @@
         "element_type": 2,
         "first_name": "Pascal",
         "id": 328,
-        "minutes": 740,
+        "minutes": 796,
         "news": "",
         "second_name": "Struijk",
         "status": "a",
         "team": 5,
-        "total_points": 34,
+        "total_points": 32,
         "web_name": "Struijk"
       },
       {
@@ -6199,7 +6199,7 @@
         "element_type": 1,
         "first_name": "Senne",
         "id": 412,
-        "minutes": 1620,
+        "minutes": 1676,
         "news": "",
         "second_name": "Lammens",
         "status": "a",
@@ -6244,12 +6244,12 @@
         "element_type": 3,
         "first_name": "Patrick",
         "id": 415,
-        "minutes": 624,
+        "minutes": 680,
         "news": "",
         "second_name": "Dorgu",
         "status": "a",
         "team": 16,
-        "total_points": 35,
+        "total_points": 41,
         "web_name": "Dorgu"
       },
       {
@@ -6274,7 +6274,7 @@
         "element_type": 2,
         "first_name": "Diogo",
         "id": 417,
-        "minutes": 1198,
+        "minutes": 1254,
         "news": "",
         "second_name": "Dalot Teixeira",
         "status": "a",
@@ -6289,7 +6289,7 @@
         "element_type": 2,
         "first_name": "Harry",
         "id": 418,
-        "minutes": 1449,
+        "minutes": 1505,
         "news": "",
         "second_name": "Maguire",
         "status": "a",
@@ -6298,16 +6298,16 @@
         "web_name": "Maguire"
       },
       {
-        "chance_of_playing_next_round": 75,
+        "chance_of_playing_next_round": 100,
         "chance_of_playing_this_round": 75,
         "draft_rank": 308,
         "element_type": 2,
         "first_name": "Lisandro",
         "id": 419,
-        "minutes": 791,
-        "news": "Unspecified injury - 75% chance of playing",
+        "minutes": 847,
+        "news": "",
         "second_name": "Martínez",
-        "status": "d",
+        "status": "a",
         "team": 16,
         "total_points": 10,
         "web_name": "Martinez"
@@ -6328,16 +6328,16 @@
         "web_name": "Yoro"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 490,
         "element_type": 2,
         "first_name": "Ayden",
         "id": 421,
         "minutes": 352,
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Heaven",
-        "status": "a",
+        "status": "d",
         "team": 16,
         "total_points": 6,
         "web_name": "Heaven"
@@ -6349,25 +6349,25 @@
         "element_type": 2,
         "first_name": "Noussair",
         "id": 422,
-        "minutes": 526,
+        "minutes": 582,
         "news": "",
         "second_name": "Mazraoui",
         "status": "a",
         "team": 16,
-        "total_points": 24,
+        "total_points": 27,
         "web_name": "Mazraoui"
       },
       {
-        "chance_of_playing_next_round": 100,
+        "chance_of_playing_next_round": 75,
         "chance_of_playing_this_round": 100,
         "draft_rank": 459,
         "element_type": 2,
         "first_name": "Luke",
         "id": 423,
         "minutes": 965,
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "second_name": "Shaw",
-        "status": "a",
+        "status": "d",
         "team": 16,
         "total_points": 35,
         "web_name": "Shaw"
@@ -6409,12 +6409,12 @@
         "element_type": 3,
         "first_name": "Bruno",
         "id": 426,
-        "minutes": 1530,
+        "minutes": 1586,
         "news": "",
         "second_name": "Borges Fernandes",
         "status": "a",
         "team": 16,
-        "total_points": 100,
+        "total_points": 101,
         "web_name": "B.Fernandes"
       },
       {
@@ -6424,12 +6424,12 @@
         "element_type": 3,
         "first_name": "Bryan",
         "id": 427,
-        "minutes": 1389,
+        "minutes": 1445,
         "news": "",
         "second_name": "Mbeumo",
         "status": "a",
         "team": 16,
-        "total_points": 70,
+        "total_points": 79,
         "web_name": "Mbeumo"
       },
       {
@@ -6454,12 +6454,12 @@
         "element_type": 3,
         "first_name": "Marcus",
         "id": 429,
-        "minutes": 664,
+        "minutes": 720,
         "news": "",
         "second_name": "Rashford",
         "status": "a",
         "team": 16,
-        "total_points": 44,
+        "total_points": 45,
         "web_name": "Rashford"
       },
       {
@@ -6499,12 +6499,12 @@
         "element_type": 3,
         "first_name": "Kobbie",
         "id": 432,
-        "minutes": 1117,
+        "minutes": 1173,
         "news": "",
         "second_name": "Mainoo",
         "status": "a",
         "team": 16,
-        "total_points": 54,
+        "total_points": 55,
         "web_name": "Mainoo"
       },
       {
@@ -7579,7 +7579,7 @@
         "element_type": 2,
         "first_name": "Luka",
         "id": 504,
-        "minutes": 1560,
+        "minutes": 1616,
         "news": "",
         "second_name": "Vušković",
         "status": "a",
@@ -9499,12 +9499,12 @@
         "element_type": 3,
         "first_name": "José María",
         "id": 632,
-        "minutes": 1070,
+        "minutes": 1126,
         "news": "",
         "second_name": "Andrés Baixauli",
         "status": "a",
         "team": 5,
-        "total_points": 40,
+        "total_points": 45,
         "web_name": "Andrés"
       },
       {
@@ -13772,13 +13772,13 @@
         "web_name": "Morato"
       },
       {
-        "availability_status": "d",
+        "availability_status": "a",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 419,
         "first_name": "Lisandro",
-        "news": "Unspecified injury - 75% chance of playing",
+        "news": "",
         "official_draft_rank": 308,
         "position": "DEF",
         "position_id": 2,
@@ -15690,13 +15690,13 @@
         "web_name": "Cash"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 423,
         "first_name": "Luke",
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 459,
         "position": "DEF",
         "position_id": 2,
@@ -16012,13 +16012,13 @@
         "web_name": "Perri"
       },
       {
-        "availability_status": "a",
+        "availability_status": "d",
         "club_id": 16,
         "club_name": "Man Utd",
         "club_short_name": "MUN",
         "element_id": 421,
         "first_name": "Ayden",
-        "news": "",
+        "news": "Illness - 75% chance of playing",
         "official_draft_rank": 490,
         "position": "DEF",
         "position_id": 2,
@@ -18826,7 +18826,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2027-01-02T06:15:36.018694Z",
+    "generated_at": "2027-01-02T13:50:48.863220Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -30018,7 +30018,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T06:15:40.243363Z",
+  "generated_at": "2027-01-02T13:50:52.214325Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1333158,12 +1333158,12 @@
             "element_type": 3,
             "first_name": "Youri",
             "id": 43,
-            "minutes": 1221,
+            "minutes": 1277,
             "news": "",
             "second_name": "Tielemans",
             "status": "a",
             "team": 16,
-            "total_points": 59,
+            "total_points": 60,
             "web_name": "Tielemans"
           },
           {
@@ -1334148,12 +1334148,12 @@
             "element_type": 1,
             "first_name": "Bart",
             "id": 109,
-            "minutes": 1620,
+            "minutes": 1676,
             "news": "",
             "second_name": "Verbruggen",
             "status": "a",
             "team": 5,
-            "total_points": 99,
+            "total_points": 100,
             "web_name": "Verbruggen"
           },
           {
@@ -1334208,12 +1334208,12 @@
             "element_type": 2,
             "first_name": "Ferdi",
             "id": 113,
-            "minutes": 1081,
+            "minutes": 1137,
             "news": "",
             "second_name": "Kadıoğlu",
             "status": "a",
             "team": 5,
-            "total_points": 64,
+            "total_points": 66,
             "web_name": "F.Kadıoğlu"
           },
           {
@@ -1334223,7 +1334223,7 @@
             "element_type": 2,
             "first_name": "Olivier",
             "id": 114,
-            "minutes": 1125,
+            "minutes": 1181,
             "news": "",
             "second_name": "Boscagli",
             "status": "a",
@@ -1334238,12 +1334238,12 @@
             "element_type": 2,
             "first_name": "Maxim",
             "id": 115,
-            "minutes": 1461,
+            "minutes": 1517,
             "news": "",
             "second_name": "De Cuyper",
             "status": "a",
             "team": 5,
-            "total_points": 117,
+            "total_points": 123,
             "web_name": "De Cuyper"
           },
           {
@@ -1334358,12 +1334358,12 @@
             "element_type": 3,
             "first_name": "Jack",
             "id": 123,
-            "minutes": 571,
+            "minutes": 627,
             "news": "",
             "second_name": "Hinshelwood",
             "status": "a",
             "team": 5,
-            "total_points": 52,
+            "total_points": 59,
             "web_name": "Hinshelwood"
           },
           {
@@ -1334373,12 +1334373,12 @@
             "element_type": 3,
             "first_name": "Pascal",
             "id": 124,
-            "minutes": 1600,
+            "minutes": 1656,
             "news": "",
             "second_name": "Groß",
             "status": "a",
             "team": 5,
-            "total_points": 108,
+            "total_points": 109,
             "web_name": "Groß"
           },
           {
@@ -1334418,12 +1334418,12 @@
             "element_type": 3,
             "first_name": "Diego",
             "id": 127,
-            "minutes": 1490,
+            "minutes": 1546,
             "news": "",
             "second_name": "Gómez Amarilla",
             "status": "a",
             "team": 5,
-            "total_points": 94,
+            "total_points": 95,
             "web_name": "Gomez"
           },
           {
@@ -1334583,12 +1334583,12 @@
             "element_type": 4,
             "first_name": "Charalampos",
             "id": 138,
-            "minutes": 1145,
+            "minutes": 1201,
             "news": "",
             "second_name": "Kostoulas",
             "status": "a",
             "team": 5,
-            "total_points": 80,
+            "total_points": 81,
             "web_name": "Kostoulas"
           },
           {
@@ -1337433,12 +1337433,12 @@
             "element_type": 2,
             "first_name": "Pascal",
             "id": 328,
-            "minutes": 740,
+            "minutes": 796,
             "news": "",
             "second_name": "Struijk",
             "status": "a",
             "team": 5,
-            "total_points": 34,
+            "total_points": 32,
             "web_name": "Struijk"
           },
           {
@@ -1338693,7 +1338693,7 @@
             "element_type": 1,
             "first_name": "Senne",
             "id": 412,
-            "minutes": 1620,
+            "minutes": 1676,
             "news": "",
             "second_name": "Lammens",
             "status": "a",
@@ -1338738,12 +1338738,12 @@
             "element_type": 3,
             "first_name": "Patrick",
             "id": 415,
-            "minutes": 624,
+            "minutes": 680,
             "news": "",
             "second_name": "Dorgu",
             "status": "a",
             "team": 16,
-            "total_points": 35,
+            "total_points": 41,
             "web_name": "Dorgu"
           },
           {
@@ -1338768,7 +1338768,7 @@
             "element_type": 2,
             "first_name": "Diogo",
             "id": 417,
-            "minutes": 1198,
+            "minutes": 1254,
             "news": "",
             "second_name": "Dalot Teixeira",
             "status": "a",
@@ -1338783,7 +1338783,7 @@
             "element_type": 2,
             "first_name": "Harry",
             "id": 418,
-            "minutes": 1449,
+            "minutes": 1505,
             "news": "",
             "second_name": "Maguire",
             "status": "a",
@@ -1338792,16 +1338792,16 @@
             "web_name": "Maguire"
           },
           {
-            "chance_of_playing_next_round": 75,
+            "chance_of_playing_next_round": 100,
             "chance_of_playing_this_round": 75,
             "draft_rank": 308,
             "element_type": 2,
             "first_name": "Lisandro",
             "id": 419,
-            "minutes": 791,
-            "news": "Unspecified injury - 75% chance of playing",
+            "minutes": 847,
+            "news": "",
             "second_name": "Martínez",
-            "status": "d",
+            "status": "a",
             "team": 16,
             "total_points": 10,
             "web_name": "Martinez"
@@ -1338822,16 +1338822,16 @@
             "web_name": "Yoro"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 490,
             "element_type": 2,
             "first_name": "Ayden",
             "id": 421,
             "minutes": 352,
-            "news": "",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Heaven",
-            "status": "a",
+            "status": "d",
             "team": 16,
             "total_points": 6,
             "web_name": "Heaven"
@@ -1338843,25 +1338843,25 @@
             "element_type": 2,
             "first_name": "Noussair",
             "id": 422,
-            "minutes": 526,
+            "minutes": 582,
             "news": "",
             "second_name": "Mazraoui",
             "status": "a",
             "team": 16,
-            "total_points": 24,
+            "total_points": 27,
             "web_name": "Mazraoui"
           },
           {
-            "chance_of_playing_next_round": 100,
+            "chance_of_playing_next_round": 75,
             "chance_of_playing_this_round": 100,
             "draft_rank": 459,
             "element_type": 2,
             "first_name": "Luke",
             "id": 423,
             "minutes": 965,
-            "news": "",
+            "news": "Illness - 75% chance of playing",
             "second_name": "Shaw",
-            "status": "a",
+            "status": "d",
             "team": 16,
             "total_points": 35,
             "web_name": "Shaw"
@@ -1338903,12 +1338903,12 @@
             "element_type": 3,
             "first_name": "Bruno",
             "id": 426,
-            "minutes": 1530,
+            "minutes": 1586,
             "news": "",
             "second_name": "Borges Fernandes",
             "status": "a",
             "team": 16,
-            "total_points": 100,
+            "total_points": 101,
             "web_name": "B.Fernandes"
           },
           {
@@ -1338918,12 +1338918,12 @@
             "element_type": 3,
             "first_name": "Bryan",
             "id": 427,
-            "minutes": 1389,
+            "minutes": 1445,
             "news": "",
             "second_name": "Mbeumo",
             "status": "a",
             "team": 16,
-            "total_points": 70,
+            "total_points": 79,
             "web_name": "Mbeumo"
           },
           {
@@ -1338948,12 +1338948,12 @@
             "element_type": 3,
             "first_name": "Marcus",
             "id": 429,
-            "minutes": 664,
+            "minutes": 720,
             "news": "",
             "second_name": "Rashford",
             "status": "a",
             "team": 16,
-            "total_points": 44,
+            "total_points": 45,
             "web_name": "Rashford"
           },
           {
@@ -1338993,12 +1338993,12 @@
             "element_type": 3,
             "first_name": "Kobbie",
             "id": 432,
-            "minutes": 1117,
+            "minutes": 1173,
             "news": "",
             "second_name": "Mainoo",
             "status": "a",
             "team": 16,
-            "total_points": 54,
+            "total_points": 55,
             "web_name": "Mainoo"
           },
           {
@@ -1340073,7 +1340073,7 @@
             "element_type": 2,
             "first_name": "Luka",
             "id": 504,
-            "minutes": 1560,
+            "minutes": 1616,
             "news": "",
             "second_name": "Vušković",
             "status": "a",
@@ -1341993,12 +1341993,12 @@
             "element_type": 3,
             "first_name": "José María",
             "id": 632,
-            "minutes": 1070,
+            "minutes": 1126,
             "news": "",
             "second_name": "Andrés Baixauli",
             "status": "a",
             "team": 5,
-            "total_points": 40,
+            "total_points": 45,
             "web_name": "Andrés"
           },
           {
@@ -1396582,7 +1396582,7 @@
           "data_checked": true,
           "gameweek": 18,
           "gameweek_finished": true,
-          "generated_at": "2027-01-02T06:15:40.243363Z",
+          "generated_at": "2027-01-02T13:50:52.214325Z",
           "league_id": 8905,
           "recap_fingerprint": "2a52584c28a6a8e2a6844b6dcf9afd1194229a2662025c9b5765a82c2d765a0a",
           "recap_ready": true,
@@ -1399786,17 +1399786,303 @@
                 "finished_provisional": false,
                 "id": 184,
                 "kickoff_time": "2027-01-02T12:30:00Z",
-                "minutes": 0,
+                "minutes": 61,
                 "provisional_start_time": false,
                 "pulse_id": 0,
-                "started": false,
-                "stats": [],
+                "started": true,
+                "stats": [
+                  {
+                    "a": [
+                      {
+                        "element": 427,
+                        "value": 1
+                      }
+                    ],
+                    "h": [
+                      {
+                        "element": 115,
+                        "value": 1
+                      },
+                      {
+                        "element": 123,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "goals_scored"
+                  },
+                  {
+                    "a": [
+                      {
+                        "element": 415,
+                        "value": 1
+                      },
+                      {
+                        "element": 422,
+                        "value": 1
+                      }
+                    ],
+                    "h": [
+                      {
+                        "element": 113,
+                        "value": 1
+                      },
+                      {
+                        "element": 639,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "assists"
+                  },
+                  {
+                    "a": [],
+                    "h": [
+                      {
+                        "element": 328,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "own_goals"
+                  },
+                  {
+                    "a": [],
+                    "h": [],
+                    "identifier": "penalties_saved"
+                  },
+                  {
+                    "a": [],
+                    "h": [],
+                    "identifier": "penalties_missed"
+                  },
+                  {
+                    "a": [],
+                    "h": [
+                      {
+                        "element": 113,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "yellow_cards"
+                  },
+                  {
+                    "a": [],
+                    "h": [],
+                    "identifier": "red_cards"
+                  },
+                  {
+                    "a": [
+                      {
+                        "element": 412,
+                        "value": 2
+                      }
+                    ],
+                    "h": [
+                      {
+                        "element": 109,
+                        "value": 3
+                      }
+                    ],
+                    "identifier": "saves"
+                  },
+                  {
+                    "a": [
+                      {
+                        "element": 415,
+                        "value": 3
+                      },
+                      {
+                        "element": 427,
+                        "value": 3
+                      }
+                    ],
+                    "h": [
+                      {
+                        "element": 123,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "bonus"
+                  },
+                  {
+                    "a": [
+                      {
+                        "element": 415,
+                        "value": 30
+                      },
+                      {
+                        "element": 427,
+                        "value": 30
+                      },
+                      {
+                        "element": 432,
+                        "value": 15
+                      },
+                      {
+                        "element": 422,
+                        "value": 14
+                      },
+                      {
+                        "element": 43,
+                        "value": 11
+                      },
+                      {
+                        "element": 412,
+                        "value": 9
+                      },
+                      {
+                        "element": 426,
+                        "value": 9
+                      },
+                      {
+                        "element": 429,
+                        "value": 9
+                      },
+                      {
+                        "element": 418,
+                        "value": 3
+                      },
+                      {
+                        "element": 419,
+                        "value": 3
+                      }
+                    ],
+                    "h": [
+                      {
+                        "element": 123,
+                        "value": 22
+                      },
+                      {
+                        "element": 639,
+                        "value": 21
+                      },
+                      {
+                        "element": 115,
+                        "value": 18
+                      },
+                      {
+                        "element": 124,
+                        "value": 13
+                      },
+                      {
+                        "element": 127,
+                        "value": 12
+                      },
+                      {
+                        "element": 109,
+                        "value": 9
+                      },
+                      {
+                        "element": 113,
+                        "value": 9
+                      },
+                      {
+                        "element": 138,
+                        "value": 5
+                      },
+                      {
+                        "element": 504,
+                        "value": 5
+                      },
+                      {
+                        "element": 114,
+                        "value": 2
+                      },
+                      {
+                        "element": 328,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "bps"
+                  },
+                  {
+                    "a": [
+                      {
+                        "element": 432,
+                        "value": 10
+                      },
+                      {
+                        "element": 43,
+                        "value": 8
+                      },
+                      {
+                        "element": 419,
+                        "value": 8
+                      },
+                      {
+                        "element": 415,
+                        "value": 7
+                      },
+                      {
+                        "element": 417,
+                        "value": 6
+                      },
+                      {
+                        "element": 422,
+                        "value": 5
+                      },
+                      {
+                        "element": 426,
+                        "value": 3
+                      },
+                      {
+                        "element": 429,
+                        "value": 3
+                      },
+                      {
+                        "element": 418,
+                        "value": 1
+                      }
+                    ],
+                    "h": [
+                      {
+                        "element": 127,
+                        "value": 12
+                      },
+                      {
+                        "element": 328,
+                        "value": 5
+                      },
+                      {
+                        "element": 113,
+                        "value": 4
+                      },
+                      {
+                        "element": 123,
+                        "value": 4
+                      },
+                      {
+                        "element": 504,
+                        "value": 4
+                      },
+                      {
+                        "element": 639,
+                        "value": 3
+                      },
+                      {
+                        "element": 114,
+                        "value": 2
+                      },
+                      {
+                        "element": 124,
+                        "value": 2
+                      },
+                      {
+                        "element": 138,
+                        "value": 2
+                      },
+                      {
+                        "element": 115,
+                        "value": 1
+                      }
+                    ],
+                    "identifier": "defensive_contribution"
+                  }
+                ],
                 "team_a": 16,
                 "team_a_difficulty": 4,
-                "team_a_score": null,
+                "team_a_score": 2,
                 "team_h": 5,
                 "team_h_difficulty": 2,
-                "team_h_score": null
+                "team_h_score": 2
               },
               {
                 "code": 2645376,
@@ -1404534,7 +1404820,7 @@
             "waiver_pick": 4
           }
         ],
-        "generated_at": "2027-01-02T06:15:40.243363Z",
+        "generated_at": "2027-01-02T13:50:52.214325Z",
         "latest_complete_gameweek": 18,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1406770,7 +1407056,7 @@
           "source_available": true,
           "typed_records": 181
         },
-        "generated_at": "2027-01-02T06:15:36.017398Z",
+        "generated_at": "2027-01-02T13:50:48.861826Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1413785,13 +1414071,13 @@
               "web_name": "Robertson"
             },
             "element_out": {
-              "availability_status": "a",
+              "availability_status": "d",
               "club_id": 16,
               "club_name": "Man Utd",
               "club_short_name": "MUN",
               "element_id": 423,
               "first_name": "Luke",
-              "news": "",
+              "news": "Illness - 75% chance of playing",
               "official_draft_rank": 459,
               "position": "DEF",
               "position_id": 2,
@@ -1416381,7 +1416667,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 18,
-        "generated_at": "2027-01-02T06:15:40.243324Z",
+        "generated_at": "2027-01-02T13:50:52.214272Z",
         "players": [
           {
             "availability_status": "a",
@@ -1484600,11 +1484886,11 @@
       "name": "Gameweek 19"
     },
     "gameweek": 19,
-    "generated_at": "2027-01-02T06:15:38.965834Z",
+    "generated_at": "2027-01-02T13:50:50.881770Z",
     "h2h_matches": [
       {
-        "current_leader_entry_id": 138487,
-        "current_margin": 4,
+        "current_leader_entry_id": 321694,
+        "current_margin": 9,
         "entry_1_id": 138487,
         "entry_1_name": "AGF 2. hold",
         "entry_1_remaining_players": 14,
@@ -1484614,7 +1484900,7 @@
         "entry_2_name": "La Liga es la mejor",
         "entry_2_remaining_players": 15,
         "entry_2_remaining_starters": 11,
-        "entry_2_score": 0,
+        "entry_2_score": 13,
         "gameweek": 19,
         "is_real_opponent": true,
         "key_match": true,
@@ -1484623,17 +1484909,17 @@
       },
       {
         "current_leader_entry_id": 252790,
-        "current_margin": 1,
+        "current_margin": 5,
         "entry_1_id": 138520,
         "entry_1_name": "Grove Løjer",
         "entry_1_remaining_players": 13,
         "entry_1_remaining_starters": 11,
-        "entry_1_score": 3,
+        "entry_1_score": 5,
         "entry_2_id": 252790,
         "entry_2_name": "Senile Supersubs",
         "entry_2_remaining_players": 13,
         "entry_2_remaining_starters": 9,
-        "entry_2_score": 4,
+        "entry_2_score": 10,
         "gameweek": 19,
         "is_real_opponent": true,
         "key_match": true,
@@ -1484642,7 +1484928,7 @@
       },
       {
         "current_leader_entry_id": 138748,
-        "current_margin": 12,
+        "current_margin": 26,
         "entry_1_id": 138641,
         "entry_1_name": "Hyggemix",
         "entry_1_remaining_players": 15,
@@ -1484652,7 +1484938,7 @@
         "entry_2_name": "Jyllands Rubin",
         "entry_2_remaining_players": 13,
         "entry_2_remaining_starters": 10,
-        "entry_2_score": 12,
+        "entry_2_score": 26,
         "gameweek": 19,
         "is_real_opponent": true,
         "key_match": true,
@@ -1484663,17 +1484949,17 @@
     "key_matchups": [
       {
         "current_leader_entry_id": 252790,
-        "current_margin": 1,
+        "current_margin": 5,
         "entry_1_id": 138520,
         "entry_1_name": "Grove Løjer",
         "entry_1_remaining_players": 13,
         "entry_1_remaining_starters": 11,
-        "entry_1_score": 3,
+        "entry_1_score": 5,
         "entry_2_id": 252790,
         "entry_2_name": "Senile Supersubs",
         "entry_2_remaining_players": 13,
         "entry_2_remaining_starters": 9,
-        "entry_2_score": 4,
+        "entry_2_score": 10,
         "gameweek": 19,
         "is_real_opponent": true,
         "key_match": true,
@@ -1484681,8 +1484967,8 @@
         "status": "live"
       },
       {
-        "current_leader_entry_id": 138487,
-        "current_margin": 4,
+        "current_leader_entry_id": 321694,
+        "current_margin": 9,
         "entry_1_id": 138487,
         "entry_1_name": "AGF 2. hold",
         "entry_1_remaining_players": 14,
@@ -1484692,7 +1484978,7 @@
         "entry_2_name": "La Liga es la mejor",
         "entry_2_remaining_players": 15,
         "entry_2_remaining_starters": 11,
-        "entry_2_score": 0,
+        "entry_2_score": 13,
         "gameweek": 19,
         "is_real_opponent": true,
         "key_match": true,
@@ -1484701,7 +1484987,7 @@
       },
       {
         "current_leader_entry_id": 138748,
-        "current_margin": 12,
+        "current_margin": 26,
         "entry_1_id": 138641,
         "entry_1_name": "Hyggemix",
         "entry_1_remaining_players": 15,
@@ -1484711,7 +1484997,7 @@
         "entry_2_name": "Jyllands Rubin",
         "entry_2_remaining_players": 13,
         "entry_2_remaining_starters": 10,
-        "entry_2_score": 12,
+        "entry_2_score": 26,
         "gameweek": 19,
         "is_real_opponent": true,
         "key_match": true,
@@ -1484720,16 +1485006,16 @@
       }
     ],
     "league_average_match": {
-      "current_margin": 0.16666666666666652,
-      "current_result": "win",
+      "current_margin": 3.666666666666666,
+      "current_result": "loss",
       "entry_id": 42948,
       "entry_name": "AGFs Førstehold",
       "entry_remaining_players": 13,
-      "entry_score": 4,
+      "entry_score": 6,
       "gameweek": 19,
       "is_real_opponent": false,
       "match_id": null,
-      "opponent_average": 3.8333333333333335,
+      "opponent_average": 9.666666666666666,
       "opponent_average_source_entry_ids": [
         138487,
         138520,
@@ -1484746,7 +1485032,7 @@
         "entry_id": 42888,
         "entry_name": "AGFs Førstehold",
         "league_entry_id": 42948,
-        "live_score": 4,
+        "live_score": 6,
         "remaining_player_count": 13,
         "remaining_players": [
           {
@@ -1484843,7 +1485129,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 429,
             "fixtures": [
               {
@@ -1484853,7 +1485139,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 7,
@@ -1484861,7 +1485147,7 @@
             "official_draft_rank": 31,
             "player_name": "Rashford",
             "position": "MID",
-            "season_total_points": 44,
+            "season_total_points": 45,
             "starter": true
           },
           {
@@ -1485145,7 +1485431,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 429,
             "fixtures": [
               {
@@ -1485155,7 +1485441,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 7,
@@ -1485163,7 +1485449,7 @@
             "official_draft_rank": 31,
             "player_name": "Rashford",
             "position": "MID",
-            "season_total_points": 44,
+            "season_total_points": 45,
             "starter": true
           },
           {
@@ -1485418,7 +1485704,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 8,
@@ -1485743,7 +1486029,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 8,
@@ -1485830,7 +1486116,7 @@
         "entry_id": 137912,
         "entry_name": "Grove Løjer",
         "league_entry_id": 138520,
-        "live_score": 3,
+        "live_score": 5,
         "remaining_player_count": 13,
         "remaining_players": [
           {
@@ -1486019,7 +1486305,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 426,
             "fixtures": [
               {
@@ -1486029,7 +1486315,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 9,
@@ -1486037,7 +1486323,7 @@
             "official_draft_rank": 2,
             "player_name": "B.Fernandes",
             "position": "MID",
-            "season_total_points": 100,
+            "season_total_points": 101,
             "starter": true
           },
           {
@@ -1486321,7 +1486607,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 426,
             "fixtures": [
               {
@@ -1486331,7 +1486617,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 9,
@@ -1486339,7 +1486625,7 @@
             "official_draft_rank": 2,
             "player_name": "B.Fernandes",
             "position": "MID",
-            "season_total_points": 100,
+            "season_total_points": 101,
             "starter": true
           },
           {
@@ -1487006,7 +1487292,7 @@
         "entry_id": 138139,
         "entry_name": "Jyllands Rubin",
         "league_entry_id": 138748,
-        "live_score": 12,
+        "live_score": 26,
         "remaining_player_count": 13,
         "remaining_players": [
           {
@@ -1487103,7 +1487389,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 4,
             "element_id": 127,
             "fixtures": [
               {
@@ -1487113,7 +1487399,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 5,
@@ -1487121,7 +1487407,7 @@
             "official_draft_rank": 268,
             "player_name": "Gomez",
             "position": "MID",
-            "season_total_points": 94,
+            "season_total_points": 95,
             "starter": true
           },
           {
@@ -1487172,7 +1487458,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 10,
             "element_id": 427,
             "fixtures": [
               {
@@ -1487182,7 +1487468,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 8,
@@ -1487190,7 +1487476,7 @@
             "official_draft_rank": 12,
             "player_name": "Mbeumo",
             "position": "MID",
-            "season_total_points": 70,
+            "season_total_points": 79,
             "starter": true
           },
           {
@@ -1487405,7 +1487691,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 4,
             "element_id": 127,
             "fixtures": [
               {
@@ -1487415,7 +1487701,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 5,
@@ -1487423,7 +1487709,7 @@
             "official_draft_rank": 268,
             "player_name": "Gomez",
             "position": "MID",
-            "season_total_points": 94,
+            "season_total_points": 95,
             "starter": true
           },
           {
@@ -1487474,7 +1487760,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 10,
             "element_id": 427,
             "fixtures": [
               {
@@ -1487484,7 +1487770,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 8,
@@ -1487492,7 +1487778,7 @@
             "official_draft_rank": 12,
             "player_name": "Mbeumo",
             "position": "MID",
-            "season_total_points": 70,
+            "season_total_points": 79,
             "starter": true
           },
           {
@@ -1487548,12 +1487834,12 @@
         "entry_id": 250589,
         "entry_name": "Senile Supersubs",
         "league_entry_id": 252790,
-        "live_score": 4,
+        "live_score": 10,
         "remaining_player_count": 13,
         "remaining_players": [
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 3,
             "element_id": 113,
             "fixtures": [
               {
@@ -1487563,7 +1487849,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 2,
@@ -1487571,12 +1487857,12 @@
             "official_draft_rank": 456,
             "player_name": "F.Kadıoğlu",
             "position": "DEF",
-            "season_total_points": 64,
+            "season_total_points": 66,
             "starter": true
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 1,
             "element_id": 504,
             "fixtures": [
               {
@@ -1487586,7 +1487872,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 3,
@@ -1487599,7 +1487885,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 1,
             "element_id": 114,
             "fixtures": [
               {
@@ -1487609,7 +1487895,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 4,
@@ -1487760,7 +1488046,7 @@
           },
           {
             "club_name": "Man Utd",
-            "current_gw_points": 0,
+            "current_gw_points": 1,
             "element_id": 412,
             "fixtures": [
               {
@@ -1487770,7 +1488056,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 12,
@@ -1487855,7 +1488141,7 @@
         "remaining_starting_players": [
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 3,
             "element_id": 113,
             "fixtures": [
               {
@@ -1487865,7 +1488151,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 2,
@@ -1487873,12 +1488159,12 @@
             "official_draft_rank": 456,
             "player_name": "F.Kadıoğlu",
             "position": "DEF",
-            "season_total_points": 64,
+            "season_total_points": 66,
             "starter": true
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 1,
             "element_id": 504,
             "fixtures": [
               {
@@ -1487888,7 +1488174,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 3,
@@ -1487901,7 +1488187,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 1,
             "element_id": 114,
             "fixtures": [
               {
@@ -1487911,7 +1488197,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 4,
@@ -1488067,12 +1488353,12 @@
         "entry_id": 318564,
         "entry_name": "La Liga es la mejor",
         "league_entry_id": 321694,
-        "live_score": 0,
+        "live_score": 13,
         "remaining_player_count": 15,
         "remaining_players": [
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 109,
             "fixtures": [
               {
@@ -1488082,7 +1488368,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 1,
@@ -1488090,7 +1488376,7 @@
             "official_draft_rank": 439,
             "player_name": "Verbruggen",
             "position": "GKP",
-            "season_total_points": 99,
+            "season_total_points": 100,
             "starter": true
           },
           {
@@ -1488141,7 +1488427,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 7,
             "element_id": 115,
             "fixtures": [
               {
@@ -1488151,7 +1488437,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 4,
@@ -1488159,7 +1488445,7 @@
             "official_draft_rank": 471,
             "player_name": "De Cuyper",
             "position": "DEF",
-            "season_total_points": 117,
+            "season_total_points": 123,
             "starter": true
           },
           {
@@ -1488220,7 +1488506,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 7,
@@ -1488256,7 +1488542,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 124,
             "fixtures": [
               {
@@ -1488266,7 +1488552,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 9,
@@ -1488274,7 +1488560,7 @@
             "official_draft_rank": 165,
             "player_name": "Groß",
             "position": "MID",
-            "season_total_points": 108,
+            "season_total_points": 109,
             "starter": true
           },
           {
@@ -1488302,7 +1488588,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 138,
             "fixtures": [
               {
@@ -1488312,7 +1488598,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 11,
@@ -1488320,7 +1488606,7 @@
             "official_draft_rank": 194,
             "player_name": "Kostoulas",
             "position": "FWD",
-            "season_total_points": 80,
+            "season_total_points": 81,
             "starter": true
           },
           {
@@ -1488404,7 +1488690,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 15,
@@ -1488420,7 +1488706,7 @@
         "remaining_starting_players": [
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 109,
             "fixtures": [
               {
@@ -1488430,7 +1488716,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 1,
@@ -1488438,7 +1488724,7 @@
             "official_draft_rank": 439,
             "player_name": "Verbruggen",
             "position": "GKP",
-            "season_total_points": 99,
+            "season_total_points": 100,
             "starter": true
           },
           {
@@ -1488489,7 +1488775,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 7,
             "element_id": 115,
             "fixtures": [
               {
@@ -1488499,7 +1488785,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 4,
@@ -1488507,7 +1488793,7 @@
             "official_draft_rank": 471,
             "player_name": "De Cuyper",
             "position": "DEF",
-            "season_total_points": 117,
+            "season_total_points": 123,
             "starter": true
           },
           {
@@ -1488568,7 +1488854,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 5,
                 "opponent_club_name": "Brighton",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 7,
@@ -1488604,7 +1488890,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 124,
             "fixtures": [
               {
@@ -1488614,7 +1488900,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 9,
@@ -1488622,7 +1488908,7 @@
             "official_draft_rank": 165,
             "player_name": "Groß",
             "position": "MID",
-            "season_total_points": 108,
+            "season_total_points": 109,
             "starter": true
           },
           {
@@ -1488650,7 +1488936,7 @@
           },
           {
             "club_name": "Brighton",
-            "current_gw_points": 0,
+            "current_gw_points": 2,
             "element_id": 138,
             "fixtures": [
               {
@@ -1488660,7 +1488946,7 @@
                 "kickoff_time": "2027-01-02T12:30:00Z",
                 "opponent_club_id": 16,
                 "opponent_club_name": "Man Utd",
-                "started": false
+                "started": true
               }
             ],
             "lineup_position": 11,
@@ -1488668,7 +1488954,7 @@
             "official_draft_rank": 194,
             "player_name": "Kostoulas",
             "position": "FWD",
-            "season_total_points": 80,
+            "season_total_points": 81,
             "starter": true
           }
         ],
@@ -1488688,7 +1488974,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1798870534
+      "time": 1798897846
     },
     "choices": {
       "choices": [],
@@ -1503355,17 +1503641,303 @@
         "finished_provisional": false,
         "id": 184,
         "kickoff_time": "2027-01-02T12:30:00Z",
-        "minutes": 0,
+        "minutes": 61,
         "provisional_start_time": false,
         "pulse_id": 0,
-        "started": false,
-        "stats": [],
+        "started": true,
+        "stats": [
+          {
+            "a": [
+              {
+                "element": 427,
+                "value": 1
+              }
+            ],
+            "h": [
+              {
+                "element": 115,
+                "value": 1
+              },
+              {
+                "element": 123,
+                "value": 1
+              }
+            ],
+            "identifier": "goals_scored"
+          },
+          {
+            "a": [
+              {
+                "element": 415,
+                "value": 1
+              },
+              {
+                "element": 422,
+                "value": 1
+              }
+            ],
+            "h": [
+              {
+                "element": 113,
+                "value": 1
+              },
+              {
+                "element": 639,
+                "value": 1
+              }
+            ],
+            "identifier": "assists"
+          },
+          {
+            "a": [],
+            "h": [
+              {
+                "element": 328,
+                "value": 1
+              }
+            ],
+            "identifier": "own_goals"
+          },
+          {
+            "a": [],
+            "h": [],
+            "identifier": "penalties_saved"
+          },
+          {
+            "a": [],
+            "h": [],
+            "identifier": "penalties_missed"
+          },
+          {
+            "a": [],
+            "h": [
+              {
+                "element": 113,
+                "value": 1
+              }
+            ],
+            "identifier": "yellow_cards"
+          },
+          {
+            "a": [],
+            "h": [],
+            "identifier": "red_cards"
+          },
+          {
+            "a": [
+              {
+                "element": 412,
+                "value": 2
+              }
+            ],
+            "h": [
+              {
+                "element": 109,
+                "value": 3
+              }
+            ],
+            "identifier": "saves"
+          },
+          {
+            "a": [
+              {
+                "element": 415,
+                "value": 3
+              },
+              {
+                "element": 427,
+                "value": 3
+              }
+            ],
+            "h": [
+              {
+                "element": 123,
+                "value": 1
+              }
+            ],
+            "identifier": "bonus"
+          },
+          {
+            "a": [
+              {
+                "element": 415,
+                "value": 30
+              },
+              {
+                "element": 427,
+                "value": 30
+              },
+              {
+                "element": 432,
+                "value": 15
+              },
+              {
+                "element": 422,
+                "value": 14
+              },
+              {
+                "element": 43,
+                "value": 11
+              },
+              {
+                "element": 412,
+                "value": 9
+              },
+              {
+                "element": 426,
+                "value": 9
+              },
+              {
+                "element": 429,
+                "value": 9
+              },
+              {
+                "element": 418,
+                "value": 3
+              },
+              {
+                "element": 419,
+                "value": 3
+              }
+            ],
+            "h": [
+              {
+                "element": 123,
+                "value": 22
+              },
+              {
+                "element": 639,
+                "value": 21
+              },
+              {
+                "element": 115,
+                "value": 18
+              },
+              {
+                "element": 124,
+                "value": 13
+              },
+              {
+                "element": 127,
+                "value": 12
+              },
+              {
+                "element": 109,
+                "value": 9
+              },
+              {
+                "element": 113,
+                "value": 9
+              },
+              {
+                "element": 138,
+                "value": 5
+              },
+              {
+                "element": 504,
+                "value": 5
+              },
+              {
+                "element": 114,
+                "value": 2
+              },
+              {
+                "element": 328,
+                "value": 1
+              }
+            ],
+            "identifier": "bps"
+          },
+          {
+            "a": [
+              {
+                "element": 432,
+                "value": 10
+              },
+              {
+                "element": 43,
+                "value": 8
+              },
+              {
+                "element": 419,
+                "value": 8
+              },
+              {
+                "element": 415,
+                "value": 7
+              },
+              {
+                "element": 417,
+                "value": 6
+              },
+              {
+                "element": 422,
+                "value": 5
+              },
+              {
+                "element": 426,
+                "value": 3
+              },
+              {
+                "element": 429,
+                "value": 3
+              },
+              {
+                "element": 418,
+                "value": 1
+              }
+            ],
+            "h": [
+              {
+                "element": 127,
+                "value": 12
+              },
+              {
+                "element": 328,
+                "value": 5
+              },
+              {
+                "element": 113,
+                "value": 4
+              },
+              {
+                "element": 123,
+                "value": 4
+              },
+              {
+                "element": 504,
+                "value": 4
+              },
+              {
+                "element": 639,
+                "value": 3
+              },
+              {
+                "element": 114,
+                "value": 2
+              },
+              {
+                "element": 124,
+                "value": 2
+              },
+              {
+                "element": 138,
+                "value": 2
+              },
+              {
+                "element": 115,
+                "value": 1
+              }
+            ],
+            "identifier": "defensive_contribution"
+          }
+        ],
         "team_a": 16,
         "team_a_difficulty": 4,
-        "team_a_score": null,
+        "team_a_score": 2,
         "team_h": 5,
         "team_h_difficulty": 2,
-        "team_h_score": null
+        "team_h_score": 2
       },
       {
         "code": 2645376,
@@ -1503714,7 +1504286,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2027-01-02T06:15:36.018722Z",
+    "generated_at": "2027-01-02T13:50:48.863249Z",
     "pending_waiver_count": 63,
     "schema_version": 1,
     "source_available": true,
@@ -1507532,17 +1508104,303 @@
             "finished_provisional": false,
             "id": 184,
             "kickoff_time": "2027-01-02T12:30:00Z",
-            "minutes": 0,
+            "minutes": 61,
             "provisional_start_time": false,
             "pulse_id": 0,
-            "started": false,
-            "stats": [],
+            "started": true,
+            "stats": [
+              {
+                "a": [
+                  {
+                    "element": 427,
+                    "value": 1
+                  }
+                ],
+                "h": [
+                  {
+                    "element": 115,
+                    "value": 1
+                  },
+                  {
+                    "element": 123,
+                    "value": 1
+                  }
+                ],
+                "identifier": "goals_scored"
+              },
+              {
+                "a": [
+                  {
+                    "element": 415,
+                    "value": 1
+                  },
+                  {
+                    "element": 422,
+                    "value": 1
+                  }
+                ],
+                "h": [
+                  {
+                    "element": 113,
+                    "value": 1
+                  },
+                  {
+                    "element": 639,
+                    "value": 1
+                  }
+                ],
+                "identifier": "assists"
+              },
+              {
+                "a": [],
+                "h": [
+                  {
+                    "element": 328,
+                    "value": 1
+                  }
+                ],
+                "identifier": "own_goals"
+              },
+              {
+                "a": [],
+                "h": [],
+                "identifier": "penalties_saved"
+              },
+              {
+                "a": [],
+                "h": [],
+                "identifier": "penalties_missed"
+              },
+              {
+                "a": [],
+                "h": [
+                  {
+                    "element": 113,
+                    "value": 1
+                  }
+                ],
+                "identifier": "yellow_cards"
+              },
+              {
+                "a": [],
+                "h": [],
+                "identifier": "red_cards"
+              },
+              {
+                "a": [
+                  {
+                    "element": 412,
+                    "value": 2
+                  }
+                ],
+                "h": [
+                  {
+                    "element": 109,
+                    "value": 3
+                  }
+                ],
+                "identifier": "saves"
+              },
+              {
+                "a": [
+                  {
+                    "element": 415,
+                    "value": 3
+                  },
+                  {
+                    "element": 427,
+                    "value": 3
+                  }
+                ],
+                "h": [
+                  {
+                    "element": 123,
+                    "value": 1
+                  }
+                ],
+                "identifier": "bonus"
+              },
+              {
+                "a": [
+                  {
+                    "element": 415,
+                    "value": 30
+                  },
+                  {
+                    "element": 427,
+                    "value": 30
+                  },
+                  {
+                    "element": 432,
+                    "value": 15
+                  },
+                  {
+                    "element": 422,
+                    "value": 14
+                  },
+                  {
+                    "element": 43,
+                    "value": 11
+                  },
+                  {
+                    "element": 412,
+                    "value": 9
+                  },
+                  {
+                    "element": 426,
+                    "value": 9
+                  },
+                  {
+                    "element": 429,
+                    "value": 9
+                  },
+                  {
+                    "element": 418,
+                    "value": 3
+                  },
+                  {
+                    "element": 419,
+                    "value": 3
+                  }
+                ],
+                "h": [
+                  {
+                    "element": 123,
+                    "value": 22
+                  },
+                  {
+                    "element": 639,
+                    "value": 21
+                  },
+                  {
+                    "element": 115,
+                    "value": 18
+                  },
+                  {
+                    "element": 124,
+                    "value": 13
+                  },
+                  {
+                    "element": 127,
+                    "value": 12
+                  },
+                  {
+                    "element": 109,
+                    "value": 9
+                  },
+                  {
+                    "element": 113,
+                    "value": 9
+                  },
+                  {
+                    "element": 138,
+                    "value": 5
+                  },
+                  {
+                    "element": 504,
+                    "value": 5
+                  },
+                  {
+                    "element": 114,
+                    "value": 2
+                  },
+                  {
+                    "element": 328,
+                    "value": 1
+                  }
+                ],
+                "identifier": "bps"
+              },
+              {
+                "a": [
+                  {
+                    "element": 432,
+                    "value": 10
+                  },
+                  {
+                    "element": 43,
+                    "value": 8
+                  },
+                  {
+                    "element": 419,
+                    "value": 8
+                  },
+                  {
+                    "element": 415,
+                    "value": 7
+                  },
+                  {
+                    "element": 417,
+                    "value": 6
+                  },
+                  {
+                    "element": 422,
+                    "value": 5
+                  },
+                  {
+                    "element": 426,
+                    "value": 3
+                  },
+                  {
+                    "element": 429,
+                    "value": 3
+                  },
+                  {
+                    "element": 418,
+                    "value": 1
+                  }
+                ],
+                "h": [
+                  {
+                    "element": 127,
+                    "value": 12
+                  },
+                  {
+                    "element": 328,
+                    "value": 5
+                  },
+                  {
+                    "element": 113,
+                    "value": 4
+                  },
+                  {
+                    "element": 123,
+                    "value": 4
+                  },
+                  {
+                    "element": 504,
+                    "value": 4
+                  },
+                  {
+                    "element": 639,
+                    "value": 3
+                  },
+                  {
+                    "element": 114,
+                    "value": 2
+                  },
+                  {
+                    "element": 124,
+                    "value": 2
+                  },
+                  {
+                    "element": 138,
+                    "value": 2
+                  },
+                  {
+                    "element": 115,
+                    "value": 1
+                  }
+                ],
+                "identifier": "defensive_contribution"
+              }
+            ],
             "team_a": 16,
             "team_a_difficulty": 4,
-            "team_a_score": null,
+            "team_a_score": 2,
             "team_h": 5,
             "team_h_difficulty": 2,
-            "team_h_score": null
+            "team_h_score": 2
           },
           {
             "code": 2645376,
@@ -1512281,7 +1513139,7 @@
         "waiver_pick": 4
       }
     ],
-    "generated_at": "2027-01-02T06:15:40.243363Z",
+    "generated_at": "2027-01-02T13:50:52.214325Z",
     "latest_complete_gameweek": 18,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1512322,7 +1513180,7 @@
       "source_available": true,
       "typed_records": 181
     },
-    "generated_at": "2027-01-02T06:15:36.017398Z",
+    "generated_at": "2027-01-02T13:50:48.861826Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1519337,13 +1520195,13 @@
           "web_name": "Robertson"
         },
         "element_out": {
-          "availability_status": "a",
+          "availability_status": "d",
           "club_id": 16,
           "club_name": "Man Utd",
           "club_short_name": "MUN",
           "element_id": 423,
           "first_name": "Luke",
-          "news": "",
+          "news": "Illness - 75% chance of playing",
           "official_draft_rank": 459,
           "position": "DEF",
           "position_id": 2,
@@ -1521933,7 +1522791,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 18,
-    "generated_at": "2027-01-02T06:15:40.243324Z",
+    "generated_at": "2027-01-02T13:50:52.214272Z",
     "players": [
       {
         "availability_status": "a",
