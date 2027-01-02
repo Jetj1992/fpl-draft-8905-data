@@ -193,16 +193,16 @@
         "web_name": "Mosquera"
       },
       {
-        "chance_of_playing_next_round": 0,
+        "chance_of_playing_next_round": 50,
         "chance_of_playing_this_round": 0,
         "draft_rank": 3,
         "element_type": 3,
         "first_name": "Bukayo",
         "id": 12,
         "minutes": 596,
-        "news": "Thigh injury - Expected back 2 Jan",
+        "news": "Thigh injury - 50% chance of playing",
         "second_name": "Saka",
-        "status": "i",
+        "status": "d",
         "team": 1,
         "total_points": 37,
         "web_name": "Saka"
@@ -2068,16 +2068,16 @@
         "web_name": "Welbeck"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 50,
         "draft_rank": 207,
         "element_type": 4,
         "first_name": "Stefanos",
         "id": 137,
         "minutes": 0,
-        "news": "Lack of match fitness - 50% chance of playing",
+        "news": "Lack of match fitness - Expected back 5 Jan",
         "second_name": "Tzimas",
-        "status": "d",
+        "status": "i",
         "team": 5,
         "total_points": 0,
         "web_name": "Tzimas"
@@ -3669,7 +3669,7 @@
         "second_name": "Alcaraz Durán",
         "status": "a",
         "team": 9,
-        "total_points": 18,
+        "total_points": 19,
         "web_name": "Alcaraz"
       },
       {
@@ -8158,16 +8158,16 @@
         "web_name": "E.Le Fée"
       },
       {
-        "chance_of_playing_next_round": 50,
+        "chance_of_playing_next_round": 0,
         "chance_of_playing_this_round": 50,
         "draft_rank": 173,
         "element_type": 3,
         "first_name": "Habib",
         "id": 543,
         "minutes": 240,
-        "news": "Unspecified injury - 50% chance of playing",
+        "news": "Unspecified injury - Unknown return date",
         "second_name": "Diarra",
-        "status": "d",
+        "status": "i",
         "team": 20,
         "total_points": 13,
         "web_name": "Diarra"
@@ -12148,13 +12148,13 @@
         "web_name": "Khusanov"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 20,
         "club_name": "Sunderland",
         "club_short_name": "SUN",
         "element_id": 543,
         "first_name": "Habib",
-        "news": "Unspecified injury - 50% chance of playing",
+        "news": "Unspecified injury - Unknown return date",
         "official_draft_rank": 173,
         "position": "MID",
         "position_id": 3,
@@ -12554,13 +12554,13 @@
         "web_name": "O'Riley"
       },
       {
-        "availability_status": "d",
+        "availability_status": "i",
         "club_id": 5,
         "club_name": "Brighton",
         "club_short_name": "BHA",
         "element_id": 137,
         "first_name": "Stefanos",
-        "news": "Lack of match fitness - 50% chance of playing",
+        "news": "Lack of match fitness - Expected back 5 Jan",
         "official_draft_rank": 207,
         "position": "FWD",
         "position_id": 4,
@@ -18826,7 +18826,7 @@
         "web_name": "Hjelde"
       }
     ],
-    "generated_at": "2027-01-01T23:37:49.582539Z",
+    "generated_at": "2027-01-02T06:15:36.018694Z",
     "league_id": 8905,
     "owned_player_count": 105,
     "rosters": [
@@ -19024,7 +19024,7 @@
             "web_name": "Rashford"
           },
           {
-            "availability_status": "i",
+            "availability_status": "d",
             "club_id": 1,
             "club_name": "Arsenal",
             "club_short_name": "ARS",
@@ -19033,7 +19033,7 @@
             "entry_name": "AGFs Førstehold",
             "first_name": "Bukayo",
             "league_entry_id": 42948,
-            "news": "Thigh injury - Expected back 2 Jan",
+            "news": "Thigh injury - 50% chance of playing",
             "official_draft_rank": 3,
             "position": "MID",
             "position_id": 3,
@@ -30018,7 +30018,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-01T23:37:51.622497Z",
+  "generated_at": "2027-01-02T06:15:40.243363Z",
   "history": {
     "gw-02": {
       "bootstrap_compact": {
@@ -1332687,16 +1332687,16 @@
             "web_name": "Mosquera"
           },
           {
-            "chance_of_playing_next_round": 0,
+            "chance_of_playing_next_round": 50,
             "chance_of_playing_this_round": 0,
             "draft_rank": 3,
             "element_type": 3,
             "first_name": "Bukayo",
             "id": 12,
             "minutes": 596,
-            "news": "Thigh injury - Expected back 2 Jan",
+            "news": "Thigh injury - 50% chance of playing",
             "second_name": "Saka",
-            "status": "i",
+            "status": "d",
             "team": 1,
             "total_points": 37,
             "web_name": "Saka"
@@ -1334562,16 +1334562,16 @@
             "web_name": "Welbeck"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 50,
             "draft_rank": 207,
             "element_type": 4,
             "first_name": "Stefanos",
             "id": 137,
             "minutes": 0,
-            "news": "Lack of match fitness - 50% chance of playing",
+            "news": "Lack of match fitness - Expected back 5 Jan",
             "second_name": "Tzimas",
-            "status": "d",
+            "status": "i",
             "team": 5,
             "total_points": 0,
             "web_name": "Tzimas"
@@ -1336163,7 +1336163,7 @@
             "second_name": "Alcaraz Durán",
             "status": "a",
             "team": 9,
-            "total_points": 18,
+            "total_points": 19,
             "web_name": "Alcaraz"
           },
           {
@@ -1340652,16 +1340652,16 @@
             "web_name": "E.Le Fée"
           },
           {
-            "chance_of_playing_next_round": 50,
+            "chance_of_playing_next_round": 0,
             "chance_of_playing_this_round": 50,
             "draft_rank": 173,
             "element_type": 3,
             "first_name": "Habib",
             "id": 543,
             "minutes": 240,
-            "news": "Unspecified injury - 50% chance of playing",
+            "news": "Unspecified injury - Unknown return date",
             "second_name": "Diarra",
-            "status": "d",
+            "status": "i",
             "team": 20,
             "total_points": 13,
             "web_name": "Diarra"
@@ -1396582,7 +1396582,7 @@
           "data_checked": true,
           "gameweek": 18,
           "gameweek_finished": true,
-          "generated_at": "2027-01-01T23:37:51.622497Z",
+          "generated_at": "2027-01-02T06:15:40.243363Z",
           "league_id": 8905,
           "recap_fingerprint": "2a52584c28a6a8e2a6844b6dcf9afd1194229a2662025c9b5765a82c2d765a0a",
           "recap_ready": true,
@@ -1399510,7 +1399510,7 @@
                     "a": [
                       {
                         "element": 243,
-                        "value": 1
+                        "value": 2
                       }
                     ],
                     "h": [
@@ -1399529,19 +1399529,15 @@
                     "a": [
                       {
                         "element": 243,
-                        "value": 31
+                        "value": 32
                       },
                       {
                         "element": 239,
-                        "value": 14
+                        "value": 16
                       },
                       {
                         "element": 244,
                         "value": 10
-                      },
-                      {
-                        "element": 226,
-                        "value": 8
                       },
                       {
                         "element": 238,
@@ -1399554,6 +1399550,10 @@
                       {
                         "element": 246,
                         "value": 6
+                      },
+                      {
+                        "element": 226,
+                        "value": 5
                       },
                       {
                         "element": 236,
@@ -1399569,7 +1399569,7 @@
                       },
                       {
                         "element": 209,
-                        "value": 2
+                        "value": 1
                       },
                       {
                         "element": 229,
@@ -1399585,7 +1399585,7 @@
                       },
                       {
                         "element": 230,
-                        "value": -6
+                        "value": -5
                       }
                     ],
                     "h": [
@@ -1399607,7 +1399607,7 @@
                       },
                       {
                         "element": 330,
-                        "value": 20
+                        "value": 18
                       },
                       {
                         "element": 338,
@@ -1399683,12 +1399683,12 @@
                         "value": 5
                       },
                       {
-                        "element": 246,
+                        "element": 230,
                         "value": 4
                       },
                       {
-                        "element": 230,
-                        "value": 3
+                        "element": 246,
+                        "value": 4
                       },
                       {
                         "element": 231,
@@ -1404534,7 +1404534,7 @@
             "waiver_pick": 4
           }
         ],
-        "generated_at": "2027-01-01T23:37:51.622497Z",
+        "generated_at": "2027-01-02T06:15:40.243363Z",
         "latest_complete_gameweek": 18,
         "league_id": 8905,
         "league_name": "OK Data Liga",
@@ -1406770,7 +1406770,7 @@
           "source_available": true,
           "typed_records": 181
         },
-        "generated_at": "2027-01-01T23:37:49.581157Z",
+        "generated_at": "2027-01-02T06:15:36.017398Z",
         "schema_version": 1,
         "transactions": [
           {
@@ -1415852,13 +1415852,13 @@
               "web_name": "Maddison"
             },
             "element_out": {
-              "availability_status": "i",
+              "availability_status": "d",
               "club_id": 1,
               "club_name": "Arsenal",
               "club_short_name": "ARS",
               "element_id": 12,
               "first_name": "Bukayo",
-              "news": "Thigh injury - Expected back 2 Jan",
+              "news": "Thigh injury - 50% chance of playing",
               "official_draft_rank": 3,
               "position": "MID",
               "position_id": 3,
@@ -1416156,13 +1416156,13 @@
           },
           {
             "element_in": {
-              "availability_status": "i",
+              "availability_status": "d",
               "club_id": 1,
               "club_name": "Arsenal",
               "club_short_name": "ARS",
               "element_id": 12,
               "first_name": "Bukayo",
-              "news": "Thigh injury - Expected back 2 Jan",
+              "news": "Thigh injury - 50% chance of playing",
               "official_draft_rank": 3,
               "position": "MID",
               "position_id": 3,
@@ -1416381,7 +1416381,7 @@
           "watched_players_resolved": 1
         },
         "gameweek": 18,
-        "generated_at": "2027-01-01T23:37:51.622460Z",
+        "generated_at": "2027-01-02T06:15:40.243324Z",
         "players": [
           {
             "availability_status": "a",
@@ -1484600,7 +1484600,7 @@
       "name": "Gameweek 19"
     },
     "gameweek": 19,
-    "generated_at": "2027-01-01T23:37:51.300599Z",
+    "generated_at": "2027-01-02T06:15:38.965834Z",
     "h2h_matches": [
       {
         "current_leader_entry_id": 138487,
@@ -1488688,7 +1488688,7 @@
       "entries": [],
       "leagues": [],
       "player": {},
-      "time": 1798846668
+      "time": 1798870534
     },
     "choices": {
       "choices": [],
@@ -1503079,7 +1503079,7 @@
             "a": [
               {
                 "element": 243,
-                "value": 1
+                "value": 2
               }
             ],
             "h": [
@@ -1503098,19 +1503098,15 @@
             "a": [
               {
                 "element": 243,
-                "value": 31
+                "value": 32
               },
               {
                 "element": 239,
-                "value": 14
+                "value": 16
               },
               {
                 "element": 244,
                 "value": 10
-              },
-              {
-                "element": 226,
-                "value": 8
               },
               {
                 "element": 238,
@@ -1503123,6 +1503119,10 @@
               {
                 "element": 246,
                 "value": 6
+              },
+              {
+                "element": 226,
+                "value": 5
               },
               {
                 "element": 236,
@@ -1503138,7 +1503138,7 @@
               },
               {
                 "element": 209,
-                "value": 2
+                "value": 1
               },
               {
                 "element": 229,
@@ -1503154,7 +1503154,7 @@
               },
               {
                 "element": 230,
-                "value": -6
+                "value": -5
               }
             ],
             "h": [
@@ -1503176,7 +1503176,7 @@
               },
               {
                 "element": 330,
-                "value": 20
+                "value": 18
               },
               {
                 "element": 338,
@@ -1503252,12 +1503252,12 @@
                 "value": 5
               },
               {
-                "element": 246,
+                "element": 230,
                 "value": 4
               },
               {
-                "element": 230,
-                "value": 3
+                "element": 246,
+                "value": 4
               },
               {
                 "element": 231,
@@ -1503714,7 +1503714,7 @@
     ]
   },
   "proposed_waivers": {
-    "generated_at": "2027-01-01T23:37:49.582567Z",
+    "generated_at": "2027-01-02T06:15:36.018722Z",
     "pending_waiver_count": 63,
     "schema_version": 1,
     "source_available": true,
@@ -1507256,7 +1507256,7 @@
                 "a": [
                   {
                     "element": 243,
-                    "value": 1
+                    "value": 2
                   }
                 ],
                 "h": [
@@ -1507275,19 +1507275,15 @@
                 "a": [
                   {
                     "element": 243,
-                    "value": 31
+                    "value": 32
                   },
                   {
                     "element": 239,
-                    "value": 14
+                    "value": 16
                   },
                   {
                     "element": 244,
                     "value": 10
-                  },
-                  {
-                    "element": 226,
-                    "value": 8
                   },
                   {
                     "element": 238,
@@ -1507300,6 +1507296,10 @@
                   {
                     "element": 246,
                     "value": 6
+                  },
+                  {
+                    "element": 226,
+                    "value": 5
                   },
                   {
                     "element": 236,
@@ -1507315,7 +1507315,7 @@
                   },
                   {
                     "element": 209,
-                    "value": 2
+                    "value": 1
                   },
                   {
                     "element": 229,
@@ -1507331,7 +1507331,7 @@
                   },
                   {
                     "element": 230,
-                    "value": -6
+                    "value": -5
                   }
                 ],
                 "h": [
@@ -1507353,7 +1507353,7 @@
                   },
                   {
                     "element": 330,
-                    "value": 20
+                    "value": 18
                   },
                   {
                     "element": 338,
@@ -1507429,12 +1507429,12 @@
                     "value": 5
                   },
                   {
-                    "element": 246,
+                    "element": 230,
                     "value": 4
                   },
                   {
-                    "element": 230,
-                    "value": 3
+                    "element": 246,
+                    "value": 4
                   },
                   {
                     "element": 231,
@@ -1512281,7 +1512281,7 @@
         "waiver_pick": 4
       }
     ],
-    "generated_at": "2027-01-01T23:37:51.622497Z",
+    "generated_at": "2027-01-02T06:15:40.243363Z",
     "latest_complete_gameweek": 18,
     "league_id": 8905,
     "league_name": "OK Data Liga",
@@ -1512322,7 +1512322,7 @@
       "source_available": true,
       "typed_records": 181
     },
-    "generated_at": "2027-01-01T23:37:49.581157Z",
+    "generated_at": "2027-01-02T06:15:36.017398Z",
     "schema_version": 1,
     "transactions": [
       {
@@ -1521404,13 +1521404,13 @@
           "web_name": "Maddison"
         },
         "element_out": {
-          "availability_status": "i",
+          "availability_status": "d",
           "club_id": 1,
           "club_name": "Arsenal",
           "club_short_name": "ARS",
           "element_id": 12,
           "first_name": "Bukayo",
-          "news": "Thigh injury - Expected back 2 Jan",
+          "news": "Thigh injury - 50% chance of playing",
           "official_draft_rank": 3,
           "position": "MID",
           "position_id": 3,
@@ -1521708,13 +1521708,13 @@
       },
       {
         "element_in": {
-          "availability_status": "i",
+          "availability_status": "d",
           "club_id": 1,
           "club_name": "Arsenal",
           "club_short_name": "ARS",
           "element_id": 12,
           "first_name": "Bukayo",
-          "news": "Thigh injury - Expected back 2 Jan",
+          "news": "Thigh injury - 50% chance of playing",
           "official_draft_rank": 3,
           "position": "MID",
           "position_id": 3,
@@ -1521933,7 +1521933,7 @@
       "watched_players_resolved": 1
     },
     "gameweek": 18,
-    "generated_at": "2027-01-01T23:37:51.622460Z",
+    "generated_at": "2027-01-02T06:15:40.243324Z",
     "players": [
       {
         "availability_status": "a",
